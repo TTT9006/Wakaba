@@ -2374,6 +2374,7 @@ main {
 }
 .lesson-body > h2 {
   font-size: 24px;
+  white-space: pre-line;
 }
 .lesson-body > h3 {
   margin-top: 30px;
@@ -2381,6 +2382,7 @@ main {
 .lesson-body > p {
   font-size: 13px;
   line-height: 2;
+  white-space: pre-line;
 }
 .formation {
   font-size: 17px;
@@ -2388,6 +2390,7 @@ main {
   background: var(--surface);
   border-left: 3px solid #a5b494;
   border-radius: 0 6px 6px 0;
+  white-space: pre-line;
 }
 .example {
   display: flex;

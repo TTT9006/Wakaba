@@ -14,21 +14,22 @@ export const introductoryLessons: {
     pattern: '〜は〜です',
     title: 'Giới thiệu bản thân',
     level: 'N5',
-    position: 1,
+    position: 26,
     content: {
-      meaning: '【Dạng 1】A là B (Khẳng định danh từ)；【Dạng 2】A thì... (Miêu tả tính chất với tính từ)',
+      meaning:
+        '【Dạng 1】Khẳng định danh tính, nghề nghiệp hay gọi tên đúng sự vật (A là B)\n【Dạng 2】Nhận xét, mô tả thẳng tính chất hoặc trạng thái của người và đồ vật (A thì...)',
       formation: '【Dạng 1】Danh từ A + は + Danh từ B + です\n【Dạng 2】Danh từ A + は + Tính từ + です',
       explanation:
-        'Dùng để giới thiệu danh tính, nghề nghiệp, quốc tịch hoặc mô tả đặc điểm, tính chất của người hay vật. Trợ từ は đánh dấu chủ đề câu chuyện (đọc là wa); です đóng vai trò vị ngữ khẳng định lịch sự.',
+        'Đây là câu khung mở đầu phổ biến nhất khi bạn muốn giới thiệu mình là ai, làm nghề gì, giới thiệu một món đồ cho người đối diện biết, hoặc đưa ra nhận xét trực tiếp về tính cách, đặc điểm của ai đó. Trợ từ は đặt chủ đề câu chuyện lên trước để người nghe biết bạn đang nói tới cái gì, còn です chốt lại ý khẳng định một cách lịch sự, nhã nhặn.',
       notes:
         'Chú thích phân biệt: Trợ từ は đọc là "wa", không đọc là "ha". Phân biệt は (nêu chủ đề đã biết, người nghe chú ý vào thông tin mới phía sau です) với が (nhấn mạnh chính đối tượng làm chủ ngữ). Khi ngữ cảnh đã rõ chủ đề (ví dụ người nói đang tự giới thiệu mình), có thể lược bỏ "私は".',
       mistake: 'Không ghép です ngay sau động từ thể nguyên dạng (sai: 行くです; đúng: 行きます hoặc 行くのです).',
       related: ['janai', 'ka', 'no'],
       examples: [
-        { ja: '私は学生です。', kana: 'わたしはがくせいです。', vi: 'Tôi là học sinh.' },
-        { ja: 'これは日本の本です。', kana: 'これはにほんのほんです。', vi: 'Đây là cuốn sách của Nhật Bản.' },
-        { ja: '田中さんは親切です。', kana: 'たなかさんはしんせつです。', vi: 'Anh Tanaka rất tốt bụng.' },
-        { ja: '富士山は高いです。', kana: 'ふじさんはたかいです。', vi: 'Núi Phú Sĩ rất cao.' },
+        { ja: '私はソフトウェア開発者です。', kana: 'わたしはそふとうぇあかいはつしゃです。', vi: 'Tôi là lập trình viên phần mềm.' },
+        { ja: 'これは北海道のお土産です。', kana: 'これはほっかいどうのおみやげです。', vi: 'Đây là quà đặc sản vùng Hokkaido.' },
+        { ja: '佐藤先輩はいつも穏やかです。', kana: 'さとうせんぱいはいつもおだやかです。', vi: 'Tiền bối Sato lúc nào cũng điềm đạm.' },
+        { ja: '冬の函館は空気が澄んでいます。', kana: 'ふゆのはこだてはくうきがすんでいます。', vi: 'Mùa đông ở Hakodate không khí trong lành lắm.' },
       ],
     },
     exercises: [
@@ -116,21 +117,22 @@ export const introductoryLessons: {
     pattern: '〜ではありません',
     title: 'Phủ định với danh từ',
     level: 'N5',
-    position: 2,
+    position: 27,
     content: {
-      meaning: '【Dạng 1】Không phải là... (Lịch sự trang trọng)；【Dạng 2】Không phải là... (Lịch sự giao tiếp)；【Dạng 3】Không phải là... (Thân mật)',
+      meaning:
+        '【Dạng 1】Đính chính hoặc phủ nhận một thông tin, danh phận trong tình huống trang trọng (〜ではありません)\n【Dạng 2】Phủ nhận nhẹ nhàng, tự nhiên trong trò chuyện hàng ngày (〜じゃありません)\n【Dạng 3】Gạt bỏ, phủ nhận trực tiếp khi nói chuyện thân mật với bạn bè, người nhà (〜じゃない)',
       formation: '【Dạng 1】Danh từ / Tính từ na + ではありません (Trang trọng, văn viết)\n【Dạng 2】Danh từ / Tính từ na + じゃありません (Khẩu ngữ lịch sự)\n【Dạng 3】Danh từ / Tính từ na + じゃない / ではない (Thân mật)',
       explanation:
-        'Dùng để phủ định câu có vị ngữ là danh từ hoặc tính từ đuôi な. Trong văn viết và hoàn cảnh nghi thức, người Nhật ưu tiên dùng ではありません. Trong hội thoại hàng ngày, じゃありません rất phổ biến.',
+        'Khi người khác hiểu nhầm vai trò, đồ vật hoặc tính chất của một sự việc, bạn dùng mẫu này để đính chính "không phải như vậy đâu". Trong công việc hay văn bản trang trọng, người Nhật chọn ではありません để giữ sự chừng mực; khi trò chuyện bình thường thì rút ngắn thành じゃありません hoặc じゃない cho đỡ cứng nhắc.',
       notes:
         'Chú thích phân biệt: ではありません là cách nói chuẩn mực, lịch sự hơn じゃありません. Không nhầm lẫn với tính từ đuôi い: tính từ đuôi い phủ định bằng cách đổi đuôi い thành くない (ví dụ: 高くないです, tuyệt đối không dùng 高いではありません).',
       mistake: 'Không dùng ではありません để phủ định động từ (động từ phải chia sang thể ません hoặc ない).',
       related: ['desu', 'ka'],
       examples: [
-        { ja: '私は先生ではありません。', kana: 'わたしはせんせいではありません。', vi: 'Tôi không phải là giáo viên.' },
-        { ja: 'あれは私の傘ではありません。', kana: 'あれはわたしのかさではありません。', vi: 'Kia không phải là chiếc ô của tôi.' },
-        { ja: '今日は日曜日じゃありません。', kana: 'きょうはにちようびじゃありません。', vi: 'Hôm nay không phải là chủ nhật.' },
-        { ja: 'この部屋は静かではありません。', kana: 'このへやはしずかではありません。', vi: 'Căn phòng này không được yên tĩnh.' },
+        { ja: '私は受付の担当者ではありません。', kana: 'わたしはうけつけのたんとうしゃではありません。', vi: 'Tôi không phải nhân viên phụ trách quầy lễ tân.' },
+        { ja: 'その領収書は先月の分じゃありません。', kana: 'そのりょうしゅうしょはせんげつのぶんじゃありません。', vi: 'Tờ hóa đơn đó không phải của tháng trước đâu.' },
+        { ja: '明日の会議室は三階じゃないよ。', kana: 'あしたのかいぎしつはさんがいじゃないよ。', vi: 'Phòng họp ngày mai không phải ở tầng ba đâu nhé.' },
+        { ja: 'この地域の交通はそれほど不便ではありません。', kana: 'このちいきのこうつうはそれほどふべんではありません。', vi: 'Giao thông ở khu vực này không đến nỗi bất tiện lắm đâu.' },
       ],
     },
     exercises: [
@@ -218,21 +220,22 @@ export const introductoryLessons: {
     pattern: '〜ですか',
     title: 'Câu hỏi xác nhận',
     level: 'N5',
-    position: 3,
+    position: 28,
     content: {
-      meaning: '【Dạng 1】Có phải... không? (Xác nhận Có/Không)；【Dạng 2】...là gì/ở đâu/ai? (Câu hỏi có từ nghi vấn)；【Dạng 3】Là A hay là B? (Câu hỏi lựa chọn)',
+      meaning:
+        '【Dạng 1】Xác nhận lại thông tin đúng hay sai (Có phải... không?)\n【Dạng 2】Hỏi thẳng thông tin còn thiếu bằng từ để hỏi (Ai, cái gì, ở đâu, khi nào?)\n【Dạng 3】Đưa ra các phương án để người nghe chọn một (Là A hay là B?)',
       formation: '【Dạng 1】Câu khẳng định + か\n【Dạng 2】Từ nghi vấn (何・だれ・どこ・いつ) + ...ですか\n【Dạng 3】Câu A + ですか、câu B + ですか',
       explanation:
-        'Thêm trợ từ nghi vấn か vào cuối câu để tạo câu hỏi. Trong tiếng Nhật, trật tự từ không thay đổi khi chuyển sang câu hỏi. Người nói chỉ cần lên giọng nhẹ ở âm か cuối câu.',
+        'Chỉ cần gắn thêm âm か vào cuối câu trần thuật và hơi nâng nhẹ giọng là bạn đã biến câu nói thành lời hỏi thăm, xác nhận hay nhờ người kia chọn giúp một phương án. Tiếng Nhật không đảo ngữ khi đặt câu hỏi, nên bạn cứ giữ nguyên mạch câu bình thường rồi chốt bằng か là xong.',
       notes:
         'Chú thích phân biệt: Khi trả lời câu hỏi dạng 1 (Có/Không), bắt đầu bằng はい hoặc いいえ. Với câu hỏi dạng 3 (Lựa chọn A hay B), trả lời trực tiếp lựa chọn được chọn, không trả lời はい/いいえ. Trong văn viết truyền thống của Nhật, câu hỏi dùng dấu chấm 「。」 thay vì dấu hỏi「？」.',
       mistake: 'Không đặt trợ từ か tùy tiện giữa câu khi chưa phải mệnh đề phụ lồng nhau.',
       related: ['desu', 'janai'],
       examples: [
-        { ja: 'あなたは田中さんですか。', kana: 'あなたはたなかさんですか。', vi: 'Bạn có phải là anh Tanaka không?' },
-        { ja: 'これはペンですか。', kana: 'これはぺんですか。', vi: 'Đây là cái bút phải không?' },
-        { ja: 'あの方はどなたですか。', kana: 'あのかたはどなたですか。', vi: 'Vị kia là ai thế ạ?' },
-        { ja: 'これはコーヒーですか、お茶ですか。', kana: 'これはこーひーですか、おちゃですか。', vi: 'Đây là cà phê hay là trà vậy?' },
+        { ja: '来週の出張は福岡ですか。', kana: 'らいしゅうのしゅっちょうはふくおかですか。', vi: 'Chuyến công tác tuần sau là đi Fukuoka phải không?' },
+        { ja: 'この書類の提出期限はいつですか。', kana: 'このしょるいのていしゅつきげんはいつですか。', vi: 'Hạn nộp bộ hồ sơ này là khi nào vậy ạ?' },
+        { ja: 'あちらの案内係はどなたですか。', kana: 'あちらのあんないがかりはどなたですか。', vi: 'Người hướng dẫn ở đằng kia là ai thế ạ?' },
+        { ja: '昼食はうどんにしますか、そばにしますか。', kana: 'ちゅうしょくはうどんにしますか、そばにしますか。', vi: 'Bữa trưa nay bạn chọn mì udon hay mì soba?' },
       ],
     },
     exercises: [
@@ -320,21 +323,22 @@ export const introductoryLessons: {
     pattern: '〜の〜',
     title: 'Trợ từ sở hữu và bổ nghĩa',
     level: 'N5',
-    position: 4,
+    position: 29,
     content: {
-      meaning: '【Dạng 1】Sở hữu (Của ai)；【Dạng 2】Xuất xứ, nơi chốn sản xuất (Của nước nào/công ty nào)；【Dạng 3】Thể loại, nội dung (Về chủ đề gì)；【Dạng 4】Đại từ thay thế danh từ đã biết',
+      meaning:
+        '【Dạng 1】Nói rõ đồ vật thuộc quyền sở hữu của ai (Của tôi, của đồng nghiệp...)\n【Dạng 2】Làm rõ xuất xứ, nơi sản xuất hoặc nơi trực thuộc (Hàng của nước nào, nhân viên công ty nào)\n【Dạng 3】Chỉ chủ đề, nội dung của sách vở, tài liệu (Sách về nấu ăn, phim về lịch sử)\n【Dạng 4】Thay thế cho vật đã nhắc ở trước để câu nói gọn, đỡ lặp từ (Cái màu đỏ là của tôi)',
       formation: '【Dạng 1】Người/vật sở hữu + の + Vật sở hữu (私の本)\n【Dạng 2】Quốc gia/tổ chức + の + Sản phẩm (日本の車)\n【Dạng 3】Nội dung + の + Danh từ (日本語の本)\n【Dạng 4】Danh từ + の (Cái của: 私の = Cái của tôi)',
       explanation:
-        'Trợ từ の dùng để nối hai danh từ, trong đó danh từ đi trước bổ nghĩa cho danh từ đi sau nhằm làm rõ quyền sở hữu, nơi sản xuất, thuộc tính hoặc nội dung đề tài.',
+        'Mỗi khi muốn thu hẹp phạm vi cho một danh từ để người nghe hình dung chính xác thứ bạn đang nhắc tới — như của ai, làm ở đâu, viết về mảng gì — bạn nối hai danh từ lại bằng の. Khi cả hai người đã hiểu rõ đang nói món đồ gì rồi, bạn có thể bỏ danh từ phía sau mà chỉ giữ lại phần trước + の cho tự nhiên.',
       notes:
         'Chú thích phân biệt: Khi danh từ được bổ nghĩa phía sau đã rõ ràng trong ngữ cảnh, có thể lược bỏ để tránh lặp từ (ví dụ:「この傘は誰のですか」→「私のです」: Cái ô này của ai? → Của tôi). Tuy nhiên, không lược bỏ khi danh từ phía sau chỉ người (ví dụ: 田中さんの子供, không được nói ngắn là 田中さんの khi muốn ám chỉ đứa con).',
       mistake: 'Không đặt の ngay sau tính từ đuôi い khi bổ nghĩa trực tiếp cho danh từ (sai: 新しいの車; đúng: 新しい車).',
       related: ['desu', 'ka'],
       examples: [
-        { ja: '私の本はどこですか。', kana: 'わたしのほんはどこですか。', vi: 'Cuốn sách của tôi ở đâu?' },
-        { ja: '日本の車を買いました。', kana: 'にほんのくるまをかいました。', vi: 'Tôi đã mua một chiếc xe ô tô của Nhật Bản.' },
-        { ja: 'これは日本語の辞書です。', kana: 'これはにほんごのじしょです。', vi: 'Đây là cuốn từ điển tiếng Nhật.' },
-        { ja: 'その青い傘は私のです。', kana: 'そのあおいかさはわたしのです。', vi: 'Chiếc ô màu xanh đó là của tôi.' },
+        { ja: '部長のノートパソコンが机にあります。', kana: 'ぶちょうののーとぱそこんがつくえにあります。', vi: 'Laptop của trưởng phòng đang để trên bàn.', readings: { '部長': 'ぶちょう', '机': 'つくえ' } },
+        { ja: '京都の老舗店で和菓子を頼みました。', kana: 'きょうとのしにせてんでわがしをたのみました。', vi: 'Tôi đã đặt bánh ngọt truyền thống của một tiệm lâu đời ở Kyoto.' },
+        { ja: '宇宙開発のドキュメンタリーを観ました。', kana: 'うちゅうかいはつのどきゅめんたりーをみました。', vi: 'Tôi vừa xem bộ phim tài liệu về khám phá vũ trụ.', readings: { '宇宙開発': 'うちゅうかいはつ', '観ました': 'みました' } },
+        { ja: 'この青いマフラーは妹のです。', kana: 'このあおいまふらーはいもうとのです。', vi: 'Chiếc khăn len màu xanh này là của em gái tôi.', readings: { '青い': 'あおい', '妹': 'いもうと' } },
       ],
     },
     exercises: [
@@ -422,21 +426,22 @@ export const introductoryLessons: {
     pattern: '〜を〜ます',
     title: 'Tân ngữ trực tiếp',
     level: 'N5',
-    position: 5,
+    position: 30,
     content: {
-      meaning: '【Dạng 1】Tác động trực tiếp vào đối tượng (Ăn, uống, đọc, xem...)；【Dạng 2】Rời khỏi địa điểm (Xuống xe, ra khỏi phòng...)；【Dạng 3】Băng qua, xuyên qua không gian (Đi trên đường, qua cầu...)',
+      meaning:
+        '【Dạng 1】Chỉ thẳng thứ mà hành động tác động vào (Uống cà phê, sửa máy tính, đóng cửa...)\n【Dạng 2】Diễn tả hành động rời khỏi một nơi hay phương tiện nào đó (Xuống tàu, ra khỏi nhà, tốt nghiệp trường)\n【Dạng 3】Mô tả việc di chuyển băng qua hay đi dọc một không gian mở (Đi dạo trong công viên, băng qua cầu)',
       formation: '【Dạng 1】Danh từ (đồ vật) + を + Ngoại động từ (食べます・読みます...)\n【Dạng 2】Địa điểm xuất phát + を + Động từ rời khỏi (降ります・出ます・卒業します)\n【Dạng 3】Không gian + を + Động từ chuyển động (渡ります・歩きます・走ります)',
       explanation:
-        'Trợ từ を là trợ từ chỉ đối tượng chịu tác động trực tiếp của ngoại động từ. Ngoài ra, を còn đánh dấu điểm xuất phát mà chủ thể rời đi hoặc không gian mà hành động chuyển động xuyên qua.',
+        'Khi kể lại mình làm gì với một vật cụ thể, bạn đặt を ngay sau món đồ đó để đánh dấu mục tiêu của hành động. Ngoài ra, người Nhật cũng dùng を để báo điểm xuất phát mà bạn vừa bước ra (như rời khỏi phòng, xuống xe buýt) hoặc khoảng không gian bạn đang đi xuyên qua (đi bộ trên vỉa hè, chạy dọc bờ sông).',
       notes:
         'Chú thích phân biệt: Chữ cái を được phát âm là /o/ (giống お), nhưng chỉ dùng làm trợ từ trong ngữ pháp. Với các động từ chỉ cảm xúc, sở thích, năng lực (好き, 嫌い, 上手, 下手, 分かる, できる), đối tượng đi cùng dùng trợ từ が chứ không dùng を.',
       mistake: 'Không dùng を với động từ chỉ sự tồn tại tĩnh (あります, います).',
       related: ['ni', 'de'],
       examples: [
-        { ja: 'ご飯を食べます。', kana: 'ごはんをたべます。', vi: 'Tôi ăn cơm.' },
-        { ja: '水を飲みます。', kana: 'みずをのみます。', vi: 'Tôi uống nước.' },
-        { ja: '毎朝七時に家を出ます。', kana: 'まいあさしちじにいえをでます。', vi: 'Mỗi sáng tôi rời khỏi nhà lúc 7 giờ.' },
-        { ja: '橋を渡って駅へ行きます。', kana: 'はしをわたってえきへいきます。', vi: 'Tôi băng qua cây cầu rồi đi đến nhà ga.' },
+        { ja: '朝起きてすぐに濃いコーヒーを淹れます。', kana: 'あさおきてすぐにこいこーひーをいれます。', vi: 'Sáng dậy là tôi pha ngay một ly cà phê đậm.', readings: { '朝': 'あさ', '起きて': 'おきて', '濃い': 'こい', '淹れます': 'いれます' } },
+        { ja: '壊れた自転車を修理に出しました。', kana: 'こわれたじてんしゃをしゅうりにだしました。', vi: 'Tôi đã đem chiếc xe đạp bị hỏng đi sửa.' },
+        { ja: '新宿駅で山手線を降ります。', kana: 'しんじゅくえきでやまのてせんをおります。', vi: 'Tôi xuống tuyến Yamanote ở ga Shinjuku.' },
+        { ja: '川沿いの遊歩道をゆっくり走りました。', kana: 'かわぞいのゆうほどうをゆっくりはしりました。', vi: 'Tôi chạy bộ thong thả dọc con đường dạo ven sông.' },
       ],
     },
     exercises: [
@@ -524,21 +529,22 @@ export const introductoryLessons: {
     pattern: '〜に行きます',
     title: 'Điểm đến và thời gian',
     level: 'N5',
-    position: 6,
+    position: 31,
     content: {
-      meaning: '【Dạng 1】Đích đến của chuyển động (Đến đâu)；【Dạng 2】Thời điểm cụ thể có con số (Lúc mấy giờ, ngày nào)；【Dạng 3】Nơi tồn tại của người/vật (Ở đâu có gì)；【Dạng 4】Đối tượng tiếp nhận hành động (Cho ai, gặp ai)',
+      meaning:
+        '【Dạng 1】Nói rõ điểm đích bạn muốn tới (Đi tới bệnh viện, về quê)\n【Dạng 2】Chốt mốc thời gian cụ thể có giờ giấc, ngày tháng (Họp lúc 9 giờ, sinh ngày 5)\n【Dạng 3】Chỉ vị trí một người hay món đồ đang nằm ở đó (Chìa khóa ở trên kệ)\n【Dạng 4】Nhắm đến người nhận tác động của hành động (Gọi điện cho mẹ, tặng quà cho bạn)',
       formation: '【Dạng 1】Địa điểm + に / へ + 行きます・来ます・帰ります\n【Dạng 2】Thời gian có con số + に + Động từ\n【Dạng 3】Địa điểm + に + あります・います\n【Dạng 4】Người + に + 会います・電話をかけます・あげます',
       explanation:
-        'Trợ từ に là một trong những trợ từ nền tảng quan trọng nhất trong tiếng Nhật, đảm nhận các chức năng chỉ đích đến của hành động di chuyển, thời điểm cụ thể diễn ra sự việc, vị trí tồn tại và đối tượng tiếp nhận.',
+        'Bạn dùng trợ từ に bất cứ khi nào muốn neo câu nói vào một "điểm chạm" cụ thể: điểm đến của chuyến đi, khung giờ hoặc ngày tháng trên lịch, vị trí tĩnh nơi người hoặc vật đang đứng yên, hay người trực tiếp nhận lời nhắn, cuộc gọi từ bạn.',
       notes:
         'Chú thích phân biệt: Không dùng に với các từ chỉ thời gian mang tính tương đối (như 今日, 明日, 毎日, 今週, 来月). Phân biệt に (nơi tồn tại tĩnh với います/あります) với で (nơi chốn diễn ra hành động động tác). Khi chỉ phương hướng di chuyển, に và へ có thể dùng thay thế cho nhau, nhưng へ nhấn mạnh hướng đi còn に nhấn mạnh điểm đến.',
       mistake: 'Không thêm に sau 今日 hay 毎日 (sai: 今日に行きます; đúng: 今日行きます).',
       related: ['wo', 'de'],
       examples: [
-        { ja: '学校に行きます。', kana: 'がっこうにいきます。', vi: 'Tôi đi đến trường học.' },
-        { ja: '毎朝七時に起きます。', kana: 'まいあさしちじにおきます。', vi: 'Mỗi sáng tôi thức dậy lúc 7 giờ.' },
-        { ja: '机の上に本があります。', kana: 'つくえのうえにほんがあります。', vi: 'Trên bàn có một cuốn sách.' },
-        { ja: '日曜日に友達に会います。', kana: 'にちようびにおともだちにあいます。', vi: 'Chủ nhật tôi sẽ gặp bạn.' },
+        { ja: '午後から歯科医院に行きます。', kana: 'ごごからしかいいんにいきます。', vi: 'Chiều nay tôi đi khám ở phòng nha khoa.' },
+        { ja: '金曜日の午後二時に打ち合わせが入っています。', kana: 'きんようびのごごにじにうちあわせがはいっています。', vi: 'Thứ Sáu lúc 2 giờ chiều tôi có lịch họp trao đổi công việc.', readings: { '金曜日': 'きんようび', '午後二時': 'ごごにじ', '打ち合わせ': 'うちあわせ', '入って': 'はいって' } },
+        { ja: '玄関の棚に郵便物が置いてあります。', kana: 'げんかんのたなにゆうびんぶつがおいてあります。', vi: 'Thư từ bưu phẩm đang để trên kệ ngoài cửa ra vào.' },
+        { ja: '帰国したら真っ先に祖母に会います。', kana: 'きこくしたらまっさきにそぼにあいます。', vi: 'Hễ về nước là tôi đến gặp bà ngoại đầu tiên.' },
       ],
     },
     exercises: [
@@ -626,21 +632,22 @@ export const introductoryLessons: {
     pattern: '〜で〜ます',
     title: 'Nơi diễn ra hành động và phương tiện',
     level: 'N5',
-    position: 7,
+    position: 32,
     content: {
-      meaning: '【Dạng 1】Nơi chốn diễn ra hành động (Làm gì ở đâu)；【Dạng 2】Phương tiện, công cụ, ngôn ngữ (Bằng cách nào, bằng cái gì)；【Dạng 3】Nguyên nhân, lý do khách quan (Vì bão, vì ốm)；【Dạng 4】Phạm vi giới hạn hoặc tổng mức chi phí',
+      meaning:
+        '【Dạng 1】Nêu địa điểm diễn ra một hoạt động cụ thể (Ăn trưa ở căn tin, họp ở tầng 4)\n【Dạng 2】Nói rõ phương tiện, dụng cụ hay ngôn ngữ bạn dùng để thực hiện việc gì (Đi tàu điện, cắt bằng kéo, nhắn bằng tiếng Anh)\n【Dạng 3】Giải thích nguyên nhân khách quan gây ra sự cố, thay đổi (Nghỉ làm vì sốt, trễ chuyến vì tuyết)\n【Dạng 4】Chốt phạm vi số người cùng làm hoặc tổng chi phí, thời gian (Đi nhóm 3 người, tổng cộng hết 2000 yên)',
       formation: '【Dạng 1】Địa điểm + で + Động từ hành động\n【Dạng 2】Phương tiện / Công cụ / Ngôn ngữ + で + Động từ\n【Dạng 3】Sự kiện / Bệnh tật + で + Kết quả\n【Dạng 4】Số lượng / Thời gian + で (2人で, 全部で500円で)',
       explanation:
-        'Trợ từ で chỉ địa điểm diễn ra một hành động cụ thể, phương tiện hoặc công cụ hỗ trợ hành động, nguyên nhân khách quan dẫn đến trạng thái, hoặc phạm vi giới hạn của một tập thể.',
+        'Khác với に chỉ nơi đứng yên, trợ từ で đóng vai trò như "sân khấu" cho hành động xảy ra, hoặc chỉ cái "công cụ" giúp bạn làm xong việc đó — từ chiếc đũa, tàu điện ngầm cho tới ngôn ngữ giao tiếp. Ngoài ra, khi muốn báo nhanh lý do khách quan khiến kế hoạch bị ảnh hưởng (bão, cảm cúm) hoặc gộp tổng số lượng/giá tiền lại, người Nhật cũng dùng で.',
       notes:
         'Chú thích phân biệt: Phân biệt rõ rệt giữa で (nơi diễn ra hành vi tích cực, ví dụ 図書館で勉強します) và に (nơi tồn tại đơn thuần của vật/người, ví dụ 図書館に本があります). Với hành động "đi bộ", dùng 歩いて mà KHÔNG dùng 歩いてで.',
       mistake: 'Không dùng で với います/あります khi chỉ sự tồn tại tĩnh (sai: 部屋で猫がいます; đúng: 部屋に猫がいます).',
       related: ['wo', 'ni'],
       examples: [
-        { ja: '図書館で勉強します。', kana: 'としょかんでべんきょうします。', vi: 'Tôi học bài ở thư viện.' },
-        { ja: 'バスで会社へ行きます。', kana: 'ばすでかいしゃへいきます。', vi: 'Tôi đến công ty bằng xe buýt.' },
-        { ja: '日本語でレポートを書きました。', kana: 'にほんごでれぽーとをかきました。', vi: 'Tôi đã viết báo cáo bằng tiếng Nhật.' },
-        { ja: '風邪で学校を休みました。', kana: 'かぜでがっこうをやすみました。', vi: 'Tôi nghỉ học vì bị cảm lạnh.' },
+        { ja: '休日は近所の喫茶店で小説を読みます。', kana: 'きゅうじつはきんじょのきっさてんでしょうせつをよみます。', vi: 'Ngày nghỉ tôi thường ra quán cà phê gần nhà đọc tiểu thuyết.' },
+        { ja: '通勤はいつも自転車で通っています。', kana: 'つうきんはいつもじてんしゃでかよっています。', vi: 'Hàng ngày đi làm tôi toàn đạp xe đạp.' },
+        { ja: '取引先とは英語でやり取りしています。', kana: 'とりひきさきとはえいごでやりとりしています。', vi: 'Với đối tác thì chúng tôi trao đổi công việc bằng tiếng Anh.' },
+        { ja: '急な高熱で今日の予定をキャンセルしました。', kana: 'きゅうなこうねつできょうのよていをきゃんせるしました。', vi: 'Vì bất ngờ sốt cao nên tôi đành hủy hết lịch hôm nay.' },
       ],
     },
     exercises: [
@@ -728,21 +735,22 @@ export const introductoryLessons: {
     pattern: '〜たいです',
     title: 'Diễn đạt mong muốn',
     level: 'N5',
-    position: 8,
+    position: 33,
     content: {
-      meaning: '【Dạng 1】Bản thân muốn làm gì (Khẳng định ngôi 1)；【Dạng 2】Không muốn làm gì (Phủ định)；【Dạng 3】Hỏi mong muốn của người khác (Nghi vấn ngôi 2)；【Dạng 4】Đã từng muốn làm gì (Quá khứ)',
+      meaning:
+        '【Dạng 1】Bày tỏ trực tiếp điều bản thân đang thèm, đang mong muốn thực hiện (Tôi muốn nghỉ ngơi, tôi muốn đi du lịch)\n【Dạng 2】Từ chối hoặc nói rõ điều mình không hề có hứng thú làm (Không muốn ra ngoài chút nào)\n【Dạng 3】Dò hỏi nhẹ nhàng sở thích, ý muốn của người đối diện để lựa chọn cho hợp ý (Bạn muốn ăn gì?)\n【Dạng 4】Kể lại một ước muốn cũ trước đây mình từng ấp ủ (Hồi nhỏ từng muốn làm phi công)',
       formation: '【Dạng 1】Động từ thể ます (bỏ ます) + たいです\n【Dạng 2】Động từ thể ます (bỏ ます) + たくないです\n【Dạng 3】Động từ thể ます (bỏ ます) + たいですか\n【Dạng 4】Động từ thể ます (bỏ ます) + たかったです / たくなかったです',
       explanation:
-        'Dùng để diễn tả mong muốn, nguyện vọng thực hiện một hành động của chính người nói (ngôi thứ nhất) hoặc dùng trong câu hỏi để thăm dò ý muốn của người nghe (ngôi thứ hai).',
+        'Đây là cách tự nhiên nhất để nói lên mong ước cá nhân của bản thân — từ chuyện nhỏ như thèm một tô mì nóng cho tới dự định lớn như muốn đổi nghề, đi du học. Khi đi cùng dấu hỏi, nó lại giúp bạn hỏi ý kiến người đi cùng xem họ muốn ăn gì, đi đâu để cả hai dễ thống nhất.',
       notes:
         'Chú thích phân biệt: 〜たい chia đuôi giống hệt như một tính từ đuôi い (たい → たくない → たかった → たくなかった). Khi dùng 〜たい, tân ngữ có thể đi với trợ từ を hoặc が (ví dụ 水を飲みたい và 水が飲みたい đều đúng, nhưng が thường nhấn mạnh hơn vào đối tượng mong muốn). Với ngôi thứ ba (anh ấy/cô ấy muốn làm gì), ta KHÔNG nói trực tiếp 〜たいです mà dùng 〜たがっている hoặc 〜たいと言っています.',
       mistake: 'Bỏ ます rồi mới thêm たい (sai: 食べるたい; đúng: 食べたい). Không dùng trực tiếp 〜たいです để khẳng định ý muốn của người thứ ba.',
       related: ['wo', 'ni'],
       examples: [
-        { ja: '日本に行きたいです。', kana: 'にほんにいきたいです。', vi: 'Tôi muốn đi Nhật Bản.' },
-        { ja: 'お茶を飲みたいです。', kana: 'おちゃをのみたいです。', vi: 'Tôi muốn uống trà.' },
-        { ja: '今日はどこへも行きたくないです。', kana: 'きょうはどこへもいきたくないです。', vi: 'Hôm nay tôi chẳng muốn đi đâu cả.' },
-        { ja: '何を食べたいですか。', kana: 'なにをたべたいですか。', vi: 'Bạn muốn ăn món gì?' },
+        { ja: '夏休みには沖縄の綺麗な海で泳ぎたいです。', kana: 'なつやすみにはおきなわのきれいなうみでおよぎたいです。', vi: 'Kỳ nghỉ hè này tôi muốn đi bơi ở vùng biển tuyệt đẹp tại Okinawa.' },
+        { ja: '疲れているので、今夜は料理を作りたくないです。', kana: 'つかれているので、こんやはりょうりをつくりたくないです。', vi: 'Đang mệt rã rời nên tối nay tôi chẳng muốn nấu nướng gì cả.' },
+        { ja: '週末の歓迎会では、どんなお店に行きたいですか。', kana: 'しゅうまつのかんげいかいでは、どんなおみせにいきたいですか。', vi: 'Tiệc chào mừng cuối tuần này bạn muốn tới quán ăn kiểu nào?' },
+        { ja: '大学生の頃は、一人でヨーロッパを旅したかったです。', kana: 'だいがくせいのころは、ひとりでよーろっぱをたびしたかったです。', vi: 'Hồi còn là sinh viên, tôi từng muốn tự mình đi du lịch khắp châu Âu.', readings: { '大学生': 'だいがくせい', '頃': 'ころ', '一人': 'ひとり', '旅': 'たび' } },
       ],
     },
     exercises: [

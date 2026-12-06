@@ -27,10 +27,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜であれ・であろうと",
     "title": "Dù cho là A hay B thì cũng / Bất kể là ai",
     "level": "N1",
-    "position": 301,
-    "meaning": "【Dạng 1: N＋であれ / であろうと】Dù cho có là... đi chăng nữa\n【Dạng 2: AであれBであれ】Dù là A hay là B thì kết quả, nguyên tắc vẫn không thay đổi",
+    "position": 401,
+    "meaning": "【Dạng 1: N＋であれ / であろうと】Khẳng định nguyên tắc chung không chừa bất kỳ ngoại lệ nào, bất kể người hay hoàn cảnh là gì\n【Dạng 2: AであれBであれ】Đặt hai thái cực đối lập cạnh nhau để chốt lại cả hai đều chịu chung một quy tắc hoặc kết cục",
     "formation": "N / Nghi vấn từ (誰, 何, どこ) + であれ / であろうと\nN1であれN2であれ / N1であろうとN2であろうと",
-    "explanation": "Dùng trong văn phong trang trọng, diễn văn chính luận: khẳng định tính bất biến của quy luật, nghĩa vụ hoặc pháp luật trước mọi đối tượng và hoàn cảnh.",
+    "explanation": "Dùng khi bạn muốn đặt ra một lằn ranh nguyên tắc bất di bất dịch, không nể nang chức vụ, tuổi tác hay hoàn cảnh. Nghe rất đanh thép và công bằng khi tuyên bố quy định, đạo lý hoặc cam kết trách nhiệm.",
     "notes": "Chú thích phân biệt:\n- 〜であれ: Thường kết thúc bằng câu chỉ nguyên tắc, mệnh lệnh hoặc phán đoán tất yếu (〜なければならない, 〜平等だ).\n- 〜としても: Giả định một trường hợp cá biệt trong cuộc sống.",
     "mistake": "Cảnh báo lỗi: Đi trực tiếp với danh từ, không chèn trợ từ の hoặc な (sai: 子供のであれ, đúng: 子供であれ).",
     "related": [
@@ -44,28 +44,32 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
         "vi": "Dù cho có là quốc vương đi chăng nữa thì cũng phải tuân thủ luật pháp quốc gia.",
         "readings": {
           "国王": "こくおう",
+          "国": "くに",
           "法律": "ほうりつ",
           "従わなければ": "したがわなければ"
         }
       },
       {
-        "ja": "理由が何であれ、暴力は絶対に許されることではない。",
-        "kana": "りゆうがなんであれ、ぼうりょくはぜったいにゆるされることではない。",
-        "vi": "Bất kể lý do là gì đi nữa, bạo lực tuyệt đối không bao giờ được tha thứ.",
+        "ja": "事情が何であろうと、約束の期限を破るわけにはいかない。",
+        "kana": "じじょうがなんであろうと、やくそくのきげんをやぶるわけにはいかない。",
+        "vi": "Bất kể hoàn cảnh có thế nào đi nữa, chúng ta không thể phá vỡ thời hạn đã cam kết.",
         "readings": {
-          "理由": "りゆう",
-          "暴力": "ぼうりょく",
-          "許される": "ゆるされる"
+          "事情": "じじょう",
+          "何": "なん",
+          "約束": "やくそく",
+          "期限": "きげん",
+          "破る": "やぶる"
         }
       },
       {
-        "ja": "大人であれ子供であれ、ルールは守らなければならない。",
-        "kana": "おとなであれこどもであれ、るーるはまもらなければならない。",
-        "vi": "Dù là người lớn hay trẻ con thì đều phải tuân thủ quy tắc.",
+        "ja": "新入社員であれベテランであれ、安全確認の手順は同じだ。",
+        "kana": "しんにゅうしゃいんであれべてらんであれ、あんぜんかくにんのてじゅんはおなじだ。",
+        "vi": "Dù là nhân viên mới vào hay người làm lâu năm, quy trình kiểm tra an toàn đều như nhau cả.",
         "readings": {
-          "大人": "おとな",
-          "子供": "こども",
-          "守らなければ": "まもらなければ"
+          "新入社員": "しんにゅうしゃいん",
+          "安全確認": "あんぜんかくにん",
+          "手順": "てじゅん",
+          "同じ": "おなじ"
         }
       }
     ],
@@ -189,10 +193,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜とはいえ",
     "title": "Dẫu nói là vậy nhưng trên thực tế",
     "level": "N1",
-    "position": 302,
-    "meaning": "【〜とはいえ】Dẫu nói là... / Mặc dù sự thật thừa nhận là như vậy nhưng thực tế vế sau lại không hoàn toàn thuận theo suy nghĩ đó",
+    "position": 402,
+    "meaning": "【Thể thường＋とはいえ】Công nhận bề ngoài hoặc lý thuyết là vậy, nhưng thực tế vẫn còn mặt hạn chế hoặc ngoại lệ khiến ta chưa thể yên tâm hẳn",
     "formation": "Thể thường (V/A/N) + とはいえ\n* N và tính từ đuôi な thường đi trực tiếp: Nとはいえ / 暇とはいえ",
-    "explanation": "Thừa nhận sự thật ở vế trước là đúng, nhưng ở vế sau đưa ra góc nhìn thực tế, hạn chế hoặc tình huống ngoại lệ khiến người ta phải lưu tâm.",
+    "explanation": "Dùng khi bạn muốn nhận xét khách quan, chừng mực: gật đầu thừa nhận một sự thật (đã vào xuân, làm việc từ xa, là chuyên gia) rồi ngay sau đó kéo người nghe về thực tế vẫn còn bất cập hoặc rủi ro phải dè chừng.",
     "notes": "Chú thích phân biệt:\n- 〜とはいえ: Văn viết lịch sự, khách quan, mang tính cân nhắc thấu đáo.\n- 〜けれども / 〜のに: Dùng phổ thông, đời thường hơn.",
     "mistake": "Cảnh báo lỗi: Trước とはいえ không thêm だ sau danh từ (VD: 4月とはいえ, không nói 4月だとはいえ).",
     "related": [
@@ -201,32 +205,40 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "4月に入ったとはいえ、朝晩はまだまだ冷え込む。",
-        "kana": "しがつにはいったとはいえ、あさばんはまだまだひえこむ。",
-        "vi": "Dẫu nói là đã bước sang tháng tư, ban sáng và ban tối trời vẫn còn lạnh cóng.",
+        "ja": "春分を過ぎたとはいえ、峠道にはまだ雪が厚く残っている。",
+        "kana": "しゅんぶんをすぎたとはいえ、とうげみちにはまだゆきがあつくのこっている。",
+        "vi": "Dẫu nói là đã qua tiết xuân phân, trên đường đèo tuyết vẫn còn phủ dày.",
         "readings": {
-          "四月": "しがつ",
-          "入った": "はいった",
-          "朝晩": "あさばん",
-          "冷え込む": "ひえこむ"
+          "春分": "しゅんぶん",
+          "過ぎた": "すぎた",
+          "峠道": "とうげみち",
+          "雪": "ゆき",
+          "厚く": "あつく",
+          "残って": "のこって"
         }
       },
       {
-        "ja": "プロとはいえ、時には失敗することもある。",
-        "kana": "ぷろとはいえ、ときにはしっぱいすることもある。",
-        "vi": "Dẫu mang danh là dân chuyên nghiệp, đôi khi người ta vẫn có thể mắc sai lầm.",
+        "ja": "自動運転が進化したとはいえ、運転席で気を抜くわけにはいかない。",
+        "kana": "じどううんてんがしんかしたとはいえ、うんてんせきできをぬくわけにはいかない。",
+        "vi": "Dẫu công nghệ tự lái đã tiến bộ thật đấy, ngồi ghế lái vẫn không thể lơ là được.",
         "readings": {
-          "失敗": "しっぱい"
+          "自動運転": "じどううんてん",
+          "進化": "しんか",
+          "運転席": "うんてんせき",
+          "気": "き",
+          "抜く": "ぬく"
         }
       },
       {
-        "ja": "いくら便利とはいえ、AIにすべてを任せるのは危険だ。",
-        "kana": "いくらべんりとはいえ、えーあいにすべてをまかせるのはきけんだ。",
-        "vi": "Dẫu tiện lợi đến mấy chăng nữa, việc phó mặc toàn bộ cho AI là điều vô cùng nguy hiểm.",
+        "ja": "在宅勤務とはいえ、終日会議続きで息つく暇もない。",
+        "kana": "ざいたくきんむとはいえ、しゅうじつかいぎつづきでいきつくひまもない。",
+        "vi": "Mang tiếng làm việc ở nhà nhưng họp hành liên miên cả ngày đến mức chẳng kịp thở.",
         "readings": {
-          "便利": "べんり",
-          "任せる": "まかせる",
-          "危険": "きけん"
+          "在宅勤務": "ざいたくきんむ",
+          "終日": "しゅうじつ",
+          "会議続き": "かいぎつづき",
+          "息つく": "いきつく",
+          "暇": "ひま"
         }
       }
     ],
@@ -350,10 +362,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜とあって",
     "title": "Chính vì hoàn cảnh đặc biệt nên kết quả đương nhiên",
     "level": "N1",
-    "position": 303,
-    "meaning": "【〜とあって】Chính vì ở vào một tình huống hoặc dịp đặc biệt hiếm có, nên việc xảy ra ở vế sau là điều hoàn toàn hiển nhiên, dễ hiểu",
+    "position": 403,
+    "meaning": "【Thể thường＋とあって】Lý giải vì sao cảnh tượng nhộn nhịp, đông đúc hoặc phản ứng rầm rộ ở vế sau xảy ra — đơn giản là vì đúng vào một dịp hiếm có hoặc tin nóng",
     "formation": "Thể thường (V/A/N) + とあって (N và Aな thường đi trực tiếp: Nとあって)",
-    "explanation": "Dùng nhiều trên bản tin báo chí, thời sự để giải thích không khí náo nhiệt, đông đúc hoặc sự kiện đặc biệt thu hút đông đảo người tham gia.",
+    "explanation": "Dùng khi bạn đóng vai người quan sát, tường thuật giải thích hợp tình hợp lý vì sao cả đám đông đổ xô đi mua, kéo tới chật kín hay háo hức đến vậy: tất cả là nhờ sức hút của hoàn cảnh đặc biệt đó.",
     "notes": "Chú thích phân biệt:\n- 〜とあって: Dùng cho tình huống đặc biệt của xã hội hoặc đám đông, không dùng cho lý do vụn vặt cá nhân người nói.\n- 〜ので / 〜から: Nguyên nhân thông thường đời sống.",
     "mistake": "Cảnh báo lỗi: Vế sau thường là trạng thái khách quan (đông đúc, náo nhiệt, bán chạy), không dùng câu mệnh lệnh hay yêu cầu (sai: 夏休みとあって勉強しなさい).",
     "related": [
@@ -362,36 +374,43 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "夏休み最初の週末とあって、プールは家族連れで大混雑している。",
-        "kana": "なつやすみさいしょのしゅうまつとあって、ぷーるはかぞくづれでだいこんざつしている。",
-        "vi": "Chính vì là dịp cuối tuần đầu tiên của kỳ nghỉ hè, hồ bơi đông nghịt các gia đình đến vui chơi.",
+        "ja": "老舗百貨店の閉店セールとあって、開店前から長蛇の列ができた。",
+        "kana": "しにせひゃっかてんのへいてんせーるとあって、かいてんまえからちょうだのれつができた。",
+        "vi": "Chính vì là đợt giảm giá đóng cửa của trung tâm thương mại lâu đời, dòng người xếp hàng dài dằng dặc đã hình thành từ trước giờ mở cửa.",
         "readings": {
-          "夏休み": "なつやすみ",
-          "最初": "さいしょ",
-          "週末": "しゅうまつ",
-          "家族連れ": "かぞくづれ",
-          "大混雑": "だいこんざつ"
+          "老舗百貨店": "しにせひゃっかてん",
+          "閉店": "へいてん",
+          "開店前": "かいてんまえ",
+          "長蛇": "ちょうだ",
+          "列": "れつ"
         }
       },
       {
-        "ja": "人気アイドルの初コンサートとあって、チケットは即日完売した。",
-        "kana": "にんきあいどるのはつこんさーととあって、ちけっとはそくじつかんばいした。",
-        "vi": "Chính vì là buổi hòa nhạc đầu tay của thần tượng nổi tiếng, vé đã bán sạch veo ngay trong ngày.",
+        "ja": "十年ぶりの皆既日食が見られるとあって、天文台には見学者が押し寄せた。",
+        "kana": "じゅうねんぶりのかいきにっしょくがみられるとあって、てんもんだいにはけんがくしゃがおしよせた。",
+        "vi": "Nghe tin sau mười năm mới lại thấy nhật thực toàn phần, khách tham quan đã đổ dồn về đài thiên văn.",
         "readings": {
-          "人気": "にんき",
-          "初": "はつ",
-          "即日完売": "そくじつかんばい"
+          "十年": "じゅうねん",
+          "皆既日食": "かいきにっしょく",
+          "見られる": "みられる",
+          "天文台": "てんもんだい",
+          "見学者": "けんがくしゃ",
+          "押し寄せた": "おしよせた"
         }
       },
       {
-        "ja": "有名シェフが来日するとあって、レストランには予約が殺到している。",
-        "kana": "ゆうめいしぇふがらいにちするとあって、れすとらんにはよやくがさっとうしている。",
-        "vi": "Vì đầu bếp danh tiếng sang Nhật nên các cuộc gọi đặt bàn đổ dồn về nhà hàng tới tấp.",
+        "ja": "郷土の選手が金メダルを取ったとあって、駅前は祝福の歓声に沸いた。",
+        "kana": "きょうどのせんしゅがきんめだるをとったとあって、えきまえはしゅくふくのかんせいにわいた。",
+        "vi": "Chính vì vận động viên quê nhà giành huy chương vàng, khu vực trước nhà ga vỡ òa trong tiếng reo hò chúc mừng.",
         "readings": {
-          "有名": "ゆうめい",
-          "来日": "らいにち",
-          "予約": "よやく",
-          "殺到": "さっとう"
+          "郷土": "きょうど",
+          "選手": "せんしゅ",
+          "金": "きん",
+          "取った": "とった",
+          "駅前": "えきまえ",
+          "祝福": "しゅくふく",
+          "歓声": "かんせい",
+          "沸いた": "わいた"
         }
       }
     ],
@@ -515,10 +534,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜たるもの",
     "title": "Đã ở cương vị, thiên chức... thì phải xứng đáng",
     "level": "N1",
-    "position": 304,
-    "meaning": "【N＋たるもの】Đã là người gánh vác cương vị, vị thế cao quý, nghề nghiệp danh giá thì đạo lý đòi hỏi phải có phong thái và trách nhiệm gương mẫu tương xứng",
+    "position": 404,
+    "meaning": "【N＋たるもの】Nhắc nhở hoặc đòi hỏi một người giữ vai trò trọng trách (bác sĩ, thầy giáo, lãnh đạo) phải hành xử xứng tầm với đạo đức và danh dự nghề nghiệp",
     "formation": "N (chỉ nghề nghiệp, thân phận, cương vị cao: 医師, 教師, リーダー, 政治家) + たるもの",
-    "explanation": "Khẳng định chuẩn mực đạo đức khắt khe mà xã hội kỳ vọng vào những người đứng ở vị trí lãnh đạo hoặc nghề nghiệp có sứ mệnh cao cả.",
+    "explanation": "Dùng khi bạn muốn nhấn mạnh chuẩn mực đạo đức và phong thái gương mẫu mà người giữ cương vị lớn buộc phải giữ lấy — thường thấy khi lên dây cót tinh thần trách nhiệm hoặc nhắc nhở đầy trang nghiêm.",
     "notes": "Chú thích phân biệt:\n- 〜たるもの: Vế sau luôn là câu khẳng định đạo nghĩa: 〜べきだ, 〜ねばならない, 〜てはならない.\n- 〜として: Trung tính, dùng cho mọi vai trò chức năng (với tư cách là học sinh).",
     "mistake": "Cảnh báo lỗi: Không dùng cho các vị trí bình thường hoặc đồ vật vô tri (không nói 店員たるもの hay 携帯たるもの).",
     "related": [
@@ -527,36 +546,41 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "医者たるもの、患者の命を最優先に考えるべきだ。",
-        "kana": "いしゃたるもの、かんじゃのいのちをさいゆうせんにかんがえるべきだ。",
-        "vi": "Đã là người thầy thuốc thì phải đặt tính mạng của người bệnh lên trên hết.",
+        "ja": "記者たるもの、権力に屈せず事実だけを報じる姿勢が求められる。",
+        "kana": "きしゃたるもの、けんりょくにくっせずじじつだけをほうじるしせいがもとめられる。",
+        "vi": "Đã làm nhà báo thì cần giữ thái độ không khuất phục trước quyền lực và chỉ đưa tin đúng sự thật.",
         "readings": {
-          "医者": "いしゃ",
-          "患者": "かんじゃ",
-          "命": "いのち",
-          "最優先": "さいゆうせん"
+          "記者": "きしゃ",
+          "権力": "けんりょく",
+          "屈せず": "くっせず",
+          "事実": "じじつ",
+          "報じる": "ほうじる",
+          "姿勢": "しせい",
+          "求め": "もとめ"
         }
       },
       {
-        "ja": "一国のリーダーたるもの、国民の安全に全責任を負わねばならない。",
-        "kana": "いっこくのりーだーたるもの、こくみんのあんぜんにぜんせきにんをおわねばならない。",
-        "vi": "Đã là bậc lãnh tụ của một quốc gia thì phải gánh vác toàn bộ trách nhiệm đối với sự an nguy của nhân dân.",
+        "ja": "船長たるもの、非常時こそ乗客全員を落ち着かせるべきだ。",
+        "kana": "せんちょうたるもの、ひじょうじこそじょうきゃくぜんいんをおちつかせるべきだ。",
+        "vi": "Đã là thuyền trưởng, chính lúc nguy cấp lại càng phải giữ cho toàn bộ hành khách bình tĩnh.",
         "readings": {
-          "一国": "いっこく",
-          "国民": "こくみん",
-          "安全": "あんぜん",
-          "責任": "せきにん"
+          "船長": "せんちょう",
+          "非常時": "ひじょうじ",
+          "乗客全員": "じょうきゃくぜんいん",
+          "落ち着かせる": "おちつかせる"
         }
       },
       {
-        "ja": "教育者たるもの、常に自らの行動を厳しく律するべきである。",
-        "kana": "きょういくしゃたるもの、つねにみずからのこうどうをきびしくりっするべきである。",
-        "vi": "Đã là người làm công tác giáo dục thì phải luôn nghiêm khắc kỷ luật chính hành vi của mình.",
+        "ja": "指導者たるもの、部下の失敗を自分の責任として受け止めねばならない。",
+        "kana": "しどうしゃたるもの、ぶかのしっぱいをじぶんのせきにんとしてうけとめねばならない。",
+        "vi": "Đã ở cương vị người dẫn dắt thì phải xem sai sót của cấp dưới là trách nhiệm của chính mình.",
         "readings": {
-          "教育者": "きょういくしゃ",
-          "常に": "つねに",
-          "行動": "こうどう",
-          "律する": "りっする"
+          "指導者": "しどうしゃ",
+          "部下": "ぶか",
+          "失敗": "しっぱい",
+          "自分": "じぶん",
+          "責任": "せきにん",
+          "受け止め": "うけとめ"
         }
       }
     ],
@@ -680,10 +704,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜ならでは・ならではの",
     "title": "Chỉ có ở / Độc nhất vô nhị chỉ có",
     "level": "N1",
-    "position": 305,
-    "meaning": "【N＋ならでは（の＋N）】Chỉ có riêng ở đối tượng đó mới có được nét đặc sắc, hương vị, phong cách độc đáo tuyệt vời mà không nơi nào khác bắt chước được",
+    "position": 405,
+    "meaning": "【N＋ならでは（の＋N）】Khen ngợi nét tinh túy, hương vị hoặc trải nghiệm đặc sắc chỉ riêng một nơi, một nghề hay một người mới làm ra nổi",
     "formation": "N + ならでは\nBổ nghĩa cho danh từ: N1 + ならではの + N2",
-    "explanation": "Dùng để khen ngợi tán dương phẩm chất tinh túy độc bản: chỉ có ở Nhật Bản, chỉ có ở truyền thống lâu đời, chỉ có bàn tay nghệ nhân đó.",
+    "explanation": "Dùng khi bạn muốn tán dương giá trị độc bản khó thay thế — kiểu như hương vị chỉ quán cổ truyền mới nấu ra, hay cách diễn đạt rất riêng chỉ dân bản xứ mới nghĩ tới.",
     "notes": "Chú thích phân biệt:\n- 〜ならでは: Luôn mang nghĩa KHEN NGỢI tích cực, tôn vinh nét riêng có.\n- 〜に限り: Quy định giới hạn hành chính (chỉ giảm giá cho học sinh).",
     "mistake": "Cảnh báo lỗi: Không bao giờ dùng ならでは cho nét tiêu cực hoặc chê bai (sai: 彼の怠慢ならではの失敗).",
     "related": [
@@ -692,36 +716,43 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "これは京都ならではの伝統的な風情が漂う景色だ。",
-        "kana": "これはきょうとならではのでんとうてきなふぜいがただようけしきだ。",
-        "vi": "Đây là phong cảnh toát lên nét thi vị hoài cổ chỉ có ở Kyoto.",
+        "ja": "これは港町ならではの新鮮な魚介を味わえる朝市だ。",
+        "kana": "これはみなとまちならではのしんせんなぎょかいをあじわえるあさいちだ。",
+        "vi": "Đây là phiên chợ sáng nơi bạn có thể thưởng thức hải sản tươi ngon đúng chất riêng của thị trấn cảng biển.",
         "readings": {
-          "京都": "きょうと",
-          "伝統的": "でんとうてき",
-          "風情": "ふぜい",
-          "景色": "けしき"
+          "港町": "みなとまち",
+          "新鮮": "しんせん",
+          "魚介": "ぎょかい",
+          "味わえる": "あじわえる",
+          "朝市": "あさいち"
         }
       },
       {
-        "ja": "手作りならではの温かみと素朴な味わいがある。",
-        "kana": "てづくりならではのあたたかみとそぼくなあじわいがある。",
-        "vi": "Món ăn có được hơi ấm và hương vị mộc mạc chỉ có được từ đồ tự tay làm thủ công.",
+        "ja": "木造建築ならではの落ち着いた香りと柔らかな手触りが魅力だ。",
+        "kana": "もくぞうけんちくならではのおちついたかおりとやわらかなてざわりがみりょくだ。",
+        "vi": "Hương gỗ dịu nhẹ và cảm giác ấm áp dưới tay chỉ có ở nhà gỗ mới mang lại sức hút riêng như thế.",
         "readings": {
-          "手作り": "てづくり",
-          "温かみ": "あたたかみ",
-          "素朴": "そぼく",
-          "味わい": "あじわい"
+          "木造建築": "もくぞうけんちく",
+          "落ち着いた": "おちついた",
+          "香り": "かおり",
+          "柔らかな": "やわらかな",
+          "手触り": "てざわり",
+          "魅力": "みりょく"
         }
       },
       {
-        "ja": "一流プロならではの華麗な技に観客は見とれた。",
-        "kana": "いちりゅうぷろならではのかれいなわざにかんきゃくはみとれた。",
-        "vi": "Khán giả say sưa chiêm ngưỡng kỹ nghệ điêu luyện chỉ có ở các tuyển thủ nhà nghề đỉnh cao.",
+        "ja": "長年現場を見続けた職人ならではの鋭い勘が、不良品を見抜いた。",
+        "kana": "ながねんげんばをみつづけたしょくにんならではのするどいかんが、ふりょうひんをみぬいた。",
+        "vi": "Chính trực giác sắc bén chỉ có ở người thợ bám xưởng lâu năm mới nhận ra ngay sản phẩm lỗi.",
         "readings": {
-          "一流": "いちりゅう",
-          "華麗": "かれい",
-          "技": "わざ",
-          "観客": "かんきゃく"
+          "長年": "ながねん",
+          "現場": "げんば",
+          "見続けた": "みつづけた",
+          "職人": "しょくにん",
+          "鋭い": "するどい",
+          "勘": "かん",
+          "不良品": "ふりょうひん",
+          "見抜いた": "みぬいた"
         }
       }
     ],
@@ -845,10 +876,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜をおいて〜ない",
     "title": "Ngoài... ra thì không còn ai xứng đáng hơn",
     "level": "N1",
-    "position": 306,
-    "meaning": "【N＋をおいて〜ない】Ngoài người này / phương án này ra thì không một ai khác có đủ tư cách, phẩm chất để đảm đương hay sánh bằng",
+    "position": 406,
+    "meaning": "【N＋をおいて〜ない】Đề cử hoặc khẳng định một người hay một giải pháp là lựa chọn số một duy nhất không ai có thể thay thế được",
     "formation": "N + をおいて + (他には) + V thể phủ định (ない / いない)",
-    "explanation": "Cách diễn đạt ca ngợi tột đỉnh sự độc nhất và không thể thay thế của một cá nhân, tác phẩm hay giải pháp trong một tình thế quyết định.",
+    "explanation": "Dùng khi bạn muốn chốt hạ dứt khoát ai là người gánh vác tốt nhất hoặc đâu là con đường duy nhất: bỏ người này hoặc cách này ra thì không còn ai hay cách nào kham nổi nữa.",
     "notes": "Chú thích phân biệt:\n- 〜をおいて: Đánh giá cao nhất một đối tượng cụ thể (người đảm nhiệm vai trò này chỉ có thể là anh ấy).\n- 〜のほかに: Liệt kê trừ ra bình thường trong toán học hay sự vụ.",
     "mistake": "Cảnh báo lỗi: Vế sau luôn luôn bắt buộc kết thúc bằng thể phủ định (ない, いない, 考えられない).",
     "related": [
@@ -857,33 +888,41 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "この大役を務められる人物は、彼をおいて他にはいない。",
-        "kana": "このたいやくをつとめられるじんぶつは、かれをおいてほかにはいない。",
-        "vi": "Người có thể đảm đương trọng trách to lớn này, ngoài anh ấy ra thì không còn ai khác.",
+        "ja": "この難航する交渉をまとめられるのは、佐藤さんをおいて他にいない。",
+        "kana": "このなんこうするこうしょうをまとめられるのは、さとうさんをおいてほかにいない。",
+        "vi": "Người có thể thu xếp ổn thỏa cuộc đàm phán đầy bế tắc này, ngoài anh Sato ra không còn ai khác.",
         "readings": {
-          "大役": "たいやく",
-          "務められる": "つとめられる",
-          "人物": "じんぶつ",
-          "彼": "かれ"
+          "難航": "なんこう",
+          "交渉": "こうしょう",
+          "佐藤": "さとう",
+          "他": "ほか"
         }
       },
       {
-        "ja": "今度のプロジェクトのリーダーには、山田さんをおいて適任者はいない。",
-        "kana": "こんどのぷろじぇくとのりーだーには、やまださんをおいててきにんしゃはいない。",
-        "vi": "Cho vị trí trưởng dự án lần này, ngoài anh Yamada ra không ai là người phù hợp hơn.",
+        "ja": "古典音楽の真髄を弾きこなせる演奏家は、あの巨匠をおいて見当たらない。",
+        "kana": "こてんおんがくのしんずいをひきこなせるえんそうかは、あのきょしょうをおいてみあたらない。",
+        "vi": "Nghệ sĩ có thể lột tả trọn vẹn tinh túy của nhạc cổ điển, ngoài bậc danh thủ đó ra chẳng tìm đâu thấy người thứ hai.",
         "readings": {
-          "適任者": "てきにんしゃ"
+          "古典音楽": "こてんおんがく",
+          "真髄": "しんずい",
+          "弾きこなせる": "ひきこなせる",
+          "演奏家": "えんそうか",
+          "巨匠": "きょしょう",
+          "見当たらない": "みあたらない"
         }
       },
       {
-        "ja": "世界平和を実現する道は、対話をおいて他にない。",
-        "kana": "せかいへいわをじつげんするみちは、たいわをおいてほかにはない。",
-        "vi": "Con đường để kiến tạo hòa bình thế giới, ngoài đối thoại ra chẳng còn cách nào khác.",
+        "ja": "両地域の誤解を解く手段は、直接の対話をおいて他にない。",
+        "kana": "りょうちいきのごかいをとくしゅだんは、ちょくせつのたいわをおいてほかにない。",
+        "vi": "Biện pháp để tháo gỡ hiểu lầm giữa hai khu vực ngoài đối thoại trực tiếp ra chẳng còn cách nào khác.",
         "readings": {
-          "世界平和": "せかいへいわ",
-          "実現": "じつげん",
-          "道": "みち",
-          "対話": "たいわ"
+          "両地域": "りょうちいき",
+          "誤解": "ごかい",
+          "解く": "とく",
+          "手段": "しゅだん",
+          "直接": "ちょくせつ",
+          "対話": "たいわ",
+          "他": "ほか"
         }
       }
     ],
@@ -1007,10 +1046,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜を踏まえて",
     "title": "Dựa trên cơ sở / Tiền đề kinh nghiệm thực tiễn",
     "level": "N1",
-    "position": 307,
-    "meaning": "【N＋を踏まえて】Lấy các số liệu, bài học kinh nghiệm, ý kiến đóng góp hoặc kết quả điều tra thực tế làm điểm tựa vững chắc để xây dựng kế hoạch, chính sách mới",
+    "position": 407,
+    "meaning": "【N＋を踏まえて】Cân nhắc đầy đủ số liệu khảo sát, bài học cũ hay tình hình hiện tại làm nền rồi mới đưa ra quyết định hoặc kế hoạch tiếp theo",
     "formation": "N + を踏まえて / を踏まえ (văn phong báo cáo)\nBổ nghĩa cho danh từ: N1 + を踏まえた + N2",
-    "explanation": "Dùng trong quản trị doanh nghiệp, hoạch định chính sách nhà nước và nghiên cứu khoa học: thể hiện cách tiếp cận bài bản, có căn cứ thực chứng.",
+    "explanation": "Dùng khi bạn trình bày một phương án hoặc bước đi mới có căn cứ đàng hoàng — cho người nghe thấy mình đã rút kinh nghiệm từ chuyện trước hoặc đã lắng nghe góp ý rồi mới chốt.",
     "notes": "Chú thích phân biệt:\n- 〜を踏まえて: Căn cứ vào dữ liệu, tiền đề thực tế và bài học xương máu trong quá khứ.\n- 〜をもとに: Lấy nguyên liệu, chất liệu để sáng tác hoặc tạo ra sản phẩm mới.",
     "mistake": "Cảnh báo lỗi: Danh từ đi trước を踏まえて là những khái niệm trừu tượng (kết quả, kinh nghiệm, ý kiến, luật pháp), không đi với vật liệu vật lý thô (như gỗ, sắt, bột mì).",
     "related": [
@@ -1019,35 +1058,44 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "前回の失敗を踏まえて、業務プロセスの全面的な見直しを行った。",
-        "kana": "ぜんかいのしっぱいをふまえて、ぎょうむぷろせすのぜんめんてきなみなおしをおこなった。",
-        "vi": "Rút ra bài học từ thất bại lần trước, chúng tôi đã tiến hành rà soát lại toàn bộ quy trình làm việc.",
+        "ja": "昨年の台風被害を踏まえて、堤防のかさ上げ工事が始まった。",
+        "kana": "さくねんのたいふうひがいをふまえて、ていぼうのかさあげこうじがはじまった。",
+        "vi": "Rút kinh nghiệm từ thiệt hại bão năm ngoái, công trình tôn cao đê điều đã được khởi công.",
         "readings": {
-          "前回": "ぜんかい",
-          "失敗": "しっぱい",
-          "業務": "ぎょうむ",
-          "見直し": "みなおし"
+          "昨年": "さくねん",
+          "台風被害": "たいふうひがい",
+          "踏まえて": "ふまえて",
+          "堤防": "ていぼう",
+          "上げ": "あげ",
+          "工事": "こうじ",
+          "始まった": "はじまった"
         }
       },
       {
-        "ja": "アンケートの結果を踏まえ、新商品の開発方針を決定した。",
-        "kana": "あんけーとのけっかをふまえ、しんしょうひんのかいはつほうしんをけっていした。",
-        "vi": "Dựa trên kết quả khảo sát ý kiến khách hàng, chúng tôi đã quyết định định hướng phát triển sản phẩm mới.",
+        "ja": "試作品への要望を踏まえ、操作ボタンの配置を大きく見直した。",
+        "kana": "しさくひんへのようぼうをふまえ、そうさぼたんのはいちをおおきくみなおした。",
+        "vi": "Dựa trên góp ý đối với bản thử nghiệm, chúng tôi đã điều chỉnh lại đáng kể cách bố trí nút bấm.",
         "readings": {
-          "結果": "けっか",
-          "新商品": "しんしょうひん",
-          "開発方針": "かいはつほうしん"
+          "試作品": "しさくひん",
+          "要望": "ようぼう",
+          "踏まえ": "ふまえ",
+          "操作": "そうさ",
+          "配置": "はいち",
+          "大きく": "おおきく",
+          "見直した": "みなおした"
         }
       },
       {
-        "ja": "住民の意見を踏まえた都市計画を推進していく方針だ。",
-        "kana": "じゅうみんのいけんをふまえたとしけいかくをすいしんしていくほうしんだ。",
-        "vi": "Định hướng của chúng tôi là thúc đẩy quy hoạch đô thị trên cơ sở tiếp thu ý kiến của người dân.",
+        "ja": "医療現場の実態を踏まえた制度改正が、ようやく議会で可決された。",
+        "kana": "いりょうげんばのじったいをふまえたせいどかいせいが、ようやくぎかいでかけつされた。",
+        "vi": "Bản sửa đổi cơ chế xuất phát từ thực trạng tuyến đầu y tế cuối cùng cũng được nghị viện thông qua.",
         "readings": {
-          "住民": "じゅうみん",
-          "意見": "いけん",
-          "都市計画": "としけいかく",
-          "推進": "すいしん"
+          "医療現場": "いりょうげんば",
+          "実態": "じったい",
+          "踏まえた": "ふまえた",
+          "制度改正": "せいどかいせい",
+          "議会": "ぎかい",
+          "可決": "かけつ"
         }
       }
     ],
@@ -1171,10 +1219,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜と相まって",
     "title": "Cộng hưởng với / Kết hợp cùng tạo nên tác động lớn",
     "level": "N1",
-    "position": 308,
-    "meaning": "【N1＋と相まって / が相まって】Yếu tố A kết hợp cộng hưởng cùng với yếu tố B tạo nên hiệu ứng nhân đôi, mang lại kết quả vượt trội (tích cực hoặc tiêu cực)",
+    "position": 408,
+    "meaning": "【N1＋と相まって / が相まって】Giải thích kết quả ấn tượng (hoặc hậu quả nặng nề) nảy sinh từ sự cộng hưởng ăn khớp giữa hai yếu tố cùng lúc",
     "formation": "N + と相まって / が相まって\nBổ nghĩa cho danh từ: N1 + と相まった + N2",
-    "explanation": "Diễn tả sự hòa quyện tác động qua lại giữa hai hoặc nhiều nguyên nhân khách quan, khiến sự việc chuyển biến mạnh mẽ hơn nhiều lần.",
+    "explanation": "Dùng khi một nguyên nhân đơn lẻ chưa đủ tạo ra sức nặng đó, mà chính nhờ hai yếu tố gặp nhau, đẩy tác động lên gấp bội — có thể khen một bức tranh tuyệt mỹ hay phân tích nguyên nhân kép của một cuộc khủng hoảng.",
     "notes": "Chú thích phân biệt:\n- 〜と相まって: Tác động cộng hưởng tương hỗ (ánh trăng hòa cùng tiếng sóng biển tạo nên khung cảnh lãng mạn).\n- 〜とともに: Cùng đồng thời diễn ra (anh cùng tôi bước đi).",
     "mistake": "Cảnh báo lỗi: Đi với hai nhân tố cùng tồn tại, không dùng cho sự việc diễn ra trước sau đứt đoạn.",
     "related": [
@@ -1183,36 +1231,50 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "美しい紅葉が秋の澄んだ青空と相まって、息をのむ絶景を作り出している。",
-        "kana": "うつくしいこうようがあきのすんだあおぞらとあいまって、いきをのむぜっけいをつくりだしている。",
-        "vi": "Sắc lá đỏ tuyệt mỹ hòa quyện cùng bầu trời thu xanh trong đã tạo nên một tuyệt cảnh làm nức lòng người.",
+        "ja": "竹林を通り抜ける風の音が夕暮れの灯りと相まって、幻想的な空間を生み出していた。",
+        "kana": "ちくりんをとおりぬけるかぜのおとがゆうぐれのあかりとあいまって、げんそうてきなくうかんをうみだしていた。",
+        "vi": "Tiếng gió luồn qua rừng trúc hòa quyện cùng ánh đèn chạng vạng tạo nên một không gian huyền ảo mê hoặc.",
         "readings": {
-          "紅葉": "こうよう",
-          "秋": "あき",
-          "澄んだ": "すんだ",
-          "青空": "あおぞら",
-          "絶景": "ぜっけい"
+          "竹林": "ちくりん",
+          "通り抜ける": "とおりぬける",
+          "風": "かぜ",
+          "音": "おと",
+          "夕暮れ": "ゆうぐれ",
+          "灯り": "あかり",
+          "相まって": "あいまって",
+          "幻想的": "げんそうてき",
+          "空間": "くうかん",
+          "生み出して": "うみだして"
         }
       },
       {
-        "ja": "厳しい猛暑が水不足と相まって、農作物に深刻な被害をもたらした。",
-        "kana": "きびしいもうしょがみずぶそくとあいまって、のうさくぶつにしんこくなひがいをもたらした。",
-        "vi": "Nắng nóng gay gắt cộng hưởng với tình trạng thiếu nước đã gây thiệt hại nghiêm trọng cho cây trồng.",
+        "ja": "原油高が輸送コストの上昇と相まって、食料品の値上げに拍車をかけている。",
+        "kana": "げんゆだかがゆそうこすとのじょうしょうとあいまって、しょくりょうひんのねあげにはくしゃをかけている。",
+        "vi": "Giá dầu thô tăng cộng hưởng với chi phí vận chuyển leo thang đang đẩy giá thực phẩm tăng vọt thêm nữa.",
         "readings": {
-          "猛暑": "もうしょ",
-          "水不足": "みずぶそく",
-          "農作物": "のうさくぶつ",
-          "深刻": "しんこく"
+          "原油高": "げんゆだか",
+          "輸送": "ゆそう",
+          "上昇": "じょうしょう",
+          "相まって": "あいまって",
+          "食料品": "しょくりょうひん",
+          "値上げ": "ねあげ",
+          "拍車": "はくしゃ"
         }
       },
       {
-        "ja": "本人の才能と絶え間ない努力とが相まって、ついに世界チャンピオンに輝いた。",
-        "kana": "ほんにんのさいのうとたえまないどりょくとがあいまって、ついにせかいちゃんぴおんにかがやいた。",
-        "vi": "Tài năng thiên bẩm hòa cùng những nỗ lực không ngừng nghỉ đã giúp anh tỏa sáng giành ngôi vô địch thế giới.",
+        "ja": "斬新な脚本と俳優の迫真の演技が相まって、舞台は大成功を収めた。",
+        "kana": "ざんしんなきゃくほんとはいゆうのはくしんのえんぎがあいまって、ぶたいはだいせいこうをおさめた。",
+        "vi": "Kịch bản táo bạo hòa cùng diễn xuất chân thực đầy nội lực của diễn viên đã giúp vở kịch gặt hái thành công vang dội.",
         "readings": {
-          "才能": "さいのう",
-          "努力": "どりょく",
-          "輝いた": "かがやいた"
+          "斬新": "ざんしん",
+          "脚本": "きゃくほん",
+          "俳優": "はいゆう",
+          "迫真": "はくしん",
+          "演技": "えんぎ",
+          "相まって": "あいまって",
+          "舞台": "ぶたい",
+          "大成功": "だいせいこう",
+          "収めた": "おさめた"
         }
       }
     ],
@@ -1336,10 +1398,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜極まる・極まりない",
     "title": "Cực kỳ / Vô cùng... không gì sánh nổi",
     "level": "N1",
-    "position": 309,
-    "meaning": "【Aな＋極まる / 極まりない】Đạt đến mức độ tột cùng, tột đỉnh (thường dùng cho các tính từ cảm xúc tiêu cực, nguy hiểm, phẫn nộ hoặc thiếu thận trọng)",
+    "position": 409,
+    "meaning": "【Aな＋極まる / 極まりない】Nhấn mạnh mức độ đạt ngưỡng cực hạn — thường dùng để lên án thái độ vô lễ, liều lĩnh hoặc phản ứng bực bội đến tột đỉnh",
     "formation": "Aな (bỏ な) + 極まる / 極まりない\n* Ngoại lệ: Tính từ đuôi い có dạng cổ: 感極まる (xúc động trào dâng)",
-    "explanation": "Diễn tả trạng thái hoặc hành vi đã chạm đến giới hạn cao nhất không thể vượt qua: vô cùng nguy hiểm, cực kỳ vô lễ, tột cùng bất cẩn.",
+    "explanation": "Dùng khi bạn không chỉ thấy khó chịu nhẹ mà thật sự bức xúc, kinh hãi hoặc xúc động dâng trào tới giới hạn cuối cùng (riêng 感極まる dùng cho xúc động nghẹn ngào).",
     "notes": "Chú thích phân biệt:\n- 〜極まる / 極まりない: Dùng chủ yếu cho đánh giá tiêu cực nghiêm trọng (失礼極まりない, 危険極まる, 不愉快極まりない).\n- 〜この上ない: Có thể dùng cho cả điều vô cùng hạnh phúc tốt đẹp.",
     "mistake": "Cảnh báo lỗi: Cả 極まる (khẳng định) và 極まりない (phủ định hình thức) đều mang cùng MỘT ý nghĩa nhấn mạnh mức độ tột đỉnh.",
     "related": [
@@ -1348,38 +1410,47 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "あの男の態度は、失礼極まりない。二度と会いたくない。",
-        "kana": "あのおとこのたいどは、しつれいきわまりない。にどとあいたくない。",
-        "vi": "Thái độ của gã đàn ông đó vô lễ cùng cực. Tôi không bao giờ muốn gặp lại nữa.",
+        "ja": "確認もせずに機密書類を外部へ送るとは、不注意極まりない。",
+        "kana": "かくにんもせずにきみつしょるいをがいぶへおくるとは、ふちゅういきわまりない。",
+        "vi": "Gửi tài liệu mật ra ngoài mà chẳng thèm kiểm tra lại thì đúng là bất cẩn đến mức hết thuốc chữa.",
         "readings": {
-          "男": "おとこ",
-          "態度": "たいど",
-          "失礼": "しつれい",
-          "二度と": "にどと"
+          "確認": "かくにん",
+          "機密書類": "きみつしょるい",
+          "外部": "がいぶ",
+          "送る": "おくる",
+          "不注意": "ふちゅうい",
+          "極まりない": "きわまりない"
         }
       },
       {
-        "ja": "命綱もつけずに高所で作業するなんて、危険極まる行為だ。",
-        "kana": "いのちづなもつけずにこうしょでさぎょうするなんて、きけんきわまるこういだ。",
-        "vi": "Làm việc trên cao mà không thắt dây an toàn thì đúng là một hành vi nguy hiểm tột độ.",
+        "ja": "荒波の日に漁船を出すなど、無謀極まる判断と言うほかない。",
+        "kana": "あらなみのひにぎょせんをだすなど、むぼうきわまるはんだんというほかない。",
+        "vi": "Cho tàu cá ra khơi đúng ngày sóng dữ chẳng thể gọi gì khác ngoài một quyết định liều lĩnh tột độ.",
         "readings": {
-          "命綱": "いのちづな",
-          "高所": "こうしょ",
-          "作業": "さぎょう",
-          "危険": "きけん",
-          "行為": "こうい"
+          "荒波": "あらなみ",
+          "日": "ひ",
+          "漁船": "ぎょせん",
+          "出す": "だす",
+          "無謀": "むぼう",
+          "極まる": "きわまる",
+          "判断": "はんだん",
+          "言う": "いう",
+          "他": "ほか"
         }
       },
       {
-        "ja": "優勝の瞬間、監督は感極まって涙を流した。",
-        "kana": "ゆうしょうのしゅんかん、かんとくはかんきわまってなみだをながした。",
-        "vi": "Đúng khoảnh khắc đội nhà vô địch, vị huấn luyện viên xúc động tột cùng bật khóc.",
+        "ja": "別れの挨拶を終えた瞬間、教え子たちは感極まって肩を抱き合った。",
+        "kana": "わかれのあいさつをおえたしゅんかん、おしえごたちはかんきわまってかたをだきあった。",
+        "vi": "Ngay khoảnh khắc dứt lời chào tạm biệt, lũ học trò xúc động nghẹn ngào ôm chầm lấy vai nhau.",
         "readings": {
-          "優勝": "ゆうしょう",
+          "別れ": "わかれ",
+          "挨拶": "あいさつ",
+          "終えた": "おえた",
           "瞬間": "しゅんかん",
-          "監督": "かんとく",
+          "教え子": "おしえご",
           "感極まって": "かんきわまって",
-          "涙": "なみだ"
+          "肩": "かた",
+          "抱き合った": "だきあった"
         }
       }
     ],
@@ -1503,10 +1574,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜に至る・に至っては・に至るまで",
     "title": "Đạt tới / Đến mức / Đến cả trường hợp",
     "level": "N1",
-    "position": 310,
-    "meaning": "【Dạng 1: 〜に至る】Diễn tiến đạt tới một kết cục, tình thế cực hạn\n【Dạng 2: 〜に至っては】Đến mức như trường hợp cực đoan này thì thật hết nói nổi\n【Dạng 3: 〜から〜に至るまで】Từ A cho đến tận cả B (phạm vi bao quát toàn diện)",
+    "position": 410,
+    "meaning": "【Dạng 1: 〜に至る】Chốt lại kết cục sau một quá trình leo thang hoặc thương lượng kéo dài\n【Dạng 2: 〜に至っては】Nêu riêng trường hợp thái quá nhất khiến người nói ngao ngán hết lời\n【Dạng 3: 〜から〜に至るまで】Bao trùm trọn vẹn từ điểm đầu tới cả chi tiết nhỏ cuối cùng",
     "formation": "【Dạng 1】V từ điển / N + に至る / に至った\n【Dạng 2】N + に至っては\n【Dạng 3】N1 + から + N2 + に至るまで",
-    "explanation": "Một trong những cấu trúc xương sống của văn phong học thuật và nhật báo: diễn tả sự leo thang của sự việc từ mức độ bình thường đến mức độ cực đoan nhất.",
+    "explanation": "Dùng khi bạn muốn vẽ ra tiến trình đi tới đích cuối của sự việc: một cuộc đàm phán cuối cùng đi đến thỏa thuận, một chuỗi thiếu sót lan đến tận chi tiết nhỏ nhất, hay chỉ đích danh một ca tệ hết chỗ nói.",
     "notes": "Chú thích phân biệt:\n- 〜に至っては: Nêu ra ví dụ tiêu biểu tồi tệ nhất, bày tỏ thái độ ngán ngẩm, bất lực.\n- 〜に至るまで: Bao quát đến tận chi tiết nhỏ nhất (từ đầu tóc đến tận ngón chân).",
     "mistake": "Cảnh báo lỗi: 〜に至る thường nói về kết cục nghiêm trọng hoặc quyết định bước ngoặt (事ここに至っては: cơ sự đã đến nước này).",
     "related": [
@@ -1515,32 +1586,43 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "事ここに至っては、もはや法的手続きを取るしかない。",
-        "kana": "ことここにいたっては、もはやほうてきてつづきをとるしかない。",
-        "vi": "Cơ sự một khi đã đến nước này thì chẳng còn cách nào khác ngoài nhờ đến pháp luật can thiệp.",
+        "ja": "何度警告しても改まらないので、ついに契約解除に至った。",
+        "kana": "なんどけいこくしてもあらたまらないので、ついにけいやくかいじょにいたった。",
+        "vi": "Nhắc nhở bao lần vẫn không sửa đổi nên rốt cuộc đã đi đến bước chấm dứt hợp đồng.",
         "readings": {
-          "事": "こと",
-          "法的手続き": "ほうてきてつづき"
+          "何度": "なんど",
+          "警告": "けいこく",
+          "改まらない": "あらたまらない",
+          "契約解除": "けいやくかいじょ",
+          "至った": "いたった"
         }
       },
       {
-        "ja": "服装から持ち物に至るまで、全て高級ブランドで固めている。",
-        "kana": "ふくそうからもちものにいたるまで、すべてこうきゅうぶらんどでかためている。",
-        "vi": "Từ trang phục cho đến tận những món đồ phụ kiện nhỏ nhất, tất cả đều được dát toàn hàng hiệu đắt tiền.",
+        "ja": "姉は料理が苦手だが、妹に至っては目玉焼きさえ作れない。",
+        "kana": "あねはりょうりがにがてだが、いもうとにいたってはめだまやきさえつくれない。",
+        "vi": "Cô chị đã vụng nấu ăn rồi, nhưng tới cô em thì đến trứng ốp la cũng chẳng làm nổi.",
         "readings": {
-          "服装": "ふくそう",
-          "持ち物": "もちもの",
-          "高級": "こうきゅう"
+          "姉": "あね",
+          "料理": "りょうり",
+          "苦手": "にがて",
+          "妹": "いもうと",
+          "至っては": "いたっては",
+          "目玉焼き": "めだまやき",
+          "作れない": "つくれない"
         }
       },
       {
-        "ja": "多くの関係者の協力を得て、ついに合意に至った。",
-        "kana": "おおくのかんけいしゃのきょうりょくをえて、ついにごういにいたった。",
-        "vi": "Nhờ sự chung tay hỗ trợ của đông đảo các bên liên quan, cuối cùng các bên đã đạt tới thỏa thuận chung.",
+        "ja": "この博物館には土器から古文書に至るまで貴重な資料が揃っている。",
+        "kana": "このはくぶつかんにはどきからこもんじょにいたるまできちょうなしりょうがそろっている。",
+        "vi": "Bảo tàng này quy tụ đủ cả tài liệu quý từ đồ gốm đất nung cho đến tận văn tự cổ.",
         "readings": {
-          "関係者": "かんけいしゃ",
-          "協力": "きょうりょく",
-          "合意": "ごうい"
+          "博物館": "はくぶつかん",
+          "土器": "どき",
+          "古文書": "こもんじょ",
+          "至る": "いたる",
+          "貴重": "きちょう",
+          "資料": "しりょう",
+          "揃って": "そろって"
         }
       }
     ],
@@ -1664,10 +1746,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜まみれ",
     "title": "Bao phủ dính đầy chất bẩn / Ngập trong nợ nần",
     "level": "N1",
-    "position": 311,
-    "meaning": "【N＋まみれ】Bề mặt cơ thể hoặc đồ vật bị bao phủ, bám dính đầy các chất dơ bẩn, nhơ nhớp (bùn, bụi, mồ hôi, máu) hoặc rơi vào cảnh khốn đốn (nợ nần chồng chất)",
+    "position": 411,
+    "meaning": "【N＋まみれ】Tả cảnh bê bết dính đầy bùn đất, dầu mỡ, mồ hôi khắp người hoặc tình cảnh ngập đầu trong nợ nần, tai tiếng",
     "formation": "N (chất bẩn dính bết: 泥, 汗, 血, 埃, 借金) + まみれ",
-    "explanation": "Diễn tả trạng thái nhơ nhuốc, bết dính toàn thân trông vô cùng nhếch nhác hoặc tình cảnh bi đát của một người bị vùi lấp trong khó khăn.",
+    "explanation": "Dùng khi bạn muốn gợi lên hình ảnh lấm lem, nhếch nhác hoặc bết dính từ đầu đến chân — từ công nhân lấm dầu máy, cầu thủ ướt đẫm mồ hôi đến người bị nợ nần bủa vây.",
     "notes": "Chú thích phân biệt:\n- 〜まみれ: Bám dính toàn chất bẩn trên bề mặt da thịt, đồ vật (泥まみれ, 血まみれ, 借金まみれ).\n- 〜だらけ: Đầy rẫy những lỗi lầm hoặc vật vụn vặt rải rác trong không gian (間違いだらけ, ゴミだらけ).\n- 〜ずくめ: Toàn những chuyện tốt lành hoặc bao trùm một tông màu trong suốt một giai đoạn (いいことずくめ, 黒ずくめ).",
     "mistake": "Cảnh báo lỗi: Tuyệt đối không dùng まみれ cho những điều tích cực hoặc điều sạch sẽ (không nói 幸せまみれ hay お金まみれ).",
     "related": [
@@ -1676,34 +1758,46 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "子供たちは泥まみれになって公園でサッカーをしている。",
-        "kana": "こどもたちはどろまみれになってこうえんでさっかーをしている。",
-        "vi": "Lũ trẻ lấm lem bùn đất khắp người đang mải mê đá bóng trong công viên.",
+        "ja": "整備士は作業着が油まみれになるのも気にせず、エンジンの修理を続けた。",
+        "kana": "せいびしはさぎょうぎがあぶらまみれになるのもきにせず、えんじんのしゅうりをつづけた。",
+        "vi": "Người thợ máy chẳng ngại bộ đồ bảo hộ dính đầy dầu nhớt, vẫn tiếp tục sửa động cơ.",
         "readings": {
-          "子供": "こども",
-          "泥": "どろ",
-          "公園": "こうえん"
+          "整備士": "せいびし",
+          "作業着": "さぎょうぎ",
+          "油": "あぶら",
+          "気": "き",
+          "修理": "しゅうり",
+          "続けた": "つづけた"
         }
       },
       {
-        "ja": "倒産した社長は、借金まみれの生活から抜け出せないでいる。",
-        "kana": "とうさんしたしゃちょうは、しゃっきんまみれのせいかつからぬけだせないでいる。",
-        "vi": "Vị giám đốc phá sản vẫn chưa thể nào thoát ra khỏi cảnh ngập ngụa nợ nần chồng chất.",
+        "ja": "真夏の練習で汗まみれになったユニフォームを、部員たちは急いで洗った。",
+        "kana": "まなつのれんしゅうであせまみれになったゆにふぉーむを、ぶいんたちはいそいであらった。",
+        "vi": "Các thành viên câu lạc bộ vội vàng giặt bộ đồng phục ướt đẫm mồ hôi sau buổi tập giữa trưa hè.",
         "readings": {
-          "倒産": "とうさん",
-          "社長": "しゃちょう",
+          "真夏": "まなつ",
+          "練習": "れんしゅう",
+          "汗": "あせ",
+          "部員": "ぶいん",
+          "急いで": "いそいで",
+          "洗った": "あらった"
+        }
+      },
+      {
+        "ja": "無計画な投資を続けた末に、彼は借金まみれになって夜逃げ同然で姿を消した。",
+        "kana": "むけいかくなとうしをつづけたすえに、かれはしゃっきんまみれになってよにげどうぜんですがたをけした。",
+        "vi": "Sau thời gian đầu tư thiếu tính toán, anh ta ngập đầu trong nợ nần rồi bỏ trốn biệt tăm ngay trong đêm.",
+        "readings": {
+          "無計画": "むけいかく",
+          "投資": "とうし",
+          "続けた": "つづけた",
+          "末": "すえ",
+          "彼": "かれ",
           "借金": "しゃっきん",
-          "生活": "せいかつ"
-        }
-      },
-      {
-        "ja": "大掃除をしたら、体中が埃まみれになってしまった。",
-        "kana": "おおそうじをしたら、からだじゅうがほこりまみれになってしまった。",
-        "vi": "Dọn dẹp tổng vệ sinh xong là toàn thân tôi bám đầy bụi bặm lấm lem.",
-        "readings": {
-          "大掃除": "おおそうじ",
-          "体中": "からだじゅう",
-          "埃": "ほこり"
+          "夜逃げ": "よにげ",
+          "同然": "どうぜん",
+          "姿": "すがた",
+          "消した": "けした"
         }
       }
     ],
@@ -1827,10 +1921,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜ずくめ",
     "title": "Toàn là điều may mắn / Toàn là một tông màu",
     "level": "N1",
-    "position": 312,
-    "meaning": "【N＋ずくめ】Toàn là / Chỉ toàn những sự kiện tốt lành, may mắn, hạnh phúc diễn ra liên tiếp trong một giai đoạn, hoặc toàn một tông màu duy nhất từ đầu đến chân",
+    "position": 412,
+    "meaning": "【Dạng 1: Sự việc＋ずくめ】Kể một chuỗi toàn tin vui, điều tốt đẹp hay đãi ngộ sang trọng nối tiếp nhau không dứt\n【Dạng 2: Màu sắc＋ずくめ】Tả vẻ ngoài diện nguyên một tông màu đồng bộ từ đầu đến chân",
     "formation": "N (thường là: いいこと, 結構なこと, 幸運, 黒, 白) + ずくめ",
-    "explanation": "Bày tỏ tâm trạng hân hoan tột cùng khi vận may mỉm cười liên tục, hoặc mô tả một diện mạo mang một màu sắc đồng nhất từ trên xuống dưới.",
+    "explanation": "Dùng khi bạn muốn nhấn mạnh cảm giác choáng ngợp trước một chuỗi chuyện hanh thông, toàn hàng cao cấp, hoặc khắc họa hình ảnh một người diện nguyên cây trắng, cây đen đầy ấn tượng.",
     "notes": "Chú thích phân biệt:\n- 〜ずくめ: Chủ yếu là ĐIỀU TỐT LÀNH may mắn (いいことずくめ), hoặc màu sắc (黒ずくめの男: gã đàn ông mặc nguyên cây đen bí ẩn).\n- 〜まみれ: Dính đầy chất bẩn dơ dớp.\n- 〜だらけ: Toàn sai sót hoặc rác rưởi.",
     "mistake": "Cảnh báo lỗi: Không dùng 〜ずくめ cho lỗi sai rải rác (sai: 間違いずくめ, đúng: 間違いだらけ).",
     "related": [
@@ -1839,35 +1933,45 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "昇進も決まり、子供も生まれ、今年はいいことずくめの素晴らしい年だった。",
-        "kana": "しょうしんもきまり、こどももうまれ、ことしはいいことずくめのすばらしいとしだった。",
-        "vi": "Vừa được thăng chức, vừa đón con chào đời, năm nay đúng là một năm toàn những điều tốt lành may mắn.",
+        "ja": "希望の職場に転職できた上に家賃補助まで付いて、今年はいいことずくめだ。",
+        "kana": "きぼうのしょくばにてんしょくできたうえにやちんほじょまでついて、ことしはいいことずくめだ。",
+        "vi": "Vừa chuyển được sang chỗ làm mơ ước lại còn có phụ cấp tiền nhà, năm nay đúng là toàn chuyện vui nối tiếp.",
         "readings": {
-          "昇進": "しょうしん",
-          "生まれ": "うまれ",
-          "今年": "ことし",
-          "素晴らしい": "すばらしい"
+          "希望": "きぼう",
+          "職場": "しょくば",
+          "転職": "てんしょく",
+          "上": "うえ",
+          "家賃補助": "やちんほじょ",
+          "付いて": "ついて",
+          "今年": "ことし"
         }
       },
       {
-        "ja": "黒ずくめの怪しい男が、ビルの周りをうろついている。",
-        "kana": "くろずくめのあやしいおとこが、びるのまわりをうろついている。",
-        "vi": "Gã đàn ông khả nghi diện nguyên cây đen từ đầu đến chân đang lảng vảng quanh tòa nhà.",
+        "ja": "白い帽子から靴まで白ずくめの装いで、式典の案内役が立っていた。",
+        "kana": "しろいぼうしからくつまでしろずくめのよそおいで、しきてんのあんないやくがたっていた。",
+        "vi": "Người hướng dẫn buổi lễ đứng đó trong trang phục trắng muốt đồng bộ từ mũ tới giày.",
         "readings": {
-          "黒": "くろ",
-          "怪しい": "あやしい",
-          "男": "おとこ"
+          "白い": "しろい",
+          "帽子": "ぼうし",
+          "靴": "くつ",
+          "白": "しろ",
+          "装い": "よそおい",
+          "式典": "しきてん",
+          "案内役": "あんないやく",
+          "立って": "たって"
         }
       },
       {
-        "ja": "ご馳走に温泉、今回の旅行は贅沢ずくめで大満足だった。",
-        "kana": "ごちそうにおんせん、こんかいのりょこうはぜいたくずくめでだいまんぞくだった。",
-        "vi": "Sơn hào hải vị rồi tắm suối nước nóng, chuyến đi này chỉ toàn những điều xa hoa mỹ mãn.",
+        "ja": "専用ラウンジに貸切風呂と、今度の社員旅行はまさに贅沢ずくめの行程だった。",
+        "kana": "せんようらうんじにかしきりぶろと、こんどのしゃいんりょこうはまさにぜいたくずくめのこうていだった。",
+        "vi": "Từ phòng chờ riêng đến bồn tắm suối khoáng bao trọn, chuyến du lịch công ty lần này toàn trải nghiệm sang chảnh.",
         "readings": {
-          "馳走": "ちそう",
-          "温泉": "おんせん",
-          "旅行": "りょこう",
-          "贅沢": "ぜいたく"
+          "専用": "せんよう",
+          "貸切風呂": "かしきりぶろ",
+          "今度": "こんど",
+          "社員旅行": "しゃいんりょこう",
+          "贅沢": "ぜいたく",
+          "行程": "こうてい"
         }
       }
     ],
@@ -1991,10 +2095,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜といったらない",
     "title": "Không thốt nên lời / Không kể xiết",
     "level": "N1",
-    "position": 313,
-    "meaning": "【A / N＋といったらない】Mức độ của cảm xúc, vẻ đẹp, sự kinh ngạc hay khó chịu lớn đến nỗi không có ngôn từ nào trong nhân gian có thể diễn tả trọn vẹn",
+    "position": 413,
+    "meaning": "【A / N＋といったらない】Thốt lên cảm xúc choáng ngợp — dù là vẻ đẹp mê hồn, nỗi mừng vỡ òa hay sự bực bội đến mức chẳng tìm nổi từ nào tả cho xuể",
     "formation": "Aい / Aな (dạng だ hoặc の) / N + といったらない (thân mật hơn: ったらありゃしない)",
-    "explanation": "Dùng cả trong văn đàm thoại sống động lẫn văn tự sự cảm thán: truyền tải sự ngỡ ngàng tột bậc trước một trải nghiệm không từ ngữ nào tả xiết.",
+    "explanation": "Dùng khi nói câu khen chê bình thường chưa đủ đã nư: bạn muốn người nghe cảm nhận rõ mức độ tột cùng của cảm giác đó, từ ngỡ ngàng trước thiên nhiên tới phát cáu vì phiền toái.",
     "notes": "Chú thích phân biệt:\n- 〜といったらない: Nhấn mạnh sự bất lực của ngôn từ khi muốn miêu tả mức độ (đẹp không tả xiết, ngon không tả nổi).\n- 〜てたまらない: Cảm giác cơ thể hoặc bức bối nội tâm đòi hỏi giải tỏa.",
     "mistake": "Cảnh báo lỗi: Mặc dù có hình thức phủ định ない nhưng cấu trúc này khẳng định MỨC ĐỘ CỰC CAO của sự vật.",
     "related": [
@@ -2003,33 +2107,42 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "富士山頂から見たご来光の美しさといったらなかった。",
-        "kana": "ふじさんちょうからみたごらいこうのうつくしさといったらなかった。",
-        "vi": "Vẻ đẹp của vầng mặt trời mọc ngắm nhìn từ đỉnh núi Phú Sĩ thật không có ngôn từ nào tả xiết.",
+        "ja": "嵐の翌朝、岬から見渡した海の澄み切り方といったらなかった。",
+        "kana": "あらしのよくあさ、みさきからみわたしたうみのすみきりかたといったらなかった。",
+        "vi": "Sáng hôm sau cơn bão, làn nước biển nhìn từ mũi đất trong vắt đến mức không lời nào tả nổi.",
         "readings": {
-          "富士山頂": "ふじさんちょう",
-          "見た": "みた",
-          "美しさ": "うつくしさ"
+          "嵐": "あらし",
+          "翌朝": "よくあさ",
+          "岬": "みさき",
+          "見渡した": "みわたした",
+          "海": "うみ",
+          "澄み切り方": "すみきりかた"
         }
       },
       {
-        "ja": "試験に満点で合格した時の嬉しさといったらなかった。",
-        "kana": "しけんにまんてんでごうかくしたときのうれしさといったらなかった。",
-        "vi": "Nỗi mừng vui sướng khi hay tin thi đỗ điểm tuyệt đối thật không sao kể xiết.",
+        "ja": "長い不妊治療を経て授かった我が子を抱いた時の喜びといったらなかった。",
+        "kana": "ながいふにんちりょうをへてさずかったわがこをだいたときのよろこびといったらなかった。",
+        "vi": "Khoảnh khắc ôm đứa con mình chờ đợi suốt quãng đường chữa hiếm muộn dài đằng đẵng, niềm vui thật không sao kể xiết.",
         "readings": {
-          "満点": "まんてん",
-          "合格": "ごうかく",
-          "嬉しさ": "うれしさ"
+          "長い": "ながい",
+          "不妊治療": "ふにんちりょう",
+          "経て": "へて",
+          "授かった": "さずかった",
+          "我が子": "わがこ",
+          "抱いた": "だいた",
+          "時": "とき",
+          "喜び": "よろこび"
         }
       },
       {
-        "ja": "満員電車の蒸し暑さと不快さといったらありゃしない。",
-        "kana": "まんいんでんしゃのむしあつさとふかいさといったらありゃしない。",
-        "vi": "Sự ngột ngạt và bức bối trong toa tàu điện chật ních người đúng là không từ nào diễn tả nổi.",
+        "ja": "深夜の住宅街でバイクを空ぶかしする音のうるささといったらありゃしない。",
+        "kana": "しんやのじゅうたくがいでばいくをからぶかしするおとのうるささといったらありゃしない。",
+        "vi": "Tiếng xe máy nẹt pô giữa khu dân cư lúc nửa đêm đúng là ồn điếc tai không từ nào diễn tả nổi.",
         "readings": {
-          "満員電車": "まんいんでんしゃ",
-          "蒸し暑さ": "むしあつさ",
-          "不快さ": "ふかいさ"
+          "深夜": "しんや",
+          "住宅街": "じゅうたくがい",
+          "空ぶかし": "からぶかし",
+          "音": "おと"
         }
       }
     ],
@@ -2153,10 +2266,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜を余儀なくされる・余儀なくさせる",
     "title": "Bị đẩy vào thế bắt buộc phải / Buộc phải chấp nhận",
     "level": "N1",
-    "position": 314,
-    "meaning": "【Dạng 1: N＋を余儀なくされる】Chủ ngữ chịu cảnh ngộ éo le, bị hoàn cảnh khách quan ép buộc phải làm điều không hề mong muốn\n【Dạng 2: N＋を余儀なくさせる】Hoàn cảnh khách quan đó làm phát sinh điều bắt buộc đối với chủ thể khác",
+    "position": 414,
+    "meaning": "【Dạng 1: N＋を余儀なくされる】Tường thuật việc một người hay tổ chức bị hoàn cảnh bên ngoài dồn vào thế cực chẳng đã, buộc phải hủy bỏ, dời lịch hoặc thay đổi\n【Dạng 2: N＋を余儀なくさせる】Chỉ ra chính hoàn cảnh hay biến cố khách quan đã ép phía kia phải đưa ra lựa chọn đó",
     "formation": "N (thường là: 中止, 延期, 変更, 避難, 撤退) + を余儀なくされる (bị động)\nN + を余儀なくさせる (sai khiến)",
-    "explanation": "Cụm từ ngữ cốt lõi trong ngôn ngữ chính trị, bản tin thiên tai, kinh tế của đài NHK và các báo lớn: phản ánh các quyết định đau đớn bị hoàn cảnh khắc nghiệt đẩy đưa.",
+    "explanation": "Dùng trong thông báo, tin tức hoặc phân tích nguyên nhân hệ quả để nói rõ một quyết định đau lòng (hoãn hội chợ, đổi lộ trình, thu hẹp xưởng) không phải tự ý muốn mà do thế khách quan ép buộc.",
     "notes": "Chú thích phân biệt:\n- 〜を余儀なくされる: Ngôi thứ nhất hoặc tổ chức bị hoàn cảnh ép buộc (chúng tôi đành phải rút lui).\n- 〜を余儀なくさせる: Thiên tai/khủng hoảng là chủ ngữ gây ra ép buộc cho người khác (trận bão đã buộc hàng ngàn người phải sơ tán).",
     "mistake": "Cảnh báo lỗi: Nhầm lẫn giữa thể bị động (される - người bị ép) và thể sai khiến (させる - hoàn cảnh tác động).",
     "related": [
@@ -2165,32 +2278,44 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "大型台風の直撃を受け、航空各社は全便欠航を余儀なくされた。",
-        "kana": "おおがたたいふうのちょくげきをうけ、こうくうかくしゃはぜんびんけっこうをよぎなくされた。",
-        "vi": "Hứng chịu đòn tấn công trực diện của cơn bão lớn, các hãng hàng không đã buộc lòng phải hủy toàn bộ các chuyến bay.",
+        "ja": "山崩れで線路がふさがれ、特急列車は手前の駅での運転打ち切りを余儀なくされた。",
+        "kana": "やまくずれでせんろがふさがれ、とっきゅうれっしゃはてまえのえきでのうんてんうちきりをよぎなくされた。",
+        "vi": "Đường ray bị sạt lở đất chặn ngang nên tàu tốc hành đành phải ngừng chạy giữa chừng tại ga phía trước.",
         "readings": {
-          "直撃": "ちょくげき",
-          "航空": "こうくう",
-          "全便欠航": "ぜんびんけっこう",
+          "山崩れ": "やまくずれ",
+          "線路": "せんろ",
+          "特急列車": "とっきゅうれっしゃ",
+          "手前": "てまえ",
+          "駅": "えき",
+          "運転打ち切り": "うんてんうちきり",
           "余儀なく": "よぎなく"
         }
       },
       {
-        "ja": "深刻な資金難が、同社に工場の閉鎖を余儀なくさせた。",
-        "kana": "しんこくなしきんなんが、どうしゃにこうじょうのへいさをよぎなくさせた。",
-        "vi": "Khó khăn tài chính nghiêm trọng đã buộc công ty này phải đóng cửa nhà máy sản xuất.",
+        "ja": "急激な少子化が、歴史ある地方の小学校に統廃合を余儀なくさせた。",
+        "kana": "きゅうげきなしょうしかが、れきしあるちほうのしょうがっこうにとうはいごうをよぎなくさせた。",
+        "vi": "Tốc độ giảm sinh nhanh chóng đã buộc những ngôi trường tiểu học lâu đời ở vùng quê phải sáp nhập lại.",
         "readings": {
-          "資金難": "しきんなん",
-          "閉鎖": "へいさ"
+          "急激": "きゅうげき",
+          "少子化": "しょうしか",
+          "歴史": "れきし",
+          "地方": "ちほう",
+          "小学校": "しょうがっこう",
+          "統廃合": "とうはいごう",
+          "余儀なく": "よぎなく"
         }
       },
       {
-        "ja": "怪我の悪化により、彼は惜しまれつつも現役引退を余儀なくされた。",
-        "kana": "けがのあっかにより、かれはおしまれつつもげんえきいんたいをよぎなくされた。",
-        "vi": "Do chấn thương chuyển biến xấu, anh đã đành phải giải nghệ thi đấu chuyên nghiệp trong sự tiếc nuối khôn nguôi của người hâm mộ.",
+        "ja": "部品メーカーの供給停止により、家電工場は生産計画の見直しを余儀なくされた。",
+        "kana": "ぶひんめーかーのきょうきゅうていしにより、かでんこうじょうはせいさんけいかくのみなおしをよぎなくされた。",
+        "vi": "Do nhà cung ứng linh kiện ngừng giao hàng, nhà máy điện gia dụng buộc phải điều chỉnh lại kế hoạch sản xuất.",
         "readings": {
-          "悪化": "あっか",
-          "引退": "いんたい"
+          "部品": "ぶひん",
+          "供給停止": "きょうきゅうていし",
+          "家電工場": "かでんこうじょう",
+          "生産計画": "せいさんけいかく",
+          "見直し": "みなおし",
+          "余儀なく": "よぎなく"
         }
       }
     ],
@@ -2314,10 +2439,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜きらいがある",
     "title": "Có khuynh hướng, tật xấu không mong muốn",
     "level": "N1",
-    "position": 315,
-    "meaning": "【Vる / Nの＋きらいがある】Có khuynh hướng xấu, có thói tật hoặc chiều hướng tiêu cực hay xảy ra đối với đối tượng",
+    "position": 415,
+    "meaning": "【Vる / Nの＋きらいがある】Nhận xét một cách chừng mực về thói quen dở hoặc thiên hướng lệch lạc đáng chê (hấp tấp, cả tin, khắt khe thái quá)",
     "formation": "V từ điển / N + の + きらいがある",
-    "explanation": "Dùng khi phê bình khéo léo hoặc nhận xét thận trọng về một thói quen, tật xấu hoặc thiên hướng tiêu cực của một cá nhân, tập thể.",
+    "explanation": "Dùng khi bạn muốn góp ý hoặc phê bình tinh tế một điểm yếu lặp lại của ai đó hay của cả xã hội — nghe điềm đạm hơn cách chê thẳng mặt nhưng vẫn chỉ rõ chỗ cần sửa.",
     "notes": "Chú thích phân biệt:\n- 〜きらいがある: Luôn nói về THÓI TẬT TIÊU CỰC, không mong muốn (nóng vội, suy nghĩ phiến diện, độc đoán).\n- 〜がちだ: Tần suất dễ xảy ra sự việc (dễ bị cảm cúm, hay quên chìa khóa).\n- 〜っぽい: Tính chất bề ngoài nhiều hơn (nhiều dầu mỡ, tính như trẻ con).",
     "mistake": "Cảnh báo lỗi: Không bao giờ dùng cho chiều hướng tốt đẹp (sai: 彼は親切なきらいがある).",
     "related": [
@@ -2326,34 +2451,45 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "彼は物事を一人で独断で決めてしまうきらいがある。",
-        "kana": "かれはものごとをひとりでどくだんできめてしまうきらいがある。",
-        "vi": "Anh ta có cái tật xấu là hay tự mình độc đoán quyết định mọi việc.",
+        "ja": "新任の課長は、部下の言い分を聞く前に結論を急ぐきらいがある。",
+        "kana": "しんにんのかちょうは、ぶかのいいぶんをきくまえにけつろんをいそぐきらいがある。",
+        "vi": "Trưởng phòng mới nhậm chức có thói quen hơi vội kết luận trước khi nghe cấp dưới trình bày.",
         "readings": {
-          "物事": "ものごと",
-          "独断": "どくだん",
-          "決めて": "きめて"
+          "新任": "しんにん",
+          "課長": "かちょう",
+          "部下": "ぶか",
+          "言い分": "いいぶん",
+          "聞く": "きく",
+          "前": "まえ",
+          "結論": "けつろん",
+          "急ぐ": "いそぐ"
         }
       },
       {
-        "ja": "現代人はインターネットの情報を鵜呑みにするきらいがある。",
-        "kana": "げんだいじんはいんたーねっとのじょうほうをうのみにするきらいがある。",
-        "vi": "Con người thời nay có xu hướng dở là hay tin sái cổ vào thông tin trên mạng Internet.",
+        "ja": "医療記事の見出しは、読者の不安を必要以上に煽るきらいがある。",
+        "kana": "いりょうきじのみだしは、どくしゃのふあんをひつよういじょうにあおるきらいがある。",
+        "vi": "Tiêu đề các bài báo sức khỏe có xu hướng dở là hay thổi phồng nỗi lo của bạn đọc quá mức cần thiết.",
         "readings": {
-          "現代人": "げんだいじん",
-          "情報": "じょうほう",
-          "鵜呑み": "うのみ"
+          "医療記事": "いりょうきじ",
+          "見出し": "みだし",
+          "読者": "どくしゃ",
+          "不安": "ふあん",
+          "必要以上": "ひつよういじょう",
+          "煽る": "あおる"
         }
       },
       {
-        "ja": "どうも最近の若者は、苦労を避けるきらいが見受けられる。",
-        "kana": "どうもさいきんのわかものは、くろうをさけるきらいがみうけられる。",
-        "vi": "Dường như giới trẻ thời nay có chiều hướng ngại khó ngại khổ.",
+        "ja": "我が社は前例を重んじるあまり、新しい提案を退けるきらいが見受けられる。",
+        "kana": "わがしゃはぜんれいをおもんじるあまり、あたらしいていあんをしりぞけるきらいがみうけられる。",
+        "vi": "Công ty mình vì quá coi trọng tiền lệ nên có thiên hướng hay gạt bỏ những đề xuất mới mẻ.",
         "readings": {
-          "最近": "さいきん",
-          "若者": "わかもの",
-          "苦労": "くろう",
-          "避ける": "さける"
+          "我が社": "わがしゃ",
+          "前例": "ぜんれい",
+          "重んじる": "おもんじる",
+          "新しい": "あたらしい",
+          "提案": "ていあん",
+          "退ける": "しりぞける",
+          "見受け": "みうけ"
         }
       }
     ],
@@ -2477,10 +2613,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜んばかりだ・んばかりに",
     "title": "Dường như muốn... đến mức như sắp",
     "level": "N1",
-    "position": 316,
-    "meaning": "【Vない bỏ ない＋んばかり（だ / に）】Cứ như thể muốn nói / như sắp sửa làm điều đó đến nơi (mặc dù thực tế chưa làm ra hành động cụ thể)",
+    "position": 416,
+    "meaning": "【Vない bỏ ない＋んばかり（だ / に）】Đặc tả dáng vẻ, ánh mắt hoặc âm thanh căng thẳng đến mức cứ ngỡ như sắp bùng nổ hay làm thật ngay lập tức",
     "formation": "V thể ない bỏ ない + んばかりだ / んばかりに / んばかりの + N\n* Ngoại lệ nhóm 3: する → せんばかり",
-    "explanation": "Miêu tả thái độ, ánh mắt hoặc áp lực biểu cảm vô cùng sống động của đối phương đến mức người nhìn có cảm giác việc đó sắp sửa diễn ra trước mắt.",
+    "explanation": "Dùng trong kể chuyện để phóng đại sắc nét biểu cảm bên ngoài: nhìn ánh mắt là biết sắp đuổi thẳng cổ, hay tiếng reo vang như muốn nổ tung khán đài — tuy thực tế chưa xảy ra thật.",
     "notes": "Chú thích phân biệt:\n- 〜んばかり: Thường đi với biểu cảm gương mặt hoặc thái độ kịch tính (nói bằng ánh mắt hệt như muốn đuổi đi).\n- 〜そう: Trực giác diện mạo thông thường (trời có vẻ sắp mưa).",
     "mistake": "Cảnh báo lỗi: Không dùng cho chính bản thân mình (không nói 私は泣かんばかりだ), mà dùng để quan sát người khác.",
     "related": [
@@ -2489,35 +2625,46 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "彼女は今にも泣き出さんばかりの顔で立ち尽くしていた。",
-        "kana": "かのじょはいまにもなきださんばかりのかおでたちつくしていた。",
-        "vi": "Cô ấy đứng chôn chân với khuôn mặt hệt như sắp òa khóc nức nở đến nơi.",
+        "ja": "子犬は玄関の前で、今にも飛びつかんばかりに尻尾を振っていた。",
+        "kana": "こいぬはげんかんのまえで、いまにもとびつかんばかりにしっぽをふっていた。",
+        "vi": "Chú cún vẫy đuôi rối rít trước cửa nhà như thể chỉ chực nhảy bổ vào lòng ngay lập tức.",
         "readings": {
-          "彼女": "かのじょ",
+          "子犬": "こいぬ",
+          "玄関": "げんかん",
+          "前": "まえ",
           "今にも": "いまにも",
-          "泣き出さん": "なきださん",
-          "顔": "かお"
+          "飛びつかん": "とびつかん",
+          "尻尾": "しっぽ",
+          "振って": "ふって"
         }
       },
       {
-        "ja": "「早く出て行け」と言わんばかりの冷たい視線を向けられた。",
-        "kana": "「はやくでていけ」といわんばかりのつめたいしせんをむけられた。",
-        "vi": "Tôi bị chĩa vào một ánh nhìn lạnh băng hệt như muốn gắt lên: \"Mau cút xéo khỏi đây đi!\".",
+        "ja": "相手選手は「絶対に譲らない」と言わんばかりの強い眼差しでこちらを見据えた。",
+        "kana": "あいてせんしゅは「ぜったいにゆずらない」といわんばかりのつよいまなざしでこちらをみすえた。",
+        "vi": "Đối thủ nhìn chằm chằm bằng ánh mắt sắc lạnh cứ như muốn tuyên bố rằng tuyệt đối không nhường bước.",
         "readings": {
+          "相手選手": "あいてせんしゅ",
+          "絶対": "ぜったい",
+          "譲らない": "ゆずらない",
           "言わん": "いわん",
-          "冷たい": "つめたい",
-          "視線": "しせん"
+          "強い": "つよい",
+          "眼差し": "まなざし",
+          "見据えた": "みすえた"
         }
       },
       {
-        "ja": "割れんばかりの拍手と歓声がスタジアムに響き渡った。",
-        "kana": "われんばかりのはくしゅとかんせいがすたじあむにひびきわたった。",
-        "vi": "Tràng pháo tay và tiếng reo hò rền vang như muốn vỡ tung cả sân vận động.",
+        "ja": "満開の桜の枝が、重みで今にも折れんばかりに道路へ垂れ下がっている。",
+        "kana": "まんかいのさくらのえだが、おもみでいまにもおれんばかりにどうろへたれさがっている。",
+        "vi": "Những cành anh đào nở rộ trĩu nặng sà xuống mặt đường như sắp gãy đến nơi.",
         "readings": {
-          "割れん": "われん",
-          "拍手": "はくしゅ",
-          "歓声": "かんせい",
-          "響き渡った": "ひびきわたった"
+          "満開": "まんかい",
+          "桜": "さくら",
+          "枝": "えだ",
+          "重み": "おもみ",
+          "今にも": "いまにも",
+          "折れん": "おれん",
+          "道路": "どうろ",
+          "垂れ下がって": "たれさがって"
         }
       }
     ],
@@ -2641,10 +2788,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜そばから",
     "title": "Vừa mới làm xong thì ngay lập tức lại bị (lặp đi lặp lại)",
     "level": "N1",
-    "position": 317,
-    "meaning": "【Vる / Vた＋そばから】Vừa mới dọn dẹp/nhắc nhở/học xong thì ngay tắp lự lại bị bừa bãi/tái phạm/quên béng mất (chu kỳ lặp đi lặp lại gây ngán ngẩm)",
+    "position": 417,
+    "meaning": "【Vる / Vた＋そばから】Than thở cảnh công dã tràng: vừa mới dọn, nhắc hoặc kiếm được xong thì quay đi quay lại đã đâu vào đấy lặp lại mãi không dứt",
     "formation": "V từ điển / Vた + そばから",
-    "explanation": "Diễn tả sự bất lực hoặc ngán ngẩm khi một công sức vừa mới bỏ ra lập tức bị vô hiệu hóa vì sự việc đối nghịch lại ập đến ngay sau đó nhiều lần.",
+    "explanation": "Dùng để than phiền hoặc cảm thán bất lực khi một việc cứ lặp đi lặp lại theo vòng luẩn quẩn — vừa làm xong cái trước là cái sau đã phá hỏng ngay tức thì.",
     "notes": "Chú thích phân biệt:\n- 〜そばから: Luôn mang tính LẶP ĐI LẶP LẠI nhiều lần khiến người nói ngán ngẩm (vừa quét xong lại rụng lá).\n- 〜が早いか / 〜やいなや: Chỉ khoảnh khắc đơn lẻ tức thì của một hành động chớp nhoáng duy nhất.",
     "mistake": "Cảnh báo lỗi: Không dùng cho những sự việc chỉ diễn ra một lần duy nhất mà không có tính chu kỳ quay vòng.",
     "related": [
@@ -2653,35 +2800,44 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "部屋を片付けるそばから、子供がおもちゃを散らかしてしまう。",
-        "kana": "へやをかたづけるそばから、こどもがおもちゃをちらかしてしまう。",
-        "vi": "Vừa mới dọn phòng xong thì đứa con lại bày bừa đồ chơi ra tứ tung.",
+        "ja": "落ち葉を掃くそばから、強い風が吹いてまた庭が葉だらけになる。",
+        "kana": "おちばをはくそばから、つよいかぜがふいてまたにわがはだらけになる。",
+        "vi": "Vừa mới quét sạch lá rụng xong thì gió mạnh lại thổi tung khiến sân đầy lá như cũ.",
         "readings": {
-          "部屋": "へや",
-          "片付ける": "かたづける",
-          "子供": "こども",
-          "散らかして": "ちらかして"
+          "落ち葉": "おちば",
+          "掃く": "はく",
+          "強い": "つよい",
+          "風": "かぜ",
+          "吹いて": "ふいて",
+          "庭": "にわ",
+          "葉": "は"
         }
       },
       {
-        "ja": "単語を覚えたそばから忘れていくので、復習が欠かせない。",
-        "kana": "たんごをおぼえたそばからわすれていくので、ふくしゅうがかかせない。",
-        "vi": "Từ vựng vừa mới học thuộc xong là lại quên béng ngay nên việc ôn tập là không thể thiếu.",
+        "ja": "給料を受け取ったそばから、ローンの引き落としで口座が空になる。",
+        "kana": "きゅうりょうをうけとったそばから、ろーんのひきおとしでこうざがからになる。",
+        "vi": "Vừa mới lĩnh lương xong là tiền trừ nợ trả góp kéo tài khoản về con số không ngay.",
         "readings": {
-          "単語": "たんご",
-          "覚えた": "おぼえた",
-          "忘れて": "わすれて",
-          "復習": "ふくしゅう"
+          "給料": "きゅうりょう",
+          "受け取った": "うけとった",
+          "引き落とし": "ひきおとし",
+          "口座": "こうざ",
+          "空": "から"
         }
       },
       {
-        "ja": "注意するそばから同じミスを繰り返すので、本当に困る。",
-        "kana": "ちゅういするそばからおなじみすをくりかえすので、ほんとうにこまる。",
-        "vi": "Vừa mới nhắc nhở xong lại tái phạm đúng lỗi cũ, thật là đau đầu hết biết.",
+        "ja": "雑草を抜くそばから新しい芽が伸びてくるので、畑の手入れが終わらない。",
+        "kana": "ざっそうをぬくそばからあたらしいめがのびてくるので、はたけのていれがおわらない。",
+        "vi": "Vừa nhổ cỏ dại xong lại thấy mầm mới mọc lên nên việc chăm vườn chẳng bao giờ hết việc.",
         "readings": {
-          "注意": "ちゅうい",
-          "同じ": "おなじ",
-          "繰り返す": "くりかえす"
+          "雑草": "ざっそう",
+          "抜く": "ぬく",
+          "新しい": "あたらしい",
+          "芽": "め",
+          "伸びて": "のびて",
+          "畑": "はたけ",
+          "手入れ": "ていれ",
+          "終わらない": "おわらない"
         }
       }
     ],
@@ -2805,10 +2961,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜が早いか",
     "title": "Vừa mới dứt thì ngay tức khắc",
     "level": "N1",
-    "position": 318,
-    "meaning": "【Vる / Vた＋が早いか】Hành động A vừa dứt khoát diễn ra xong thì ngay tức khắc hành động B kế tiếp bùng nổ trong chớp mắt",
+    "position": 418,
+    "meaning": "【Vる / Vた＋が早いか】Kể lại khoảnh khắc hành động sau lao ra ngay tắp lự, không chậm nửa nhịp ngay khi tín hiệu hay hành động trước vừa dứt",
     "formation": "V từ điển / Vた + が早いか",
-    "explanation": "Dùng trong văn kể chuyện sinh động để diễn tả sự khẩn trương, mau lẹ cực hạn của hành động B ngay khi hành động A vừa khép lại.",
+    "explanation": "Dùng trong lối kể chuyện giàu kịch tính để làm nổi bật phản xạ chớp nhoáng: tiếng còi vừa dứt, cánh cửa vừa mở, người đó lập tức hành động ngay không chần chừ.",
     "notes": "Chú thích phân biệt:\n- 〜が早いか: Vế sau là HÀNH ĐỘNG CÓ Ý CHÍ thực hiện ngay tức khắc của con người (lao ra khỏi cửa, ôm chầm lấy).\n- 〜や否や: Có thể dùng cho cả hiện tượng tự nhiên khách quan tức thì.",
     "mistake": "Cảnh báo lỗi: Vế sau không dùng câu thể hiện nguyện vọng (たい) hoặc mệnh lệnh (てください), mà là một sự thật đã diễn ra.",
     "related": [
@@ -2817,36 +2973,44 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "終業のチャイムが鳴るが早いか、生徒たちは教室を飛び出した。",
-        "kana": "しゅうぎょうのちゃいむがなるがはやいか、せいとたちはきょうしつをとびだした。",
-        "vi": "Chuông tan học vừa mới dứt tiếng, lũ học sinh đã lao vụt ra khỏi lớp học.",
+        "ja": "出発のホイッスルが鳴るが早いか、マラソン選手たちは一斉に飛び出した。",
+        "kana": "しゅっぱつのほいっするがなるがはやいか、まらそんせんしゅたちはいっせいにとびだした。",
+        "vi": "Tiếng còi xuất phát vừa vang lên là các vận động viên marathon đồng loạt lao vụt đi.",
         "readings": {
-          "終業": "しゅうぎょう",
+          "出発": "しゅっぱつ",
           "鳴る": "なる",
-          "生徒": "せいと",
-          "教室": "きょうしつ",
+          "早い": "はやい",
+          "選手": "せんしゅ",
+          "一斉": "いっせい",
           "飛び出した": "とびだした"
         }
       },
       {
-        "ja": "セール開始の合図が響くが早いか、客は目当ての売り場へ駆け出した。",
-        "kana": "せーるかいしのあいずがひびくがはやいか、きゃくはめあてのうりばへかけだした。",
-        "vi": "Hiệu lệnh mở màn đợt giảm giá vừa vang lên, khách mua sắm đã nhào ngay về phía quầy hàng mục tiêu.",
+        "ja": "料理がテーブルに運ばれるが早いか、腹を空かせた部員たちは箸を伸ばした。",
+        "kana": "りょうりがてーぶるにはこばれるがはやいか、はらをすかせたぶいんたちははしをのばした。",
+        "vi": "Đĩa thức ăn vừa được bưng ra bàn, mấy thành viên đang đói meo liền đưa đũa gắp ngay lập tức.",
         "readings": {
-          "開始": "かいし",
-          "合図": "あいず",
-          "客": "きゃく",
-          "売り場": "うりば"
+          "料理": "りょうり",
+          "運ばれる": "はこばれる",
+          "早い": "はやい",
+          "腹": "はら",
+          "空かせた": "すかせた",
+          "部員": "ぶいん",
+          "箸": "はし",
+          "伸ばした": "のばした"
         }
       },
       {
-        "ja": "彼は玄関ドアを開けるが早いか、カバンを放り投げてベッドに倒れ込んだ。",
-        "kana": "かれはげんかんどあをあけるがはやいか、かばんをほうりなげてべっどにたおれこんだ。",
-        "vi": "Vừa mở cửa nhà ra là anh ta quẳng ngay chiếc cặp xách rồi đổ sập xuống giường.",
+        "ja": "タクシーを止めるが早いか、カメラマンは機材を抱えて現場へ駆け寄った。",
+        "kana": "たくしーをとめるがはやいか、かめらまんはきざいをかかえてげんばへかけよった。",
+        "vi": "Vừa cho taxi dừng lại cái là anh quay phim ôm máy chạy thẳng tới hiện trường ngay.",
         "readings": {
-          "玄関": "げんかん",
-          "開ける": "あける",
-          "放り投げて": "ほうりなげて"
+          "止める": "とめる",
+          "早い": "はやい",
+          "機材": "きざい",
+          "抱えて": "かかえて",
+          "現場": "げんば",
+          "駆け寄った": "かけよった"
         }
       }
     ],
@@ -2970,10 +3134,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜や・や否や",
     "title": "Ngay trong chớp mắt vừa xong thì",
     "level": "N1",
-    "position": 319,
-    "meaning": "【Vる＋や / や否や】Hành động A vừa xảy ra xong thì gần như cùng lúc đó hành động hoặc sự biến chuyển B lập tức xuất hiện",
+    "position": 419,
+    "meaning": "【Vる＋や / や否や】Diễn tả hai biến cố nối sát nút gần như đồng thời — sự việc sau ập đến ngay khi sự việc trước vừa mới xảy ra",
     "formation": "V từ điển + や / や否や (やいなや)",
-    "explanation": "Nhấn mạnh tính đồng thời cực độ của hai sự việc nối tiếp nhau không một giây chậm trễ, thường tạo cảm giác bất ngờ hoặc phản ứng tức thời.",
+    "explanation": "Dùng khi bạn muốn nhấn mạnh tốc độ xảy ra dồn dập giữa hai sự việc liên tiếp (bao gồm cả thiên nhiên, phản ứng cơ thể hay phản xạ bất ngờ) mà không có lấy một khoảng lặng.",
     "notes": "Chú thích phân biệt:\n- 〜や否や: Có thể đi với cả hiện tượng tự nhiên khách quan hoặc phản ứng cơ thể (thuốc vừa uống xong thì cơn đau tan biến ngay).\n- 〜が早いか: Thường tập trung vào hành vi chủ động vội vã của con người.",
     "mistake": "Cảnh báo lỗi: Không dùng động từ ở thể quá khứ trước や否や (sai: 食べたや否や, đúng: 食べるや否や).",
     "related": [
@@ -2982,35 +3146,44 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "薬を飲むや否や、激しい胃の痛みが嘘のように引いていった。",
-        "kana": "くすりをのむやいなや、はげしいいのいたみがうそのようにひいていった。",
-        "vi": "Vừa uống viên thuốc xong thì cơn đau dạ dày dữ dội dịu đi nhanh chóng như một phép màu.",
+        "ja": "その錠剤を飲むや否や、つらかった偏頭痛がすっと軽くなった。",
+        "kana": "そのじょうざいをのむやいなや、つらかったへんずつうがすっとかるくなった。",
+        "vi": "Vừa uống viên thuốc xong thì cơn đau nửa đầu hành hạ bỗng dịu nhẹ hẳn đi ngay.",
         "readings": {
-          "薬": "くすり",
+          "錠剤": "じょうざい",
           "飲む": "のむ",
-          "痛": "いた",
-          "胃": "い"
+          "否や": "いなや",
+          "偏頭痛": "へんずつう",
+          "軽く": "かるく"
         }
       },
       {
-        "ja": "空がピカッと光るや否や、ものすごい雷鳴が轟いた。",
-        "kana": "そらがぴかっとひかるやいなや、ものすごきらいめいがとどろいた。",
-        "vi": "Bầu trời vừa lóe lên tia chớp thì tức thì một tiếng sấm sét đinh tai rền vang.",
+        "ja": "西の空が光るや否や、窓ガラスを揺らすほどの雷鳴が轟いた。",
+        "kana": "にしのそらがひかるやいなや、まどがらすをゆらすほどのらいめいがとどろいた。",
+        "vi": "Phía chân trời tây vừa lóe sáng lên thì tiếng sấm rung cả khung cửa kính lập tức gầm vang.",
         "readings": {
+          "西": "にし",
           "空": "そら",
           "光る": "ひかる",
+          "否や": "いなや",
+          "窓ガラス": "まどがらす",
+          "揺らす": "ゆらす",
           "雷鳴": "らいめい",
           "轟いた": "とどろいた"
         }
       },
       {
-        "ja": "ニュースを聞くや、彼は顔色を変えて部屋を飛び出した。",
-        "kana": "にゅーすをきくや、かれはかおいろをかえてへやをとびだした。",
-        "vi": "Vừa nghe xong mẩu tin, anh ấy biến sắc mặt rồi lập tức phóng vụt ra khỏi phòng.",
+        "ja": "停電の知らせを受けるや、技術班はただちに非常用電源の点検へ動いた。",
+        "kana": "ていでんのしらせをうけるや、ぎじゅつはんはただちにひじょうようでんげんのてんけんへうごいた。",
+        "vi": "Vừa nhận tin mất điện, đội kỹ thuật lập tức bắt tay vào kiểm tra nguồn điện dự phòng.",
         "readings": {
-          "聞く": "きく",
-          "顔色": "かおいろ",
-          "部屋": "へや"
+          "停電": "ていでん",
+          "知らせ": "しらせ",
+          "受ける": "うける",
+          "技術班": "ぎじゅつはん",
+          "非常用電源": "ひじょうようでんげん",
+          "点検": "てんけん",
+          "動いた": "うごいた"
         }
       }
     ],
@@ -3134,10 +3307,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜なり",
     "title": "Vừa mới... lập tức hành động bất ngờ tiếp theo",
     "level": "N1",
-    "position": 320,
-    "meaning": "【Vる＋なり】Chủ thể vừa mới hoàn thành hành vi A thì ngay lập tức có một hành động kế tiếp bất ngờ, đột ngột ngoài dự đoán của người quan sát",
+    "position": 420,
+    "meaning": "【Vる＋なり】Thuật lại phản ứng tức thời đầy bất ngờ của ai đó — vừa làm xong hành động đầu tiên là nối ngay bằng hành động thứ hai khiến người ngoài sững sờ",
     "formation": "V từ điển + なり",
-    "explanation": "Dùng trong tiểu thuyết và văn kể chuyện mô tả ngôi thứ ba: đối tượng thực hiện hành động liên hoàn mau lẹ khiến người ngoài ngạc nhiên.",
+    "explanation": "Dùng khi kể chuyện quan sát người khác (ngôi thứ ba): hành động thứ nhất vừa chạm điểm kết là người đó làm ngay hành động kế tiếp nhanh gọn đến mức người nhìn không kịp phản ứng.",
     "notes": "Chú thích phân biệt:\n- 〜なり: Chủ ngữ của hai vế THƯỜNG LÀ MỘT NGƯỜI ở ngôi thứ ba (anh ấy vừa về đến nhà là nằm lăn ra đất).\n- Không dùng cho hành động của chính người nói.",
     "mistake": "Cảnh báo lỗi: Vế sau là hành vi thực tế đã diễn ra ở thì quá khứ (không dùng câu mệnh lệnh hay phán đoán tương lai).",
     "related": [
@@ -3146,34 +3319,45 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "彼は部屋に入るなり、コートを脱ぎ捨ててソファに倒れ込んだ。",
-        "kana": "かれはへやにはいるなり、こーとをぬぎすててそふぁにたおれこんだ。",
-        "vi": "Anh ta vừa bước vào phòng một cái là cởi phắt chiếc áo khoác rồi nằm vật xuống ghế sofa.",
+        "ja": "帰宅するなり、兄はスーツも脱がずに冷蔵庫の麦茶を一気に飲み干した。",
+        "kana": "きたくするなり、あにはすーつもぬがずにれいぞうこのむぎちゃをいっきにのみほした。",
+        "vi": "Vừa bước chân về đến nhà, anh trai tôi chẳng thèm cởi vest mà uống cạn một hơi cốc trà lúa mạch trong tủ lạnh.",
         "readings": {
-          "部屋": "へや",
-          "入る": "はいる",
-          "脱ぎ捨てて": "ぬぎすてて"
+          "帰宅": "きたく",
+          "兄": "あに",
+          "脱がずに": "ぬがずに",
+          "冷蔵庫": "れいぞうこ",
+          "麦茶": "むぎちゃ",
+          "一気": "いっき",
+          "飲み干した": "のみほした"
         }
       },
       {
-        "ja": "子供は母の顔を見るなり、わっと泣き出した。",
-        "kana": "こどもはははのかおをみるなり、わっとなきだした。",
-        "vi": "Đứa bé vừa thoáng thấy bóng mẹ là òa khóc nức nở.",
+        "ja": "迷子の少年は姉の姿を見つけるなり、名前を呼びながら駆け出した。",
+        "kana": "まいごのしょうねんはあねのすがたをみつけるなり、なまえをよびながらかけだした。",
+        "vi": "Cậu bé đi lạc vừa thoáng thấy bóng chị gái là vừa gọi tên vừa chạy bổ tới.",
         "readings": {
-          "子供": "こども",
-          "母": "はは",
+          "迷子": "まいご",
+          "少年": "しょうねん",
+          "姉": "あね",
+          "姿": "すがた",
+          "見つける": "みつける",
+          "名前": "なまえ",
+          "呼び": "よび",
+          "駆け出した": "かけだした"
+        }
+      },
+      {
+        "ja": "通知表の表紙をめくるなり、弟は両手で顔を覆ってしまった。",
+        "kana": "つうちひょうのひょうしをめくるなり、おとうとはりょうてでかおをおおってしまった。",
+        "vi": "Vừa lật trang bìa học bạ lên, cậu em tôi liền ôm mặt bằng cả hai tay.",
+        "readings": {
+          "通知表": "つうちひょう",
+          "表紙": "ひょうし",
+          "弟": "おとうと",
+          "両手": "りょうて",
           "顔": "かお",
-          "見る": "みる"
-        }
-      },
-      {
-        "ja": "電話を切るなり、彼女は何も言わずに飛び出していった。",
-        "kana": "でんわをきるなり、かのじょはなにもいわずにとびだしていった。",
-        "vi": "Vừa cúp máy điện thoại xong, cô ấy chẳng nói chẳng rằng phóng vụt ra ngoài.",
-        "readings": {
-          "電話": "でんわ",
-          "切る": "きる",
-          "彼女": "かのじょ"
+          "覆って": "おおって"
         }
       }
     ],
@@ -3297,10 +3481,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜ごとき・ごとく",
     "title": "Như là, tựa như / Xem thường: loại người như",
     "level": "N1",
-    "position": 321,
-    "meaning": "【Dạng 1: Ví von tao nhã】Tựa như là / Giống như là (văn phong cổ điển)\n【Dạng 2: Khinh miệt / Khiêm nhường】Loại người như... / Kẻ mọn như...",
+    "position": 421,
+    "meaning": "【Dạng 1: Ví von văn hoa】So sánh trang trọng tựa như một hình ảnh ước lệ (chớp mắt như tên bay, trong suốt tựa pha lê)\n【Dạng 2: Hạ mình hoặc coi thường】Tỏ ý khiêm tốn tự nhận mình nhỏ bé, hoặc gạt phăng kẻ khác kiểu \"hạng tép riu như hắn\"",
     "formation": "【Dạng 1】N + のごとき + N / N + のごとく + V / A\n【Dạng 2】N (hoặc đại từ 私, あいつ) + ごとき (hoặc ごとく)",
-    "explanation": "Một cấu trúc cổ kinh điển xuất hiện dày đặc trong văn học và diễn ngôn nghệ thuật: vừa dùng để ví von văn hoa, vừa dùng để hạ thấp bản thân khiêm nhường hoặc mỉa mai khinh thường đối thủ.",
+    "explanation": "Dùng trong hai sắc thái rất rõ: khi ví von theo lối cổ kính trang nhã cho văn viết, hoặc khi muốn nhấn mạnh sự chênh lệch vị thế — lúc tự hạ mình nhún nhường trước bề trên, lúc hạ thấp đối thủ để thể hiện khí thế.",
     "notes": "Chú thích phân biệt:\n- 〜のごとく: Bổ nghĩa cho động từ (走るがごとく: chạy nhanh như bay).\n- 〜のごとき: Bổ nghĩa cho danh từ (夢のごとき日々: những ngày đẹp tựa giấc mơ).\n- 私ごとき: Kẻ hèn mọn như tôi (khiêm nhường tột đỉnh trong thương gia Nhật).",
     "mistake": "Cảnh báo lỗi: Khi dùng hạ mình (私ごとき) phải đi với câu khiêm tốn; khi dùng cho kẻ khác (あいつごとき) mang sắc thái coi thường ra mặt.",
     "related": [
@@ -3309,30 +3493,42 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "光陰矢のごとし。時間は矢のように飛び去っていく。",
-        "kana": "こういんやのごとし。じかんはやのようにとびさっていく。",
-        "vi": "Thời gian thấm thoắt thoi đưa, tựa như mũi tên vút bay không bao giờ trở lại.",
+        "ja": "嵐の前の静けさのごとく、港には不気味なほどの無風が続いていた。",
+        "kana": "あらしのまえのしずけさのごとく、みなとにはぶきみなほどのむふうがつづいていた。",
+        "vi": "Tựa như khoảng lặng trước cơn giông bão, mặt cảng lặng gió đến rờn rợn.",
         "readings": {
-          "光陰": "こういん",
-          "矢": "や",
-          "時間": "じかん"
+          "嵐": "あらし",
+          "前": "まえ",
+          "静けさ": "しずけさ",
+          "港": "みなと",
+          "不気味": "ぶきみ",
+          "無風": "むふう",
+          "続いて": "つづいて"
         }
       },
       {
-        "ja": "私ごとき若輩者に、このような大役が務まるでしょうか。",
-        "kana": "わたしごときじゃくはいしゃに、このようなたいやくがつとまるでしょうか。",
-        "vi": "Kẻ hậu bối nông cạn mọn hèn như tôi, liệu có thể đảm đương nổi trọng trách lớn lao này chăng?",
+        "ja": "私ごとき未熟者が壇上で挨拶するのは、まことに恐れ多いことです。",
+        "kana": "わたしごときみじゅくものがだんじょうであいさつするのは、まことにおそれおおいことです。",
+        "vi": "Kẻ non nớt hèn mọn như tôi mà bước lên bục phát biểu quả thực là điều quá đỗi thất lễ.",
         "readings": {
-          "若輩者": "じゃくはいしゃ",
-          "大役": "たいやく"
+          "私": "わたし",
+          "未熟者": "みじゅくもの",
+          "壇上": "だんじょう",
+          "挨拶": "あいさつ",
+          "恐れ多い": "おそれおおい"
         }
       },
       {
-        "ja": "あいつごときに負けてたまるか。",
-        "kana": "あいつごとにまけてたまるか。",
-        "vi": "Làm sao ta có thể để thua một kẻ hạ đẳng tép riu như gã đó được chứ!",
+        "ja": "口先ばかりの男ごときに、長年守ってきた店を渡すわけにはいかない。",
+        "kana": "くちさきばかりのおとこごときに、ながねんまもってきたみせをわたすわけにはいかない。",
+        "vi": "Không đời nào ta giao lại cửa tiệm gây dựng bao năm cho một kẻ chỉ giỏi khua môi múa mép như gã đó.",
         "readings": {
-          "負けて": "まけて"
+          "口先": "くちさき",
+          "男": "おとこ",
+          "長年": "ながねん",
+          "守って": "まもって",
+          "店": "みせ",
+          "渡す": "わたす"
         }
       }
     ],
@@ -3456,10 +3652,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜にして",
     "title": "Chính vào lúc / Dù là tầm cỡ... mà cũng / Vừa là A vừa là B",
     "level": "N1",
-    "position": 322,
-    "meaning": "【Dạng 1: Nhấn mạnh thời điểm/giai đoạn】Phải đến tận độ tuổi/lần thứ... thì mới làm được\n【Dạng 2: Tầm cỡ cao cấp mà cũng chào thua】Ngay cả cỡ như thiên tài mà còn...\n【Dạng 3: Đồng thời hai vai trò】Vừa là A lại đồng thời là B",
+    "position": 422,
+    "meaning": "【Dạng 1: Cột mốc ấn tượng】Nhấn mạnh thành tựu đáng nể đạt được ở đúng độ tuổi, số lần hay thời điểm đó (sớm bất ngờ hoặc muộn mới thành)\n【Dạng 2: Tầm cỡ lớn mà còn bó tay】Nêu bật độ khó hoặc sức nặng khi ngay cả bậc lão luyện cũng chịu thua\n【Dạng 3: Kiêm hai vai trò】Khen ai đó hay thứ gì cùng lúc hội tụ hai phẩm chất hoặc vai trò song hành",
     "formation": "N (thường là tuổi tác, số lần, tư cách cao quý) + にして",
-    "explanation": "Mẫu câu cực kỳ tinh tế và cô đọng của tiếng Nhật thượng lưu: thể hiện sự ngỡ ngàng trước cột mốc thời gian, hoặc ca ngợi sự kiêm nhiệm tài năng đa phương diện.",
+    "explanation": "Dùng khi bạn muốn gây ấn tượng mạnh bằng một con số thời điểm hoặc tư cách đắt giá: mới từng ấy tuổi đã làm nên chuyện, tới tận lần thứ mấy mới đỗ, hoặc một người vừa cầm bút viết sử vừa giỏi ngoại giao.",
     "notes": "Chú thích phân biệt:\n- 40歳にしてはじめて: Phải tới tận 40 tuổi mới...\n- 天才にして解けない: Ngay cả thiên tài cũng không giải nổi.",
     "mistake": "Cảnh báo lỗi: Đi trực tiếp với danh từ, không chèn trợ từ khác vào giữa.",
     "related": [
@@ -3468,35 +3664,44 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "彼は弱冠15歳にして、難関大学の入試にトップ合格した。",
-        "kana": "かれはじゃっかんじゅうごさいにして、なんかんだいがくのにゅうしにとっぷごうかくした。",
-        "vi": "Cậu ấy khi mới vừa tròn 15 tuổi đã xuất sắc đỗ thủ khoa kỳ thi đại học danh giá.",
+        "ja": "八度目の挑戦にして、ようやく夢だった司法試験の合格を果たした。",
+        "kana": "はちどめのちょうせんにして、ようやくゆめだったしほうしけんのごうかくをはたした。",
+        "vi": "Phải tới tận lần thử sức thứ tám, anh ấy mới chạm tay được vào giấc mơ đỗ kỳ thi tư pháp.",
         "readings": {
-          "弱冠": "じゃっかん",
-          "難関": "なんかん",
-          "入試": "にゅうし"
+          "八度目": "はちどめ",
+          "挑戦": "ちょうせん",
+          "夢": "ゆめ",
+          "司法試験": "しほうしけん",
+          "合格": "ごうかく",
+          "果たした": "はたした"
         }
       },
       {
-        "ja": "この難問は、一流の数学者にして解けなかった。",
-        "kana": "このなんもんは、いちりゅうのすうがくしゃにしてとけなかった。",
-        "vi": "Bài toán hóc búa này, ngay đến cỡ các nhà toán học hàng đầu mà cũng chào thua.",
+        "ja": "この暗号の解読は、熟練の専門チームにして数か月を要した。",
+        "kana": "このあんごうのかいどくは、じゅくれんのせんもんちーむにしてすうかげつをようした。",
+        "vi": "Việc giải mã mật thư này, ngay cả một đội chuyên gia lão luyện cũng phải mất tới mấy tháng trời.",
         "readings": {
-          "難問": "なんもん",
-          "一流": "いちりゅう",
-          "数学者": "すうがくしゃ",
-          "解けなかった": "とけなかった"
+          "暗号": "あんごう",
+          "解読": "かいどく",
+          "熟練": "じゅくれん",
+          "専門": "せんもん",
+          "数か月": "すうかげつ",
+          "要した": "ようした"
         }
       },
       {
-        "ja": "彼女は優れた作家にして、情熱的な社会活動家でもある。",
-        "kana": "かのじょはすぐれたさっかにして、じょうねつてきなしゃかいかつどうかでもある。",
-        "vi": "Bà ấy vừa là một văn hào kiệt xuất, đồng thời cũng là một nhà hoạt động xã hội đầy nhiệt huyết.",
+        "ja": "あの寺院の住職は優れた医師にして、地域の歴史を記す研究者でもある。",
+        "kana": "あのじいんのじゅうしょくはすぐれたいしにして、ちいきのれきしをしるすけんきゅうしゃでもある。",
+        "vi": "Vị trụ trì ngôi chùa ấy vừa là một bác sĩ tài giỏi, lại vừa là nhà nghiên cứu ghi chép lịch sử địa phương.",
         "readings": {
-          "優れて": "すぐれて",
-          "作家": "さっか",
-          "情熱的": "じょうねつてき",
-          "活動家": "かつどうか"
+          "寺院": "じいん",
+          "住職": "じゅうしょく",
+          "優れた": "すぐれた",
+          "医師": "いし",
+          "地域": "ちいき",
+          "歴史": "れきし",
+          "記す": "しるす",
+          "研究者": "けんきゅうしゃ"
         }
       }
     ],
@@ -3620,10 +3825,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜あっての",
     "title": "Tất cả là nhờ có... nếu không có thì không thể tồn tại",
     "level": "N1",
-    "position": 323,
-    "meaning": "【N1＋あっての＋N2】Chính nhờ có sự hiện diện quý báu của N1 làm nền tảng cốt tử thì mới có được sự tồn tại và phát triển của N2 (nếu thiếu N1 thì N2 hoàn toàn vô nghĩa)",
+    "position": 423,
+    "meaning": "【N1＋あっての＋N2】Tôn vinh yếu tố nền tảng N1 — khẳng định mọi thành quả hay giá trị của N2 chỉ có ý nghĩa khi N1 đứng vững đằng sau",
     "formation": "N1 + あっての + N2",
-    "explanation": "Bày tỏ lòng biết ơn sâu sắc đối với nền tảng cốt tử đã tạo nên thành công hay ý nghĩa sinh mệnh của mình: khách hàng, người hâm mộ, sức khỏe, gia đình.",
+    "explanation": "Dùng khi bạn muốn nhắc nhở bản thân hoặc tri ân gốc rễ tạo nên mọi thứ: có khán giả mới có sân khấu, có bình an gia đình mới yên tâm lập nghiệp — mất gốc N1 thì N2 cũng vô nghĩa.",
     "notes": "Chú thích phân biệt:\n- 〜あっての: N1 là điều kiện TIÊN QUYẾT BẮT BUỘC quyết định sự tồn tại của N2 (khách hàng là huyết mạch của doanh nghiệp: お客様あっての店).\n- 〜のおかげで: Biết ơn thông thường đối với sự giúp đỡ.",
     "mistake": "Cảnh báo lỗi: Cấu trúc cố định luôn là N1 + あっての + N2 (không dùng danh từ ngược vị trí: sai: 店あってのお客様, đúng: お客様あっての店).",
     "related": [
@@ -3632,34 +3837,42 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "お客様あっての我が社です。常に感謝の気持ちを忘れてはなりません。",
-        "kana": "おきゃくさまあってのわがしゃです。つねにかんしゃのきもちをわすれてはなりません。",
-        "vi": "Công ty chúng ta có tồn tại được là nhờ có khách hàng. Tuyệt đối không bao giờ được quên lòng biết ơn.",
+        "ja": "地域の信頼あっての商店会だからこそ、丁寧な接客を何より重んじている。",
+        "kana": "ちいきのしんらいあってのしょうてんかいだからこそ、ていねいなせっきゃくをなによりおもんじている。",
+        "vi": "Chính vì hội tiểu thương tồn tại được là nhờ niềm tin của bà con trong vùng nên chúng tôi coi trọng tiếp khách chu đáo hơn hết thảy.",
         "readings": {
-          "お客様": "おきゃくさま",
-          "我が社": "わがしゃ",
-          "感謝": "かんしゃ",
-          "気持ち": "きもち"
+          "地域": "ちいき",
+          "信頼": "しんらい",
+          "商店会": "しょうてんかい",
+          "丁寧": "ていねい",
+          "接客": "せっきゃく",
+          "何より": "なにより",
+          "重んじて": "おもんじて"
         }
       },
       {
-        "ja": "健康あっての仕事だ。無理をして体を壊しては意味がない。",
-        "kana": "けんこうあってのしごとだ。むりをしてからだをこわしてはいみがない。",
-        "vi": "Có sức khỏe thì mới có công việc. Làm việc quá sức mà hủy hoại cơ thể thì chẳng còn ý nghĩa gì.",
+        "ja": "日々の安全あっての工場稼働であり、点検を省くことは許されない。",
+        "kana": "ひびのあんぜんあってのこうじょうかどうであり、てんけんをはぶくことはゆるされない。",
+        "vi": "Có an toàn mỗi ngày thì nhà máy mới vận hành được, nên tuyệt đối không được cắt xén khâu kiểm tra.",
         "readings": {
-          "健康": "けんこう",
-          "仕事": "しごと",
-          "壊して": "こわして",
-          "意味": "いみ"
+          "日々": "ひび",
+          "安全": "あんぜん",
+          "工場稼働": "こうじょうかどう",
+          "点検": "てんけん",
+          "省く": "はぶく",
+          "許されない": "ゆるされない"
         }
       },
       {
-        "ja": "ファンあってのプロ野球選手であることを自覚すべきだ。",
-        "kana": "ふぁんあってのぷろやきゅうせんしゅであることをじかくすべきだ。",
-        "vi": "Cần phải tự ý thức sâu sắc rằng tuyển thủ bóng chày nhà nghề có được vị thế hôm nay tất cả là nhờ có người hâm mộ.",
+        "ja": "裏方スタッフの支えあっての舞台公演だということを、役者一同忘れていない。",
+        "kana": "うらかたすたっふのささえあってのぶたいこうえんだということを、やくしゃいちどうわすれていない。",
+        "vi": "Toàn thể diễn viên chưa từng quên rằng có được buổi công diễn hôm nay là nhờ hậu trường nâng đỡ từng chút một.",
         "readings": {
-          "野球選手": "やきゅうせんしゅ",
-          "自覚": "じかく"
+          "裏方": "うらかた",
+          "支え": "ささえ",
+          "舞台公演": "ぶたいこうえん",
+          "役者一同": "やくしゃいちどう",
+          "忘れて": "わすれて"
         }
       }
     ],
@@ -3783,10 +3996,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜からする・からある・からの",
     "title": "Lên tới con số khổng lồ (giá cả / trọng lượng / số lượng)",
     "level": "N1",
-    "position": 324,
-    "meaning": "【Số từ＋からする / からある / からの】Lên tới con số khổng lồ, vượt xa dự đoán bình thường:\n- 〜からする: Đi với GIÁ TIỀN (hàng trăm triệu, hàng tỷ yên)\n- 〜からある / からの: Đi với TRỌNG LƯỢNG, CHIỀU CAO, CỰ LY hoặc SỐ LƯỢNG NGƯỜI",
+    "position": 424,
+    "meaning": "【Dạng 1: Giá tiền＋からする】Nhấn mạnh mức giá đắt đỏ kinh ngạc từ ngần ấy tiền trở lên\n【Dạng 2: Trọng lượng / Độ dài / Số lượng＋からある / からの】Nhấn mạnh kích thước đồ sộ hoặc số lượng đông đảo vượt xa bình thường",
     "formation": "Số từ chỉ giá cả + からする + N\nSố từ chỉ cân nặng, chiều dài, số lượng + からある / からの + N",
-    "explanation": "Nhấn mạnh sự kinh ngạc trước quy mô khổng lồ, giá trị cực lớn hoặc số lượng áp đảo của đối tượng.",
+    "explanation": "Dùng khi bạn muốn người nghe tròn mắt trước con số quy mô: chiếc đàn trị giá bạc tỷ, khúc gỗ nặng hàng tạ hay đoàn tình nguyện viên đông tới hàng vạn người.",
     "notes": "Chú thích phân biệt:\n- 〜からする: Chỉ dùng cho GIÁ CẢ (VD: 1億円からする豪邸: căn biệt thự trị giá từ 100 triệu yên trở lên).\n- 〜からある: Dùng cho kích cỡ, trọng lượng, số người (VD: 100キロからある巨体: thân hình nặng trên 100 ký).",
     "mistake": "Cảnh báo lỗi: Không dùng からする cho độ dài hay số lượng người (sai: 1000人からする, đúng: 1000人からある hoặc 1000人からの).",
     "related": [
@@ -3795,33 +4008,45 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "彼は数千万円からする高級外車を何台も所有している。",
-        "kana": "かれはすうせんまんえんからするこうきゅうがいしゃをなんだいもしょゆうしている。",
-        "vi": "Anh ta sở hữu cả một bộ sưu tập xe ngoại hạng sang có giá từ vài chục triệu yên trở lên mỗi chiếc.",
+        "ja": "この骨董の茶碗は、一つで数千万円からする逸品らしい。",
+        "kana": "このこっとうのちゃわんは、ひとつですうせんまんえんからするいっぴんらしい。",
+        "vi": "Nghe đâu chiếc chén trà cổ này là kiệt tác có giá từ vài chục triệu yên trở lên.",
         "readings": {
+          "骨董": "こっとう",
+          "茶碗": "ちゃわん",
+          "一つ": "ひとつ",
           "数千万円": "すうせんまんえん",
-          "高級外車": "こうきゅうがいしゃ",
-          "所有": "しょゆう"
+          "逸品": "いっぴん"
         }
       },
       {
-        "ja": "重さ50キロからある大岩を一人で持ち上げた。",
-        "kana": "おもさごじっきろからあるおおいわをひとりでもちあげた。",
-        "vi": "Anh ấy đã một mình nhấc bổng tảng đá nặng trên 50 ký.",
+        "ja": "樹齢百年を超える、太さ一メートルからある大木が神社の参道を守っている。",
+        "kana": "じゅれいひゃくねんをこえる、ふとさいちめーとるからあるたいぼくがじんじゃのさんどうをまもっている。",
+        "vi": "Cây cổ thụ hơn trăm năm tuổi với thân to trên một mét đang che chở cho lối vào đền.",
         "readings": {
-          "重さ": "おもさ",
-          "大岩": "おおいわ",
-          "持ち上げた": "もちあげた"
+          "樹齢百年": "じゅれいひゃくねん",
+          "超える": "こえる",
+          "太さ": "ふとさ",
+          "一": "いち",
+          "大木": "たいぼく",
+          "神社": "じんじゃ",
+          "参道": "さんどう",
+          "守って": "まもって"
         }
       },
       {
-        "ja": "デモには5万人からの市民が参加し、通りを埋め尽くした。",
-        "kana": "でもにはごまんにんからのしみんがさんかし、とおりをうめつくした。",
-        "vi": "Hơn 5 vạn người dân đã tham gia cuộc biểu tình, lấp kín toàn bộ đường phố.",
+        "ja": "当日は五万人からの市民が川岸に集まり、伝統の花火大会を見上げた。",
+        "kana": "とうじつはごまんにんからのしみんがかわぎしにあつまり、でんとうのはなびたいかいをみあげた。",
+        "vi": "Hôm đó có tới hơn năm vạn người dân tụ họp bên bờ sông ngước nhìn lễ hội pháo hoa truyền thống.",
         "readings": {
+          "当日": "とうじつ",
+          "五万人": "ごまんにん",
           "市民": "しみん",
-          "参加": "さんか",
-          "埋め尽くした": "うめつくした"
+          "川岸": "かわぎし",
+          "集まり": "あつまり",
+          "伝統": "でんとう",
+          "花火大会": "はなびたいかい",
+          "見上げた": "みあげた"
         }
       }
     ],
@@ -3945,10 +4170,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜べからず・べからざる",
     "title": "Tuyệt đối cấm / Không thể dung thứ",
     "level": "N1",
-    "position": 325,
-    "meaning": "【Dạng 1: 〜べからず】Tuyệt đối không được làm (mệnh lệnh cấm chỉ nghiêm ngặt trên biển báo, thông tri)\n【Dạng 2: 〜べからざる＋N】Hành vi, tội ác không thể nào chấp nhận hay tha thứ được",
+    "position": 425,
+    "meaning": "【Dạng 1: Vる＋べからず】Ban bố lệnh cấm dứt khoát như biển quy định hay điều răn (tuyệt đối không được phép làm)\n【Dạng 2: Vる＋べからざる＋N】Lên án gay gắt một tội lỗi hay hành vi không thể nào tha thứ hoặc chạm vào nổi",
     "formation": "【Dạng 1】V từ điển + べからず (Đặc biệt: する → すべからず / するべからず)\n【Dạng 2】V từ điển + べからざる + N",
-    "explanation": "Hình thức ngữ pháp cổ kính, trang nghiêm bậc nhất: dùng cho các biển cấm nghiêm khắc nơi công cộng, hoặc lên án những tội ác, hành vi vượt qua lằn ranh đạo đức tối thiểu.",
+    "explanation": "Dùng khi bạn muốn giọng điệu cứng rắn kiểu nội quy, châm ngôn truyền đời hoặc bản cáo trạng: vừa ngắn gọn đanh thép trên biển cấm, vừa nặng ký khi định tội một sai lầm không thể dung thứ.",
     "notes": "Chú thích phân biệt:\n- 〜べからず: Lệnh cấm tuyệt đối mang tính pháp lệnh (芝生に入るべからず: cấm dẫm lên cỏ).\n- 〜てはならない: Cấm chỉ trong giao tiếp và quy tắc hàng ngày.",
     "mistake": "Cảnh báo lỗi: Bổ nghĩa cho danh từ bắt buộc dùng dạng べからざる (VD: 許すべからざる罪, không dùng 許すべからず罪).",
     "related": [
@@ -3957,33 +4182,41 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "【掲示】ここにゴミを捨てるべからず。",
-        "kana": "【けいじ】ここにごみをすてるべからず。",
-        "vi": "【Bảng thông báo】Tuyệt đối cấm vứt rác tại nơi này.",
+        "ja": "立入禁止区域に許可なく立ち入るべからず。",
+        "kana": "たちいりきんしくいきにきょかなくたちいるべからず。",
+        "vi": "Tuyệt đối cấm tự ý bước vào khu vực hạn chế khi chưa có giấy phép.",
         "readings": {
-          "掲示": "けいじ",
-          "捨てる": "すてる"
+          "立入禁止区域": "たちいりきんしくいき",
+          "許可": "きょか",
+          "立ち入る": "たちいる"
         }
       },
       {
-        "ja": "無辜の市民を傷つける行為は、断じて許すべからざる暴挙である。",
-        "kana": "むこのしみんをきずつけるこういは、だんじてゆるすべからざるぼうきょである。",
-        "vi": "Hành vi sát hại những người dân vô tội là một hành động bạo ngược tàn độc tuyệt đối không thể dung thứ.",
+        "ja": "証拠を捏造して無実の者を陥れるなど、断じて許すべからざる背信である。",
+        "kana": "しょうこをねつぞうしてむじつのものをおとしいれるなど、だんじてゆるすべからざるはいしんである。",
+        "vi": "Việc ngụy tạo chứng cứ để hãm hại người vô tội là hành vi bội tín tuyệt đối không thể dung thứ.",
         "readings": {
-          "無辜": "むこ",
-          "傷つける": "きずつける",
-          "行為": "こうい",
+          "証拠": "しょうこ",
+          "捏造": "ねつぞう",
+          "無実": "むじつ",
+          "者": "もの",
+          "陥れる": "おとしいれる",
+          "断じて": "だんじて",
           "許す": "ゆるす",
-          "暴挙": "ぼうきょ"
+          "背信": "はいしん"
         }
       },
       {
-        "ja": "初心忘るべからず。（芸道や学問の戒め）",
-        "kana": "しょしんわするべからず。",
-        "vi": "Vạn lần không được quên tâm niệm thuở ban đầu.",
+        "ja": "この道場では、どれほど熟練しても基本の礼儀を忘るべからずと教えられてきた。",
+        "kana": "このどうじょうでは、どれほどじゅくれんしてもきほんのれいぎをわするべからずとおしえられてきた。",
+        "vi": "Ở võ đường này, mọi người luôn được răn dạy rằng dù thành thạo đến đâu cũng chớ quên lễ nghĩa căn bản.",
         "readings": {
-          "初心": "しょしん",
-          "忘る": "わする"
+          "道場": "どうじょう",
+          "熟練": "じゅくれん",
+          "基本": "きほん",
+          "礼儀": "れいぎ",
+          "忘る": "わする",
+          "教えられて": "おしえられて"
         }
       }
     ],
@@ -4107,10 +4340,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜まじき",
     "title": "Hành vi không thể chấp nhận được ở một cương vị",
     "level": "N1",
-    "position": 326,
-    "meaning": "【Nにあるまじき＋N / Vるまじき＋N】Xét từ vị thế, tư cách, cương vị hay chuẩn mực nghề nghiệp đó thì hành vi sai trái này là điều tuyệt đối không được phép xảy ra",
+    "position": 426,
+    "meaning": "【Nにあるまじき＋N / Vるまじき＋N】Chỉ trích thẳng một hành vi làm ô danh chức vị hay tư cách đạo đức của người thực hiện",
     "formation": "N (chỉ cương vị: 教師, 医者, 警察官, 政治家) + にあるまじき + N (chỉ hành vi: 暴言, 行為, 態度)\nV từ điển + まじき + N (Đặc biệt: する → すまじき / するまじき)",
-    "explanation": "Lên án gay gắt những hành vi đồi bại, phản bội lại đạo đức nghề nghiệp và niềm tin của xã hội đối với người nắm giữ chức trách cao.",
+    "explanation": "Dùng khi bạn bức xúc vì một người nắm vị trí đáng kính (bác sĩ, thẩm phán, công chức) lại làm chuyện bậy bạ chà đạp lên đạo đức nghề nghiệp và niềm tin của mọi người.",
     "notes": "Chú thích phân biệt:\n- 〜あるまじき: Luôn đứng trước một danh từ chỉ hành vi sai trái (hành động không được có ở một người thầy: 教師にあるまじき暴行).\n- 〜たるもの: Đòi hỏi bổn phận tích cực (đã là người thầy thì phải gương mẫu).",
     "mistake": "Cảnh báo lỗi: Mẫu này luôn dùng để BỔ NGHĨA CHO DANH TỪ (まじき + N), không đứng ở cuối câu.",
     "related": [
@@ -4119,34 +4352,43 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "賄賂を受け取るなど、公務員にあるまじき背信行為だ。",
-        "kana": "わいろをうけとるなど、こうむいんにあるまじきはいしんこういだ。",
-        "vi": "Nhận hối lộ là một hành vi bội tín nhơ nhớp không thể chấp nhận được ở một công chức nhà nước.",
+        "ja": "捜査資料を私的に持ち出すなど、警察官にあるまじき失態だ。",
+        "kana": "そうさしりょうをしてきにもちだすなど、けいさつかんにあるまじきしったいだ。",
+        "vi": "Tự ý mang hồ sơ điều tra ra ngoài dùng cho việc riêng đúng là sai phạm không thể chấp nhận ở một cảnh sát.",
         "readings": {
-          "賄賂": "わいろ",
-          "公務員": "こうむいん",
-          "背信行為": "はいしんこうい"
+          "捜査資料": "そうさしりょう",
+          "私的": "してき",
+          "持ち出す": "もちだす",
+          "警察官": "けいさつかん",
+          "失態": "しったい"
         }
       },
       {
-        "ja": "患者の情報を漏洩するなど、医師としてあるまじき過ちである。",
-        "kana": "かんじゃのじょうほうをろうえいするなど、いしとしてあるまじきあやまちである。",
-        "vi": "Để lộ thông tin bệnh nhân là một sai lầm không thể dung thứ đối với y đức của người thầy thuốc.",
+        "ja": "試合中に相手を故意に蹴る行為は、スポーツマンとしてあるまじき反則である。",
+        "kana": "しあいちゅうにあいてをこいにけるこういは、すぽーつまんとしてあるまじきはんそくである。",
+        "vi": "Hành động cố tình đá đối thủ giữa trận đấu là lỗi phi thể thao không thể dung thứ ở một vận động viên.",
         "readings": {
-          "患者": "かんじゃ",
-          "漏洩": "ろうえい",
-          "医師": "いし",
-          "過ち": "あやまち"
+          "試合中": "しあいちゅう",
+          "相手": "あいて",
+          "故意": "こい",
+          "蹴る": "ける",
+          "行為": "こうい",
+          "反則": "はんそく"
         }
       },
       {
-        "ja": "子供を虐待するなど、親として許すまじき凶行だ。",
-        "kana": "こどもをぎゃくたいするなど、おやとしてゆるすまじききょうこうだ。",
-        "vi": "Ngược đãi bạo hành con nhỏ là một tội ác tày trời không thể tha thứ ở cương vị làm cha mẹ.",
+        "ja": "立場の弱い学生に雑用を押し付けるとは、指導教官として許すまじき振る舞いだ。",
+        "kana": "たちばのよわいがくせいにざつようをおしつけるとは、しどうきょうかんとしてゆるすまじきふるまいだ。",
+        "vi": "Đẩy hết việc vặt cho sinh viên yếu thế đúng là cách hành xử không thể tha thứ ở một giảng viên hướng dẫn.",
         "readings": {
-          "虐待": "ぎゃくたい",
-          "許すまじき": "ゆるすまじき",
-          "凶行": "きょうこう"
+          "立場": "たちば",
+          "弱い": "よわい",
+          "学生": "がくせい",
+          "雑用": "ざつよう",
+          "押し付ける": "おしつける",
+          "指導教官": "しどうきょうかん",
+          "許す": "ゆるす",
+          "振る舞い": "ふるまい"
         }
       }
     ],
@@ -4270,10 +4512,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜にとどまらず",
     "title": "Không chỉ dừng lại ở phạm vi... mà còn lan rộng sang",
     "level": "N1",
-    "position": 327,
-    "meaning": "【N / Vる＋にとどまらず】Không chỉ dừng lại, giới hạn trong phạm vi ban đầu của A mà phạm vi ảnh hưởng đã lan rộng, bùng phát sang tầm vĩ mô B",
+    "position": 427,
+    "meaning": "【N / Vる＋にとどまらず】Nhấn mạnh sức lan tỏa vượt rào: từ quy mô ban đầu đã bùng sang nhiều địa bàn, ngành nghề hoặc hệ lụy rộng lớn hơn hẳn",
     "formation": "N / V từ điển + にとどまらず",
-    "explanation": "Diễn tả sự lan tỏa, phát triển bùng nổ vượt ra khỏi ranh giới hẹp (từ địa phương sang toàn quốc, từ một lĩnh vực sang toàn bộ nền kinh tế thế giới).",
+    "explanation": "Dùng khi bạn muốn cho thấy tầm ảnh hưởng không chịu nằm yên trong một phạm vi hẹp — ví dụ một cơn sốt ẩm thực lan từ vùng quê ra thế giới, hay trục trặc ở một khâu kéo theo cả chuỗi ngành khác.",
     "notes": "Chú thích phân biệt:\n- 〜にとどまらず: Nhấn mạnh sự mở rộng BIÊN ĐỘ ĐỊA LÝ, LĨNH VỰC hoặc QUY MÔ ảnh hưởng vượt bậc.\n- 〜だけでなく / 〜ばかりか: Liệt kê thêm điều khác.",
     "mistake": "Cảnh báo lỗi: Vế B phải có quy mô lớn hơn hoặc phạm vi rộng hơn nhiều so với vế A.",
     "related": [
@@ -4282,34 +4524,45 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "このアニメの人気は日本国内にとどまらず、全世界へと広がっている。",
-        "kana": "このあにめのにんきはにほんこくないにとどまらず、ぜんせかいへとひろがっている。",
-        "vi": "Sức hút của bộ anime này không chỉ dừng lại ở nội địa Nhật Bản, mà còn lan tỏa ra khắp toàn cầu.",
+        "ja": "この伝統工芸の技法は県内にとどまらず、海外の建築家からも注目されている。",
+        "kana": "このでんとうこうげいのぎほうはけんないにとどまらず、かいがいのけんちくかからもちゅうもくされている。",
+        "vi": "Kỹ thuật thủ công mỹ nghệ truyền thống này không chỉ gói gọn trong tỉnh mà còn thu hút cả giới kiến trúc sư nước ngoài.",
         "readings": {
-          "国内": "こくない",
-          "全世界": "ぜんせかい",
-          "広がって": "ひろがって"
+          "伝統工芸": "でんとうこうげい",
+          "技法": "ぎほう",
+          "県内": "けんない",
+          "海外": "かいがい",
+          "建築家": "けんちくか",
+          "注目": "ちゅうもく"
         }
       },
       {
-        "ja": "環境破壊の影響は一国の問題にとどまらず、地球規模の危機となっている。",
-        "kana": "かんきょうはかいのえいきょうはいっこくのもんだいにとどまらず、ちきゅうきぼのききとなっている。",
-        "vi": "Tác động của hủy hoại môi trường không dừng lại ở vấn đề riêng một quốc gia, mà đã trở thành cuộc khủng hoảng mang tầm vóc toàn cầu.",
+        "ja": "河川の氾濫は農地の被害にとどまらず、周辺の物流網まで寸断した。",
+        "kana": "かせんのはんらんはのうちのひがいにとどまらず、しゅうへんのぶつりゅうもうまですんだんした。",
+        "vi": "Trận lũ sông không chỉ gây thiệt hại cho đất nông nghiệp mà còn cắt đứt cả mạng lưới vận tải vùng lân cận.",
         "readings": {
-          "環境破壊": "かんきょうはかい",
-          "地球規模": "ちきゅうきぼ",
-          "危機": "きき"
+          "河川": "かせん",
+          "氾濫": "はんらん",
+          "農地": "のうち",
+          "被害": "ひがい",
+          "周辺": "しゅうへん",
+          "物流網": "ぶつりゅうもう",
+          "寸断": "すんだん"
         }
       },
       {
-        "ja": "彼は歌手にとどまらず、俳優や小説家としても多方面で活躍している。",
-        "kana": "かれはかしゅにとどまらず、はいゆうやしょうせつかとしてもたほうめんでかつやくしている。",
-        "vi": "Anh ấy không chỉ dừng lại ở vai trò ca sĩ, mà còn tỏa sáng trên nhiều lĩnh vực với tư cách diễn viên và tiểu thuyết gia.",
+        "ja": "彼女の活動は絵本を描くことにとどまらず、各地の子ども食堂の支援へも及んでいる。",
+        "kana": "かのじょのかつどうはえほんをかくことにとどまらず、かくちのこどもしょくどうのしえんへもおよんでいる。",
+        "vi": "Hoạt động của chị ấy không dừng lại ở vẽ truyện tranh mà còn mở rộng sang hỗ trợ các bếp ăn trẻ em khắp nơi.",
         "readings": {
-          "歌手": "かしゅ",
-          "俳優": "はいゆう",
-          "小説家": "しょうせつか",
-          "活躍": "かつやく"
+          "彼女": "かのじょ",
+          "活動": "かつどう",
+          "絵本": "えほん",
+          "描く": "かく",
+          "各地": "かくち",
+          "子ども食堂": "こどもしょくどう",
+          "支援": "しえん",
+          "及んで": "およんで"
         }
       }
     ],
@@ -4433,10 +4686,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜を皮切りに・を皮切りにして",
     "title": "Mở màn / Khởi đầu cho chuỗi sự kiện bùng nổ",
     "level": "N1",
-    "position": 328,
-    "meaning": "【N＋を皮切りに（して） / を皮切りとして】Lấy sự kiện đầu tiên làm phát súng mở màn, kích hoạt hàng loạt các sự kiện, tour lưu diễn hoặc phong trào tương tự bùng nổ theo sau",
+    "position": 428,
+    "meaning": "【N＋を皮切りに（して） / を皮切りとして】Đánh dấu sự kiện mở hàng đầu tiên châm ngòi cho cả loạt sự kiện, chiến dịch hay làn sóng nối tiếp nhau bùng lên",
     "formation": "N + を皮切りに(して) / を皮切りとして",
-    "explanation": "Dùng nhiều trong thông tin giải trí, lưu diễn văn hóa, phong trào xã hội để mô tả điểm phát xuất của một chuỗi sự kiện quy mô lớn tiếp diễn liên tục.",
+    "explanation": "Dùng khi bạn thuật lại điểm phát pháo mở màn của một chuỗi sự kiện cùng loại — ví dụ đêm diễn mở màn ở Osaka kéo theo cả tour toàn quốc, hay một chi nhánh đầu tiên mở đường cho hàng loạt cửa hàng mới.",
     "notes": "Chú thích phân biệt:\n- 〜を皮切りに: Sự kiện đầu tiên mở đường cho HÀNG LOẠT SỰ KIỆN TƯƠNG TỰ liên tiếp (tour diễn mở màn tại Tokyo sau đó đi qua 10 thành phố khác).\n- 〜をきっかけに: Lấy cơ duyên dẫn tới một sự thay đổi bước ngoặt trong tư duy hay cuộc đời.",
     "mistake": "Cảnh báo lỗi: Vế sau phải là chuỗi các hành động cùng tính chất diễn ra liên tiếp sau đó, không dùng cho hiện tượng thiên nhiên đơn lẻ.",
     "related": [
@@ -4445,35 +4698,43 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "東京公演を皮切りに、全国10都市を巡るライブツアーがスタートする。",
-        "kana": "とうきょうこうえんをかわきりに、ぜんこくじゅっとしをめぐるらいぶつあーがすたーとする。",
-        "vi": "Khởi đầu với đêm diễn mở màn tại Tokyo, tour lưu diễn vòng quanh 10 thành phố trên toàn quốc sẽ chính thức khởi động.",
+        "ja": "仙台での初日公演を皮切りに、オーケストラの全国巡回が始まった。",
+        "kana": "せんだいでのしょにちこうえんをかわきりに、おーけすとらのぜんこくじゅんかいがはじまった。",
+        "vi": "Mở màn từ đêm diễn đầu tiên tại Sendai, chuyến lưu diễn vòng quanh cả nước của dàn nhạc giao hưởng đã bắt đầu.",
         "readings": {
-          "東京公演": "とうきょうこうえん",
+          "仙台": "せんだい",
+          "初日公演": "しょにちこうえん",
           "皮切り": "かわきり",
-          "全国": "ぜんこく"
+          "全国巡回": "ぜんこくじゅんかい",
+          "始まった": "はじまった"
         }
       },
       {
-        "ja": "あの事件を皮切りにして、政界の不正が次々と明るみに出た。",
-        "kana": "あのじけんをかわきりにして、せいかいのふせいがつぎつぎとあかるみにでた。",
-        "vi": "Mở đầu từ vụ bê bối đó, hàng loạt hành vi phi pháp trong chính trường đã lần lượt bị phanh phui ra ánh sáng.",
+        "ja": "横浜一号店の成功を皮切りにして、そのベーカリーは各都市へ次々に出店した。",
+        "kana": "よこはまいちごうてんのせいこうをかわきりにして、そのべーかりーはかくとしへつぎつぎにしゅってんした。",
+        "vi": "Khởi đầu từ thành công của tiệm đầu tiên ở Yokohama, chuỗi tiệm bánh đó liên tiếp mở thêm ở nhiều thành phố.",
         "readings": {
-          "事件": "じけん",
-          "政界": "せいかい",
-          "不正": "ふせい",
-          "明るみ": "あかるみ"
+          "横浜一号店": "よこはまいちごうてん",
+          "成功": "せいこう",
+          "皮切り": "かわきり",
+          "各都市": "かくとし",
+          "次々": "つぎつぎ",
+          "出店": "しゅってん"
         }
       },
       {
-        "ja": "新人作家の受賞作を皮切りとして、続々と話題作が刊行されている。",
-        "kana": "しんじんさっかのじゅしょうさくをかわきりとして、ぞくぞくとわだいさくがかんこうされている。",
-        "vi": "Mở màn từ tác phẩm đoạt giải của cây bút trẻ, hàng loạt cuốn sách gây sốt liên tiếp được xuất bản.",
+        "ja": "あの村の取り組みを皮切りとして、離島を守る清掃活動が各地へ広がっていった。",
+        "kana": "あのむらのとりくみをかわきりとして、りとうをまもるせいそうかつどうがかくちへひろがっていった。",
+        "vi": "Bắt đầu từ sáng kiến của ngôi làng ấy, phong trào dọn sạch bảo vệ đảo xa đã lan rộng khắp nhiều địa phương.",
         "readings": {
-          "新人作家": "しんじんさっか",
-          "受賞作": "じゅしょうさく",
-          "話題作": "わだいさく",
-          "刊行": "かんこう"
+          "村": "むら",
+          "取り組み": "とりくみ",
+          "皮切り": "かわきり",
+          "離島": "りとう",
+          "守る": "まもる",
+          "清掃活動": "せいそうかつどう",
+          "各地": "かくち",
+          "広がって": "ひろがって"
         }
       }
     ],
@@ -4597,10 +4858,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜を禁じ得ない",
     "title": "Không thể kiềm chế nổi xúc cảm trào dâng",
     "level": "N1",
-    "position": 329,
-    "meaning": "【N＋を禁じ得ない】Không thể kìm nén, ngăn cản nổi những dòng cảm xúc mãnh liệt (thương xót, phẫn nộ, kinh ngạc, xúc động) tự nhiên trào dâng trong lòng",
+    "position": 429,
+    "meaning": "【N＋を禁じ得ない】Thốt lên rằng mình không sao kìm nổi một cảm xúc mạnh (thương cảm, phẫn uất, bàng hoàng, ngậm ngùi) trước sự việc quá sức lay động",
     "formation": "N (chỉ cảm xúc mạnh mẽ: 涙, 怒り, 憤り, 同情, 驚き) + を禁じ得ない",
-    "explanation": "Cách diễn đạt trang trọng trong văn học và diễn ngôn xã hội: thể hiện sự xúc động sâu sắc hay nỗi phẫn nộ tột cùng trước một sự việc quá đau lòng hoặc bất công.",
+    "explanation": "Dùng trong văn phát biểu, xã luận hoặc chia sẻ nghiêm trang khi lý trí muốn giữ bình tĩnh nhưng nỗi xúc động, xót xa hay phẫn nộ vẫn trào lên không kìm được.",
     "notes": "Chú thích phân biệt:\n- 〜を禁じ得ない: Chỉ đi với các DANH TỪ CẢM XÚC (涙, 怒り, 悲しみ, 同情).\n- 〜ざるを得ない: Đi với ĐỘNG TỪ chỉ hành vi bắt buộc phải làm.",
     "mistake": "Cảnh báo lỗi: Tuyệt đối không dùng cho các hành động thể chất thông thường (sai: 行くを禁じ得ない). Phải là danh từ cảm xúc.",
     "related": [
@@ -4609,36 +4870,49 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "被災地の悲惨な光景を目の当たりにして、涙を禁じ得なかった。",
-        "kana": "ひさいちのひさんなこうけいをまのあたりにして、なみだをきんじえなかった。",
-        "vi": "Tận mắt chứng kiến cảnh tượng hoang tàn bi thảm nơi vùng thiên tai, tôi không thể nào kìm nén nổi những giọt nước mắt.",
+        "ja": "廃校が決まった母校の校舎を仰ぎ見れば、懐かしさと寂しさを禁じ得ない。",
+        "kana": "はいこうがきまったぼこうのこうしゃをあおぎみれば、なつかしさとさびしさをきんじえない。",
+        "vi": "Ngước nhìn tòa trường cũ sắp đóng cửa, trong lòng khó mà kìm được nỗi bồi hồi lẫn bùi ngùi.",
         "readings": {
-          "被災地": "ひさいち",
-          "悲惨": "ひさん",
-          "光景": "こうけい",
-          "涙": "なみだ",
+          "廃校": "はいこう",
+          "決まった": "きまった",
+          "母校": "ぼこう",
+          "校舎": "こうしゃ",
+          "仰ぎ見れば": "あおぎみれば",
+          "懐かしさ": "なつかしさ",
+          "寂しさ": "さびしさ",
+          "禁じ得ない": "きんじえない"
+        }
+      },
+      {
+        "ja": "高齢者の貯蓄を狙った悪質な詐欺には、強い憤りを禁じ得ない。",
+        "kana": "こうれいしゃのちょちくをねらったあくしつなさぎには、つよいいきどおりをきんじえない。",
+        "vi": "Trước những vụ lừa đảo đê tiện nhắm vào tiền tiết kiệm của người cao tuổi, tôi không sao kìm nổi cơn phẫn nộ.",
+        "readings": {
+          "高齢者": "こうれいしゃ",
+          "貯蓄": "ちょちく",
+          "狙った": "ねらった",
+          "悪質": "あくしつ",
+          "詐欺": "さぎ",
+          "強い": "つよい",
+          "憤り": "いきどおり",
+          "禁じ得ない": "きんじえない"
+        }
+      },
+      {
+        "ja": "長年連れ添った伴侶を失った遺族の思いに接し、同情を禁じ得なかった。",
+        "kana": "ながねんつれそったはんりょをうしなったいぞくのおもいにせっし、どうじょうをきんじえなかった。",
+        "vi": "Lắng nghe tâm sự của người vừa mất đi bạn đời gắn bó bao năm, tôi không kìm nổi lòng thương cảm.",
+        "readings": {
+          "長年": "ながねん",
+          "連れ添った": "つれそった",
+          "伴侶": "はんりょ",
+          "失った": "うしなった",
+          "遺族": "いぞく",
+          "思い": "おもい",
+          "接し": "せっし",
+          "同情": "どうじょう",
           "禁じ得なかった": "きんじえなかった"
-        }
-      },
-      {
-        "ja": "罪のない市民を巻き込んだ凶悪事件に、激しい憤りを禁じ得ない。",
-        "kana": "つみのないしみんをまきこんだきょうあくじけんに、はげらしいいきどおりをきんじえない。",
-        "vi": "Trước vụ án hung ác tàn nhẫn hãm hại những người dân vô tội, tôi không thể nào kìm nén nổi cơn phẫn nộ tột cùng.",
-        "readings": {
-          "罪": "つみ",
-          "市民": "しみん",
-          "凶悪事件": "きょうあくじけん",
-          "憤り": "いきどおり"
-        }
-      },
-      {
-        "ja": "彼の突然の悲報に接し、驚きと深い悲しみを禁じ得ない。",
-        "kana": "かれのとつぜんのひほうにせっし、おどろきとふかいかなしみをきんじえない。",
-        "vi": "Nhận được hung tin đột ngột về sự ra đi của anh ấy, tôi không sao ngăn nổi sự ngỡ ngàng cùng niềm tiếc thương sâu sắc.",
-        "readings": {
-          "悲報": "ひほう",
-          "驚き": "おどろき",
-          "悲しみ": "かなしみ"
         }
       }
     ],
@@ -4762,10 +5036,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜を限りに",
     "title": "Lấy mốc này làm lần cuối cùng / Hết sức có thể",
     "level": "N1",
-    "position": 330,
-    "meaning": "【Dạng 1: Mốc kết thúc vĩnh viễn】Lấy ngày/khoảnh khắc hôm nay làm thời điểm cuối cùng kết thúc hoàn toàn một sự việc\n【Dạng 2: Hết mức năng lực thể chất】Hết mức có thể (声を限りに: hét hết cỡ tiếng, 力を限りに: dốc hết tàn lực)",
+    "position": 430,
+    "meaning": "【Dạng 1: Thời điểm＋を限りに】Chốt hạ dứt khoát lấy ngày hay đợt này làm lần cuối cùng khép lại vĩnh viễn một việc\n【Dạng 2: 声 / 力＋を限りに】Dồn trọn vẹn đến chút giọng nói hay sức lực cuối cùng không giữ lại gì",
     "formation": "【Dạng 1】Mốc thời gian (今日, 今月, 本年度) + を限りに (chấm dứt, giải nghệ)\n【Dạng 2】Cụm cố định: 声 / 力 + を限りに + V",
-    "explanation": "Dùng trong thông báo chính thức tuyên bố đóng cửa dịch vụ, giải nghệ hoặc trong văn miêu tả sự bùng nổ hết tàn lực của giọng nói, sức lực.",
+    "explanation": "Dùng trong hai ngữ cảnh tách bạch: hoặc tuyên bố chốt mốc đóng cửa, nghỉ hẳn không làm lại nữa; hoặc miêu tả cảnh dốc cạn toàn bộ sức tàn, hét khản cả cổ trong giây phút quyết định.",
     "notes": "Chú thích phân biệt:\n- 〜を限りに: Chấm dứt dứt khoát không bao giờ lặp lại (VD: 今日を限りにタバコをやめる - từ hôm nay tuyệt đối bỏ thuốc lá).\n- 〜までに: Hạn chót phải hoàn thành.",
     "mistake": "Cảnh báo lỗi: Thường đi với các mốc thời điểm mang tính bước ngoặt (hôm nay, tháng này, giải đấu lần này).",
     "related": [
@@ -4774,34 +5048,45 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "当店は今月末日を限りに、閉店することとなりました。",
-        "kana": "とうてんはこんげつまつじつをかぎりに、へいてんすることとなりました。",
-        "vi": "Cửa hàng chúng tôi sẽ chính thức đóng cửa vĩnh viễn kể từ ngày cuối cùng của tháng này.",
+        "ja": "旧館の資料室は、本年度末を限りに閉鎖されることになった。",
+        "kana": "きゅうかんのしりょうしつは、ほんねんどまつをかぎりにへいさされることになった。",
+        "vi": "Phòng tư liệu khu nhà cũ sẽ chính thức đóng cửa vĩnh viễn lấy hạn cuối là hết năm tài khóa này.",
         "readings": {
-          "当店": "とうてん",
-          "今月末日": "こんげつまつじつ",
-          "閉店": "へいてん"
+          "旧館": "きゅうかん",
+          "資料室": "しりょうしつ",
+          "本年度末": "ほんねんどまつ",
+          "限り": "かぎり",
+          "閉鎖": "へいさ"
         }
       },
       {
-        "ja": "遭難者は救助隊に向かって、声を限りに助けを求めた。",
-        "kana": "そうなんしゃはきゅうじょたいにむかって、こえをかぎりにたすけをもとめた。",
-        "vi": "Người bị nạn đã hướng về phía đội cứu hộ gào thét hết cỡ giọng để cầu cứu.",
+        "ja": "岸壁の漁師たちは沖の仲間へ届かせようと、声を限りに呼びかけた。",
+        "kana": "がんぺきのりょうしたちはおきのなかまへとどかせようと、こえをかぎりによびかけた。",
+        "vi": "Nhóm ngư dân trên cầu cảng hét hết hơi gọi với ra để đồng đội ngoài khơi nghe thấy.",
         "readings": {
-          "遭難者": "そうなんしゃ",
-          "救助隊": "きゅうじょたい",
+          "岸壁": "がんぺき",
+          "漁師": "りょうし",
+          "沖": "おき",
+          "仲間": "なかま",
+          "届かせよう": "とどかせよう",
           "声": "こえ",
-          "助け": "たすけ"
+          "限り": "かぎり",
+          "呼びかけた": "よびかけた"
         }
       },
       {
-        "ja": "今回の大会を限りに、現役生活に終止符を打つ決意を固めた。",
-        "kana": "こんかいのたいかいをかぎりに、げんえきせいかつにしゅうしふをうつけついをかためた。",
-        "vi": "Tôi đã hạ quyết tâm lấy giải đấu lần này làm dấu chấm hết cho sự nghiệp thi đấu của mình.",
+        "ja": "今日を限りに深夜の間食をきっぱり断つと家族の前で宣言した。",
+        "kana": "きょうをかぎりにしんやのかんしょくをきっぱりたつとかぞくのまえでせんげんした。",
+        "vi": "Tôi tuyên bố trước cả nhà rằng lấy hôm nay làm lần cuối, từ mai bỏ hẳn thói quen ăn đêm.",
         "readings": {
-          "大会": "たいかい",
-          "現役生活": "げんえきせいかつ",
-          "終止符": "しゅうしふ"
+          "今日": "きょう",
+          "限り": "かぎり",
+          "深夜": "しんや",
+          "間食": "かんしょく",
+          "断つ": "たつ",
+          "家族": "かぞく",
+          "前": "まえ",
+          "宣言": "せんげん"
         }
       }
     ],
@@ -4925,10 +5210,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜なくしては〜ない",
     "title": "Nếu không có... thì tuyệt đối không thể",
     "level": "N1",
-    "position": 331,
-    "meaning": "【N＋なくしては〜ない】Nếu thiếu vắng đi yếu tố cốt tử N (nỗ lực, tình yêu thương, sự đồng lòng) thì tuyệt đối không bao giờ có thể đạt được thành quả ở vế sau",
+    "position": 431,
+    "meaning": "【N＋なくしては〜ない】Nhấn mạnh điều kiện sống còn: thiếu đi yếu tố then chốt đó thì kết quả ở vế sau hoàn toàn bất khả thi, không thể thành hình",
     "formation": "N + なくしては + (は) + V thể phủ định (〜ない / 〜あり得ない)",
-    "explanation": "Khẳng định điều kiện sống còn, yếu tố quyết định không thể thiếu để tạo nên thành công, kỳ tích hay hạnh phúc.",
+    "explanation": "Dùng khi bạn muốn khẳng định vai trò không thể thay thế của một yếu tố quyết định — không phải điều kiện phụ mà là điều kiện tiên quyết, mất nó là mọi thứ đổ bể hết.",
     "notes": "Chú thích phân biệt:\n- 〜なくしては: Vế sau luôn luôn kết thúc bằng PHỦ ĐỊNH TUYỆT ĐỐI (〜ない, 〜できない, 〜成立しない).\n- 〜がなければ: Điều kiện giả định thông thường.",
     "mistake": "Cảnh báo lỗi: Đi trực tiếp sau danh từ (không dùng động từ dạng なくしては).",
     "related": [
@@ -4937,35 +5222,41 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "日々の地道な努力なくしては、いかなる偉業も達成し得ない。",
-        "kana": "ひびのじみちなどりょくなくしては、いかなるいぎょうもたっせいしえない。",
-        "vi": "Nếu không có những nỗ lực bền bỉ mỗi ngày, không một đại nghiệp nào có thể hoàn thành được.",
+        "ja": "現場の迅速な初動なくしては、これほどの被害の抑制は叶わなかった。",
+        "kana": "げんばのじんそくなしょどうなくしては、これほどのひがいのよくせいはかなわなかった。",
+        "vi": "Nếu không có bước ứng phó ban đầu thần tốc tại hiện trường, khó mà kiềm chế được thiệt hại tới mức này.",
         "readings": {
-          "地道": "じみち",
-          "努力": "どりょく",
-          "偉業": "いぎょう",
-          "達成": "たっせい"
+          "現場": "げんば",
+          "迅速": "じんそく",
+          "初動": "しょどう",
+          "被害": "ひがい",
+          "抑制": "よくせい",
+          "叶わなかった": "かなわなかった"
         }
       },
       {
-        "ja": "国民の理解と協力なくして、この改革の成功はあり得ない。",
-        "kana": "こくみんのりかいときょうりょくなくして、このかいかくのせいこうはありえない。",
-        "vi": "Nếu không có sự thấu hiểu và chung tay của nhân dân, sự thành công của công cuộc cải cách này là điều không tưởng.",
+        "ja": "利用者の率直な助言なくして、このサービスの改善は進められない。",
+        "kana": "りようしゃのそっちょくなじょげんなくして、このさーびすのかいぜんはすすめられない。",
+        "vi": "Nếu thiếu những góp ý thẳng thắn của người dùng thì việc cải tiến dịch vụ này chẳng thể nào tiến triển được.",
         "readings": {
-          "国民": "こくみん",
-          "理解": "りかい",
-          "協力": "きょうりょく",
-          "改革": "かいかく"
+          "利用者": "りようしゃ",
+          "率直": "そっちょく",
+          "助言": "じょげん",
+          "改善": "かいぜん",
+          "進められない": "すすめられない"
         }
       },
       {
-        "ja": "互いの深い信頼関係なくしては、真の友情など成り立たない。",
-        "kana": "たがいのふかいしんらいかんけいなくしては、しんのゆうじょうなどなりたたない。",
-        "vi": "Nếu không có sự tin tưởng sâu sắc lẫn nhau, một tình bạn chân chính tuyệt đối không thể tồn tại.",
+        "ja": "安定した電力供給なくしては、現代の都市機能は一日も維持できない。",
+        "kana": "あんていしたでんりょくきょうきゅうなくしては、げんだいのとしきのうはいちにちもいじできない。",
+        "vi": "Nếu không có nguồn cung điện ổn định, hệ thống vận hành đô thị ngày nay chẳng thể duy trì nổi lấy một ngày.",
         "readings": {
-          "信頼関係": "しんらいかんけい",
-          "友情": "ゆうじょう",
-          "成り立たない": "なりたたない"
+          "安定": "あんてい",
+          "電力供給": "でんりょくきょうきゅう",
+          "現代": "げんだい",
+          "都市機能": "としきのう",
+          "一日": "いちにち",
+          "維持": "いじ"
         }
       }
     ],
@@ -5089,10 +5380,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜はおろか",
     "title": "Đến cả A còn không thể huống chi là B",
     "level": "N1",
-    "position": 332,
-    "meaning": "【N＋はおろか（〜も / さえ / すら〜ない）】Đến cả điều cơ bản, dễ dàng A mà còn chưa làm nổi hoặc không có được, thì nói chi tới chuyện xa vời, khó khăn B",
+    "position": 432,
+    "meaning": "【N＋はおろか（〜も / さえ / すら〜ない）】Bác bỏ luôn vế sau bằng cách chỉ ra rằng đến mức tối thiểu dễ nhất còn chưa làm nổi",
     "formation": "N + はおろか + N (hoặc cụm từ) + も / さえ / すら + Phủ định",
-    "explanation": "Nhấn mạnh sự cách biệt cực đại: phủ nhận ngay từ ngưỡng đơn giản nhất để khẳng định điều phức tạp hơn ở vế sau là hoàn toàn bất khả thi.",
+    "explanation": "Dùng khi bạn muốn dập tắt mọi suy đoán quá cao về năng lực hay tình hình: ngay cả việc sơ đẳng nhất còn làm chưa xong, nói chi đến chuyện lớn hơn gấp bội ở phía sau.",
     "notes": "Chú thích phân biệt:\n- 〜はおろか: A là điều bình thường đương nhiên phải có, nhưng đến A còn không có thì B càng không thể (cơm còn không có ăn, nói chi sơn hào hải vị).\n- 〜ばかりか: Không những A mà còn có cả B (cả hai đều có).",
     "mistake": "Cảnh báo lỗi: Vế sau luôn có trợ từ nhấn mạnh も, さえ, すら đi kèm vị ngữ phủ định.",
     "related": [
@@ -5101,34 +5392,44 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "怪我をして、歩くことはおろか立ち上がることさえできない。",
-        "kana": "けがをして、あるくことはおろかたちあがることさえできない。",
-        "vi": "Bị thương nặng, đến đứng dậy còn không nổi huống chi là bảo đi lại.",
+        "ja": "高熱でふらふらになり、入浴はおろか水一杯を飲むのさえ辛かった。",
+        "kana": "こうねつでふらふらになり、にゅうよくはおろかみずいっぱいをのむのさえつらかった。",
+        "vi": "Sốt cao đến choáng váng, đừng nói tắm rửa, ngay cả uống một cốc nước thôi cũng thấy nhọc nhằn.",
         "readings": {
-          "怪我": "けが",
-          "歩く": "あるく",
-          "立ち上がる": "たちあがる"
+          "高熱": "こうねつ",
+          "入浴": "にゅうよく",
+          "水一杯": "みずいっぱい",
+          "飲む": "のむ",
+          "辛かった": "つらかった"
         }
       },
       {
-        "ja": "彼は漢字はおろか、ひらがなさえまだ正確に書けない。",
-        "kana": "かれはかんじはおろか、ひらがなさえまだせいかくにかけない。",
-        "vi": "Cậu ta đến chữ Hiragana còn chưa viết đúng nổi nói chi đến chữ Hán.",
+        "ja": "予算不足のあまり、新設備の導入はおろか古い機械の修繕すら見送られた。",
+        "kana": "よさんぶそくのあまり、しんせつびのどうにゅうはおろかふるいきかいのしゅうぜんすらみおくられた。",
+        "vi": "Thiếu ngân sách trầm trọng nên đừng nói sắm máy mới, ngay cả việc sửa máy cũ cũng bị gác lại.",
         "readings": {
-          "漢字": "かんじ",
-          "正確": "せいかく",
-          "書けない": "かけない"
+          "予算不足": "よさんぶそく",
+          "新設備": "しんせつび",
+          "導入": "どうにゅう",
+          "古い": "ふるい",
+          "機械": "きかい",
+          "修繕": "しゅうぜん",
+          "見送られた": "みおくられた"
         }
       },
       {
-        "ja": "貧しくて日々の食事はおろか、明日の家賃すら払えない状態だ。",
-        "kana": "まずしくてひびのしょくじはおろか、あしたのやちんすらはらえないじょうたいだ。",
-        "vi": "Nghèo khó đến bữa ăn qua ngày còn chưa lo nổi huống chi là tiền trả nhà trọ ngày mai.",
+        "ja": "霧が濃すぎて、遠くの灯台はおろか数メートル先の看板すら判別できない。",
+        "kana": "きりがこすぎて、とおくのとうだいはおろかすうめーとるさきのかんばんすらはんべつできない。",
+        "vi": "Sương mù dày đặc đến mức chẳng nói ngọn hải đăng phía xa, ngay biển báo cách vài mét trước mặt cũng không nhận ra nổi.",
         "readings": {
-          "貧しくて": "まずしくて",
-          "食事": "しょくじ",
-          "家賃": "やちん",
-          "状態": "じょうたい"
+          "霧": "きり",
+          "濃すぎて": "こすぎて",
+          "遠く": "とおく",
+          "灯台": "とうだい",
+          "数": "すう",
+          "先": "さき",
+          "看板": "かんばん",
+          "判別": "はんべつ"
         }
       }
     ],
@@ -5252,10 +5553,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜にかかわる",
     "title": "Ảnh hưởng nghiêm trọng đến sinh mệnh, danh dự",
     "level": "N1",
-    "position": 333,
-    "meaning": "【N＋にかかわる / にかかわる＋N】Tác động trực tiếp, đe dọa hoặc làm ảnh hưởng vô cùng nghiêm trọng đến những giá trị sinh tử cốt lõi (tính mạng, danh dự, uy tín, thể diện)",
+    "position": 433,
+    "meaning": "【N＋にかかわる / にかかわる＋N】Cảnh báo mức độ hệ trọng liên quan trực tiếp tới tính mạng, danh dự, uy tín hay sự sống còn",
     "formation": "N (chỉ giá trị cốt tử: 命, 名誉, 信用, 存亡) + にかかわる / にかかわる + N",
-    "explanation": "Dùng trong các tình huống sinh tử, khủng hoảng uy tín doanh nghiệp hoặc pháp lý: cảnh báo mức độ hệ trọng không thể lơ là xem nhẹ.",
+    "explanation": "Dùng khi bạn muốn kéo sự chú ý của người nghe khỏi tâm lý chủ quan — nhấn mạnh chuyện này không phải chuyện nhỏ, đụng tới là ảnh hưởng thẳng đến sinh mạng, thanh danh hay tồn vong.",
     "notes": "Chú thích phân biệt:\n- 〜にかかわる: Đi với những danh từ chỉ SỰ SINH TỬ, DANH DỰ (命にかかわる病気: bệnh đe dọa mạng sống).\n- 〜に関係する: Mối liên quan khách quan thông thường.",
     "mistake": "Cảnh báo lỗi: Không dùng cho những việc vụn vặt hàng ngày (không nói 今日の昼ご飯にかかわる).",
     "related": [
@@ -5264,32 +5565,47 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "これは人の命にかかわる重大な問題だ。一刻の猶予も許されない。",
-        "kana": "これはひとのいのちにかかわるじゅうだいなもんだいだ。いっこくのゆうよもゆるされない。",
-        "vi": "Đây là vấn đề hệ trọng liên quan trực tiếp đến tính mạng con người. Không được phép chậm trễ dù chỉ một giây.",
+        "ja": "配線の劣化は火災など住民の命にかかわるため、早急な点検が必要だ。",
+        "kana": "はいせんのれっかはかさいなどじゅうみんのいのちにかかわるため、そうきゅうなてんけんがひつようだ。",
+        "vi": "Dây điện xuống cấp có thể gây cháy nổ đe dọa tính mạng cư dân nên cần kiểm tra gấp.",
         "readings": {
+          "配線": "はいせん",
+          "劣化": "れっか",
+          "火災": "かさい",
+          "住民": "じゅうみん",
           "命": "いのち",
-          "重大": "じゅうだい",
-          "猶予": "ゆうよ"
+          "早急": "そうきゅう",
+          "点検": "てんけん",
+          "必要": "ひつよう"
         }
       },
       {
-        "ja": "企業の信用にかかわる不祥事を起こしてしまい、深く反省している。",
-        "kana": "きぎょうのしんようにかかわるふしょうじをおこしてしまい、ふかくはんせいしている。",
-        "vi": "Để xảy ra vụ bê bối ảnh hưởng trực tiếp đến uy tín của doanh nghiệp, chúng tôi vô cùng ân hận kiểm điểm.",
+        "ja": "取引先との信用にかかわる重大な誤配送を起こし、担当者全員で謝罪に伺った。",
+        "kana": "とりひきさきとのしんようにかかわるじゅうだいなごはいそうをおこし、たんとうしゃぜんいんでしゃざいにうかがった。",
+        "vi": "Vì gây ra nhầm lẫn giao hàng nghiêm trọng ảnh hưởng tới uy tín với đối tác, cả nhóm phụ trách đã sang tận nơi xin lỗi.",
         "readings": {
+          "取引先": "とりひきさき",
           "信用": "しんよう",
-          "不祥事": "ふしょうじ",
-          "反省": "はんせい"
+          "重大": "じゅうだい",
+          "誤配送": "ごはいそう",
+          "起こし": "おこし",
+          "担当者全員": "たんとうしゃぜんいん",
+          "謝罪": "しゃざい",
+          "伺った": "うかがった"
         }
       },
       {
-        "ja": "国家の存亡にかかわる危機を乗り越えなければならない。",
-        "kana": "こっかのそんぼうにかかわるききをのりこえなければならない。",
-        "vi": "Chúng ta phải cùng nhau vượt qua cuộc khủng hoảng liên quan đến sự tồn vong của cả quốc gia.",
+        "ja": "伝統漁業の存続にかかわる海の環境変化を、地元の大学が調査している。",
+        "kana": "でんとうぎょぎょうのそんぞくにかかわるうみのかんきょうへんかを、じもとのだいがくがちょうさしている。",
+        "vi": "Trường đại học địa phương đang khảo sát biến đổi môi trường biển đe dọa sự tồn vong của nghề đánh cá truyền thống.",
         "readings": {
-          "存亡": "そんぼう",
-          "危機": "きき"
+          "伝統漁業": "でんとうぎょぎょう",
+          "存続": "そんぞく",
+          "海": "うみ",
+          "環境変化": "かんきょうへんか",
+          "地元": "じもと",
+          "大学": "だいがく",
+          "調査": "ちょうさ"
         }
       }
     ],
@@ -5413,10 +5729,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜に堪えない",
     "title": "Không chịu nổi sự đau xót / Hết sức cảm kích",
     "level": "N1",
-    "position": 334,
-    "meaning": "【Dạng 1: Không thể chịu đựng nổi】Đau đớn, xót xa hoặc thảm hại đến mức tai không nỡ nghe, mắt không nỡ nhìn\n【Dạng 2: Hết sức khôn nguôi】Vô cùng cảm kích, biết ơn sâu nặng (thường đi với 感謝, 感激)",
+    "position": 434,
+    "meaning": "【Dạng 1: Vる＋に堪えない】Diễn tả sự thê thảm hay thô tục đến mức mắt không nỡ nhìn, tai không nỡ nghe\n【Dạng 2: 感謝 / 感激＋に堪えない】Bày tỏ lòng biết ơn hay niềm xúc động sâu sắc đến trào dâng trong buổi lễ trang trọng",
     "formation": "【Dạng 1】V từ điển (見る, 聞く) + に堪えない (たえない)\n【Dạng 2】N (chỉ cảm xúc biết ơn: 感謝, 感激) + に堪えない",
-    "explanation": "Một cấu trúc cổ điển thanh nhã: ở nghĩa tiêu cực thì mắt không nỡ chứng kiến cảnh bi thảm, ở nghĩa tích cực thì tấm lòng biết ơn dâng trào không kìm nổi.",
+    "explanation": "Dùng với hai sắc thái hoàn toàn ngược chiều nhau tùy từ đi kèm: đi với 見る・聞く・読む để chê trách hoặc xót xa trước cảnh không nỡ tiếp nhận; đi với 感謝・感激 để tri ân trang trọng.",
     "notes": "Chú thích phân biệt:\n- 見るに堪えない: Cảnh tượng thê thảm, nhếch nhác mắt không nỡ nhìn.\n- 聞くに堪えない: Lời lẽ thô bỉ, tai không muốn nghe.\n- 感謝に堪えません: Xin bày tỏ lòng biết ơn sâu sắc nhất (lễ nghi kính ngữ cao nhất trong phát biểu).",
     "mistake": "Cảnh báo lỗi: Viết chữ Hán 堪 (堪えない), chú ý phân biệt với 耐える (chịu đựng tải trọng vật lý).",
     "related": [
@@ -5425,34 +5741,48 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "事故現場の惨状は、あまりに悲惨で見るに堪えなかった。",
-        "kana": "じこげんばのさんじょうは、あまりにひさんでみるにたえなかった。",
-        "vi": "Hiện trường vụ tai nạn hoang tàn bi thương đến mức mắt không nỡ nhìn.",
+        "ja": "地震後の港の惨状は、長年住んできた住民にとって見るに堪えないものだった。",
+        "kana": "じしんごのみなとのさんじょうは、ながねんすんできたじゅうみんにとってみるにたえないものだった。",
+        "vi": "Cảnh tượng tan hoang ở bến cảng sau động đất khiến bà con sống lâu năm nhìn mà đau lòng không nỡ ngắm.",
         "readings": {
-          "現場": "げんば",
+          "地震後": "じしんご",
+          "港": "みなと",
           "惨状": "さんじょう",
-          "悲惨": "ひさん",
-          "見る": "みる"
-        }
-      },
-      {
-        "ja": "長年にわたる皆様の温かいご支援に対し、感謝に堪えません。",
-        "kana": "ながねんにわたるみなさまのあたたかいごしえんにたいし、かんしゃにたえません。",
-        "vi": "Trước sự ủng hộ ấm áp của quý vị trong suốt nhiều năm qua, tôi xin bày tỏ lòng biết ơn vô hạn.",
-        "readings": {
           "長年": "ながねん",
-          "支援": "しえん",
-          "感謝": "かんしゃ"
+          "住んで": "すんで",
+          "住民": "じゅうみん",
+          "見る": "みる",
+          "堪えない": "たえない"
         }
       },
       {
-        "ja": "彼のあまりに品のない暴言は、聞くに堪えないものだった。",
-        "kana": "かれのあまりにひんのないぼうげんは、きくにたえないものだった。",
-        "vi": "Những lời lẽ thô tục hạ đẳng của hắn ta quả thật tai không thể nào nghe nổi.",
+        "ja": "地域の復興に力を尽くしてくださった皆様へ、心より感謝に堪えません。",
+        "kana": "ちいきのふっこうにちからをつくしてくださったみなさまへ、こころよりかんしゃにたえません。",
+        "vi": "Xin gửi tới toàn thể quý vị đã góp sức tái thiết địa phương lòng biết ơn sâu sắc nhất tự đáy lòng.",
         "readings": {
-          "品のない": "ひんのない",
-          "暴言": "ぼうげん",
-          "聞く": "きく"
+          "地域": "ちいき",
+          "復興": "ふっこう",
+          "力": "ちから",
+          "尽くして": "つくして",
+          "皆様": "みなさま",
+          "心より": "こころより",
+          "感謝": "かんしゃ",
+          "堪えません": "たえません"
+        }
+      },
+      {
+        "ja": "根拠のない中傷を並べ立てた記事など、まともな読者の読むに堪えない代物だ。",
+        "kana": "こんきょのないちゅうしょうをならべたてたきじなど、まともなどくしゃのよむにたえないしろものだ。",
+        "vi": "Loại bài viết bày toàn lời vu khống vô căn cứ như thế đúng là thứ mà người đọc tử tế chẳng buồn đọc nổi.",
+        "readings": {
+          "根拠": "こんきょ",
+          "中傷": "ちゅうしょう",
+          "並べ立てた": "ならべたてた",
+          "記事": "きじ",
+          "読者": "どくしゃ",
+          "読む": "よむ",
+          "堪えない": "たえない",
+          "代物": "しろもの"
         }
       }
     ],
@@ -5576,10 +5906,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜ともなく・ともなしに",
     "title": "Không chủ đích làm gì mà tự nhiên / Không rõ từ đâu",
     "level": "N1",
-    "position": 335,
-    "meaning": "【Dạng 1: Vる＋ともなく / ともなしに】Không hề có chủ đích hay chú tâm nhìn ngắm hay lắng nghe, nhưng tự nhiên sự việc lại lọt vào tầm mắt, vào tai\n【Dạng 2: Từ để hỏi＋ともなく】Không rõ là ai / từ đâu / bao giờ mà...",
+    "position": 435,
+    "meaning": "【Dạng 1: Vる＋ともなく / ともなしに】Gợi nét tự nhiên, lơ đãng — không cố ý nhìn hay nghe nhưng ánh mắt hoặc âm thanh vẫn chạm vào rồi bất chợt nhận ra\n【Dạng 2: Từ để hỏi＋ともなく】Diễn tả điều gì đó lan tới hoặc bắt đầu một cách mơ hồ, không rõ từ đâu hay từ bao giờ",
     "formation": "【Dạng 1】V từ điển (thường là: 見る, 聞く, 考える) + ともなく / ともなしに\n【Dạng 2】Nghi vấn từ (どこから, 誰から, いつから) + ともなく / ともなしに",
-    "explanation": "Miêu tả trạng thái tâm trí lơ đãng, thong dong thả trôi suy nghĩ: hành động diễn ra một cách vô thức, không gượng ép.",
+    "explanation": "Dùng trong văn tự sự tinh tế để tạo cảm giác tình cờ, nhẹ nhõm: bạn đang thả hồn bâng quơ chứ không hề săm soi hay nghe lén, hoặc một câu chuyện tự dưng rộ lên chẳng rõ ai khơi nguồn.",
     "notes": "Chú thích phân biệt:\n- 見るともなく見ている: Nhìn bâng quơ vô định, không chủ đích ngắm nghía.\n- どこからともなく: Không biết từ đâu ra mà tiếng đàn cất lên.",
     "mistake": "Cảnh báo lỗi: Trong Dạng 1, động từ thường lặp lại: 見るともなく窓の外を見ている (nhìn bâng quơ ra cửa sổ).",
     "related": [
@@ -5588,35 +5918,46 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "見るともなくテレビをぼんやり眺めていたら、友人が画面に映った。",
-        "kana": "みるともなくてれびをぼんやりながめていたら、ゆうじんががめんにうつった。",
-        "vi": "Đang lơ đãng nhìn bâng quơ vào màn hình tivi thì bỗng thấy người bạn xuất hiện trên sóng.",
+        "ja": "見るともなく車窓の外を目で追っていたら、懐かしい駅の看板が目に入った。",
+        "kana": "みるともなくしゃそうのそとをめでおっていたら、なつかしいえきのかんばんがめにはいった。",
+        "vi": "Đang lơ đãng đưa mắt nhìn bâng quơ ra ngoài cửa sổ tàu thì bỗng thấy tấm biển tên ga quen thuộc năm xưa.",
         "readings": {
           "見る": "みる",
-          "眺めて": "ながめて",
-          "友人": "ゆうじん",
-          "画面": "がめん"
+          "車窓": "しゃそう",
+          "外": "そと",
+          "目": "め",
+          "追って": "おって",
+          "懐かしい": "なつかしい",
+          "駅": "えき",
+          "看板": "かんばん",
+          "入った": "はいった"
         }
       },
       {
-        "ja": "どこからともなく、心地よい花の香りが漂ってきた。",
-        "kana": "どこからともなく、ここちよいはなのかおりがただよってきた。",
-        "vi": "Không biết tự nơi nào thoảng đến một mùi hương hoa thơm ngát dịu dàng.",
+        "ja": "路地の奥のどこからともなく、焼きたてのパンの香ばしい匂いが漂ってきた。",
+        "kana": "ろじのおくのどこからともなく、やきたてのぱんのこうばしいにおいがただよってきた。",
+        "vi": "Không biết từ góc nào sâu trong con hẻm thoảng ra mùi bánh mì mới nướng thơm nức.",
         "readings": {
-          "心地よい": "ここちよい",
-          "花": "はな",
-          "香り": "かおり",
+          "路地": "ろじ",
+          "奥": "おく",
+          "焼きたて": "やきたて",
+          "香ばしい": "こうばしい",
+          "匂い": "におい",
           "漂って": "ただよって"
         }
       },
       {
-        "ja": "聞くともなしに隣の会話を耳に挟んでしまった。",
-        "kana": "きくともなしにとなりのかいわをみみにはさんでしまった。",
-        "vi": "Tôi chẳng hề có ý nghe lén nhưng cuộc trò chuyện của bàn bên cạnh tự nhiên cứ lọt vào tai.",
+        "ja": "誰からともなしに拍手が起こり、やがて会場全体が温かな音に包まれた。",
+        "kana": "だれからともなしにはくしゅがおこり、やがてかいじょうぜんたいがあたたかなおとにつつまれた。",
+        "vi": "Chẳng rõ ai bắt đầu trước, tiếng vỗ tay tự nhiên vang lên rồi chẳng mấy chốc bao trùm cả hội trường.",
         "readings": {
-          "聞く": "きく",
-          "会話": "かいわ",
-          "耳": "みみ"
+          "誰": "だれ",
+          "拍手": "はくしゅ",
+          "起こり": "おこり",
+          "会場全体": "かいじょうぜんたい",
+          "温かな": "あたたかな",
+          "音": "おと",
+          "包まれた": "つつまれた"
         }
       }
     ],
@@ -5740,10 +6081,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜に足る・に足りない",
     "title": "Xứng đáng để... / Đủ tư cách tin cậy",
     "level": "N1",
-    "position": 336,
-    "meaning": "【Vる / N＋に足る】Đạt đủ giá trị, phẩm chất, chứng cứ hoặc tư cách để xứng đáng được tin tưởng, tôn trọng, đánh giá cao\n【Vる / N＋に足りない】Không đáng bận tâm, không đủ tư cách",
+    "position": 436,
+    "meaning": "【Dạng 1: Vる / N＋に足る】Chứng nhận một người, dữ liệu hay thành tích đạt đủ tầm cỡ đáng tin cậy, đáng kính trọng hoặc đáng khen\n【Dạng 2: Vる / N＋に足りない】Gạt bỏ vì quá nhỏ nhặt hoặc thiếu giá trị, chẳng bõ để bận tâm",
     "formation": "V từ điển / N + に足る / に足らない (に足りない)\nBổ nghĩa cho danh từ: V từ điển + に足る + N",
-    "explanation": "Dùng trong đánh giá học thuật, phẩm định năng lực lãnh đạo hoặc kiểm chứng độ tin cậy của tài liệu, chứng cứ.",
+    "explanation": "Dùng khi bạn thẩm định giá trị thật sự của người hoặc việc: hoặc khẳng định đủ độ tin cậy, xứng đáng trân trọng; hoặc gạt phăng những lời đồn, nỗi lo vặt vãnh chẳng đáng bận lòng.",
     "notes": "Chú thích phân biệt:\n- 信頼に足る人物: Nhân vật hoàn toàn xứng đáng để đặt trọn niềm tin.\n- 取るに足りない: Không đáng để bận tâm (vấn đề cỏn con tép riu).",
     "mistake": "Cảnh báo lỗi: Động từ kết hợp thường giới hạn ở các động từ đánh giá: 信じる, 信頼する, 評価する, 恐れる.",
     "related": [
@@ -5752,33 +6093,48 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "彼はどんな秘密でも守ってくれる、信頼に足る人物である。",
-        "kana": "かれはどんなひみつでもまもってくれる、しんらいにたるじんぶつである。",
-        "vi": "Anh ấy là một nhân vật hoàn toàn xứng đáng để gửi trọn niềm tin, giữ kín mọi bí mật.",
+        "ja": "何年経っても、この建築家の設計は世界中で賞賛に足る仕事と評価されている。",
+        "kana": "なんねんたっても、このけんちくかのせっけいはせかいじゅうでしょうさんにたるしごととひょうかされている。",
+        "vi": "Dù bao năm trôi qua, bản thiết kế của kiến trúc sư này vẫn được khắp thế giới đánh giá là công trình đáng ngưỡng mộ.",
         "readings": {
-          "秘密": "ひみつ",
-          "信頼": "しんらい",
-          "人物": "じんぶつ"
+          "何年": "なんねん",
+          "経っても": "たっても",
+          "建築家": "けんちくか",
+          "設計": "せっけい",
+          "世界中": "せかいじゅう",
+          "賞賛": "しょうさん",
+          "足る": "たる",
+          "仕事": "しごと",
+          "評価": "ひょうか"
         }
       },
       {
-        "ja": "これは科学的な検証に足る確実な証拠とは言えない。",
-        "kana": "これはかがくてきなけんしょうにたるかくじつなしょうことはいえない。",
-        "vi": "Đây chưa thể coi là bằng chứng xác thực đủ giá trị cho việc kiểm chứng khoa học.",
+        "ja": "統計の母数が少なすぎて、政策判断の根拠として信じるに足らない。",
+        "kana": "とうけいのぼすうがすくなすぎて、せいさくはんだんのこんきょとしてしんじるにたらない。",
+        "vi": "Mẫu thống kê quá ít nên chưa đủ độ tin cậy để làm căn cứ hoạch định chính sách.",
         "readings": {
-          "科学的": "かがくてき",
-          "検証": "けんしょう",
-          "証拠": "しょうこ"
+          "統計": "とうけい",
+          "母数": "ぼすう",
+          "少なすぎて": "すくなすぎて",
+          "政策判断": "せいさくはんだん",
+          "根拠": "こんきょ",
+          "信じる": "しんじる",
+          "足らない": "たらない"
         }
       },
       {
-        "ja": "そんな取るに足りない些細な噂に惑わされるな。",
-        "kana": "そんなとるにたりないささいなうわさにまどわされるな。",
-        "vi": "Đừng để bị dao động bởi những lời đồn đại cỏn con không đáng bận tâm như vậy.",
+        "ja": "初戦の小さなミスなど、長い季節を通してみれば取るに足りない出来事だ。",
+        "kana": "しょせんのちいさなみすなど、ながいしーずんをとおしてみればとるにたりないできごとだ。",
+        "vi": "Lỗi nhỏ ở trận mở màn suy cho cùng chỉ là chuyện cỏn con không đáng bận tâm nếu nhìn suốt cả mùa giải dài.",
         "readings": {
+          "初戦": "しょせん",
+          "小さな": "ちいさな",
+          "長い": "ながい",
+          "季節": "しーずん",
+          "通して": "とおして",
           "取る": "とる",
-          "些細": "ささい",
-          "噂": "うわさ"
+          "足りない": "たりない",
+          "出来事": "できごと"
         }
       }
     ],
@@ -5902,10 +6258,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜始末だ",
     "title": "Rốt cuộc kết cục tồi tệ là (sau chuỗi rắc rối)",
     "level": "N1",
-    "position": 337,
-    "meaning": "【Vる / この＋始末だ】Sau khi trải qua một chuỗi các sai lầm, bê bối hoặc tình trạng tồi tệ kéo dài, rốt cuộc dẫn đến một kết cục bi đát, đáng xấu hổ",
+    "position": 437,
+    "meaning": "【Vる / この＋始末だ】Chốt lại cái kết ê chề, bẽ bàng sau một chuỗi cư xử sai lầm hay buông thả kéo dài",
     "formation": "V từ điển + 始末だ (しまつだ)\nこの / その / あの + 始末だ",
-    "explanation": "Dùng khi tự trách bản thân hoặc phê phán ngán ngẩm đối phương vì đã để mọi chuyện trượt dài dẫn tới một cái kết tồi tệ không thể cứu vãn.",
+    "explanation": "Dùng khi bạn vừa kể vừa lắc đầu ngán ngẩm trước kết cục dở tệ: cảnh báo rồi không nghe, để sự việc trượt dài rồi cuối cùng ra nông nỗi mất mặt không cứu vãn nổi.",
     "notes": "Chú thích phân biệt:\n- 〜始末だ: Luôn là KẾT CỤC TỒI TỆ, đáng hổ thẹn (rốt cuộc bị đuổi việc, bị vợ bỏ, tán gia bại sản).\n- この始末だ: Rốt cuộc ra nông nỗi tệ hại thế này đây.",
     "mistake": "Cảnh báo lỗi: Tuyệt đối không dùng 始末だ cho kết quả tốt đẹp hay thành công.",
     "related": [
@@ -5914,34 +6270,48 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "弟は散々遊び回った挙句、借金を抱えて親に泣きつく始末だ。",
-        "kana": "おとうとはさんざんあそびまわったあげく、しゃっきんをかかえておやになきつくしまつだ。",
-        "vi": "Em trai tôi sau một thời gian dài đàn đúm chơi bời, rốt cuộc ôm một đống nợ nần rồi về khóc lóc cầu cứu bố mẹ.",
+        "ja": "納期を先延ばしにし続けた末、取引先に頭を下げて契約を取り下げられる始末だ。",
+        "kana": "のうきをさきのばしにしつづけたすえ、とりひきさきにあたまをさげてけいやくをとりさげられるしまつだ。",
+        "vi": "Cứ khất lần thời hạn giao hàng mãi, cuối cùng phải cúi đầu xin lỗi rồi còn bị đối tác rút hợp đồng.",
         "readings": {
-          "弟": "おとうと",
-          "挙句": "あげく",
-          "借金": "しゃっきん",
+          "納期": "のうき",
+          "先延ばし": "さきのばし",
+          "続けた": "つづけた",
+          "末": "すえ",
+          "取引先": "とりひきさき",
+          "頭": "あたま",
+          "下げて": "さげて",
+          "契約": "けいやく",
+          "取り下げ": "とりさげ",
           "始末": "しまつ"
         }
       },
       {
-        "ja": "念入りに準備したはずなのに、当日は遅刻した上に書類を忘れる始末だ。",
-        "kana": "ねんいりにじゅんびしたはずなのに、とうじつはちこくしたうえにしりょうをわすれるしまつだ。",
-        "vi": "Đinh ninh chuẩn bị kỹ lưỡng thế mà đến ngày hẹn chẳng những đến muộn mà rốt cuộc còn bỏ quên cả tài liệu.",
+        "ja": "体調が悪いと言いながら夜更かしをやめず、大事な発表当日に寝坊する始末だ。",
+        "kana": "たいちょうがわるいといいながらよふかしをやめず、だいじなはっぴょうとうじつにねぼうするしまつだ。",
+        "vi": "Miệng kêu mệt mà vẫn thức khuya liên miên, kết cục đúng hôm thuyết trình quan trọng lại ngủ quên.",
         "readings": {
-          "念入り": "ねんいり",
-          "当日": "とうじつ",
-          "遅刻": "ちこく",
-          "書類": "しょるい"
+          "体調": "たいちょう",
+          "悪い": "わるい",
+          "言い": "いい",
+          "夜更かし": "よふかし",
+          "大事な": "だいじな",
+          "発表当日": "はっぴょうとうじつ",
+          "寝坊": "ねぼう",
+          "始末": "しまつ"
         }
       },
       {
-        "ja": "あれほど注意したのに、この始末は何だ。情けない。",
-        "kana": "あれほどちゅういしたのに、このしまつはなんだ。なさけない。",
-        "vi": "Đã nhắc nhở kỹ đến thế rồi mà rốt cuộc ra cái nông nỗi tệ hại thế này đây hả? Thật đáng thất vọng.",
+        "ja": "あれほど手順を確かめろと言ったのに、この始末では先が思いやられる。",
+        "kana": "あれほどてじゅんをたしかめろといったのに、このしまつではさきがおもいやられる。",
+        "vi": "Đã dặn đi dặn lại phải kiểm tra kỹ quy trình rồi mà còn ra nông nỗi này thì thật lo cho chặng đường phía trước.",
         "readings": {
-          "注意": "ちゅうい",
-          "情けない": "なさけない"
+          "手順": "てじゅん",
+          "確かめろ": "たしかめろ",
+          "言った": "いった",
+          "始末": "しまつ",
+          "先": "さき",
+          "思いやられる": "おもいやられる"
         }
       }
     ],
@@ -6065,10 +6435,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜てやまない",
     "title": "Khôn nguôi / Luôn mong mỏi từ tận đáy lòng",
     "level": "N1",
-    "position": 338,
-    "meaning": "【Vて＋やまない】Cầu chúc, mong mỏi, kỳ vọng hay ngưỡng mộ sâu sắc từ tận đáy con tim mà cảm xúc ấy không bao giờ phai nhạt hay ngơi nghỉ",
+    "position": 438,
+    "meaning": "【Vて＋やまない】Gửi gắm lời cầu chúc, niềm kỳ vọng hoặc lòng kính trọng sâu bền, không bao giờ ngơi nghỉ trong lòng người nói",
     "formation": "V thể て + やまない\n* Thường kết hợp với các động từ tâm nguyện cao quý: 祈る, 願う, 望む, 愛する, 尊敬する, 期待する",
-    "explanation": "Dùng trong các bài diễn văn chúc phúc, lời tựa trang trọng hoặc tâm nguyện thiêng liêng: thể hiện cảm xúc chân thành, bền bỉ cùng năm tháng.",
+    "explanation": "Dùng trong lời chúc phát biểu, thư tri ân hoặc văn phong trang trọng để truyền tải tấm lòng chân thành bền bỉ — không phải lời chúc xã giao chớp nhoáng mà là tâm nguyện tha thiết lâu dài.",
     "notes": "Chú thích phân biệt:\n- 〜てやまない: Đi với các động từ TÂM NGUYỆN TỐT ĐẸP BỀN BỈ (祈ってやまない, 願ってやまない).\n- 〜てたまらない: Cảm giác bức bối đòi giải tỏa ngắn hạn.",
     "mistake": "Cảnh báo lỗi: Không dùng cho các hành động sinh hoạt đời thường hay cảm xúc tiêu cực nhất thời.",
     "related": [
@@ -6077,35 +6447,45 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "卒業生の皆さんの今後のご活躍とご多幸を、祈ってやみません。",
-        "kana": "そつぎょうせいのなんさまのこんごのごかつやくとごたこうを、いのってやみません。",
-        "vi": "Tôi luôn cầu chúc từ tận đáy lòng cho những bước đường thành công và niềm hạnh phúc ngập tràn của các em học sinh tốt nghiệp.",
+        "ja": "新天地へ旅立つ後輩たちの健やかな歩みと発展を、心から祈ってやみません。",
+        "kana": "しんてんちへたびだつこうはいたちのすこやかなあゆみとはってんを、こころからいのってやみません。",
+        "vi": "Tôi luôn chân thành cầu chúc cho những đàn em sắp lên đường tới chân trời mới luôn vững bước và phát triển.",
         "readings": {
-          "卒業生": "そつぎょうせい",
-          "活躍": "かつやく",
-          "多幸": "たこう",
+          "新天地": "しんてんち",
+          "旅立つ": "たびだつ",
+          "後輩": "こうはい",
+          "健やかな": "すこやかな",
+          "歩み": "あゆみ",
+          "発展": "はってん",
+          "心から": "こころから",
           "祈って": "いのって"
         }
       },
       {
-        "ja": "紛争地域に一刻も早く平和が訪れることを、願ってやまない。",
-        "kana": "ふんそうちいきにいっこくもはやくへいわがおとずれることを、ねがってやまない。",
-        "vi": "Tôi không nguôi khát khao và cầu nguyện cho nền hòa bình sớm trở lại trên mảnh đất chiến sự đau thương này.",
+        "ja": "失われかけた郷土の祭りが次世代へ受け継がれていくことを、願ってやまない。",
+        "kana": "うしなわれかけたきょうどのまつりがじせだいへうけつがれていくことを、ねがってやまない。",
+        "vi": "Tôi tha thiết mong mỏi lễ hội quê hương từng suýt mai một sẽ tiếp tục được trao truyền sang thế hệ mai sau.",
         "readings": {
-          "紛争地域": "ふんそうちいき",
-          "平和": "へいわ",
-          "訪れる": "おとずれる",
+          "失われかけた": "うしなわれかけた",
+          "郷土": "きょうど",
+          "祭り": "まつり",
+          "次世代": "じせだい",
+          "受け継がれて": "うけつがれて",
           "願って": "ねがって"
         }
       },
       {
-        "ja": "幾多の困難を乗り越えて偉業を成し遂げた彼を、尊敬してやまない。",
-        "kana": "いくたのこんなんをのりこえていぎょうをなしとげたかれを、そんけいしてやまない。",
-        "vi": "Tôi luôn dành trọn lòng tôn kính sâu sắc nhất cho người đã kiên cường vượt qua muôn vàn gian nan để kiến tạo nên đại nghiệp.",
+        "ja": "地道に地域医療を支え続けてきた恩師の姿勢を、私は今も尊敬してやまない。",
+        "kana": "じみちにちいきいりょうをささえつづけてきたおんしのしせいを、わたしはいまもそんけいしてやまない。",
+        "vi": "Tới tận bây giờ tôi vẫn luôn dành trọn lòng kính trọng cho người thầy lặng thầm giữ gìn y tế cộng đồng bao năm.",
         "readings": {
-          "幾多": "いくた",
-          "困難": "こんなん",
-          "偉業": "いぎょう",
+          "地道": "じみち",
+          "地域医療": "ちいきいりょう",
+          "支え続けて": "ささえつづけて",
+          "恩師": "おんし",
+          "姿勢": "しせい",
+          "私": "わたし",
+          "今": "いま",
           "尊敬": "そんけい"
         }
       }
@@ -6230,10 +6610,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜にほかならない",
     "title": "Chính là / Không gì khác ngoài",
     "level": "N1",
-    "position": 339,
-    "meaning": "【N / から＋にほかならない】Khẳng định chắc nịch 100% nguyên nhân, bản chất hoặc lý do duy nhất của sự việc (hoàn toàn không có bất kỳ lý do nào khác)",
+    "position": 439,
+    "meaning": "【N / から＋にほかならない】Khẳng định chắc nịch lý do cốt lõi hoặc bản chất thật sự đằng sau một hiện tượng, loại bỏ mọi cách giải thích khác",
     "formation": "N + にほかならない\nThể thường + からにほかならない (chính là vì lý do...)",
-    "explanation": "Dùng trong các bài nghị luận, hùng biện sắc bén để chỉ ra bản chất duy nhất đằng sau một hiện tượng hay thành quả.",
+    "explanation": "Dùng khi bạn muốn chốt lập luận thật sắc bén trong tranh luận hoặc bài phân tích: chỉ thẳng ra nguyên nhân thật sự hay ý nghĩa thực chất nằm sau sự việc đó.",
     "notes": "Chú thích phân biệt:\n- 〜にほかならない: Khẳng định duy nhất bản chất nguyên nhân một cách quả quyết tuyệt đối.\n- 〜にすぎない: Chỉ là... mà thôi (hạ thấp mức độ).",
     "mistake": "Cảnh báo lỗi: Không dùng khi còn ngập ngừng hoặc có nhiều nguyên nhân khác cùng tồn tại.",
     "related": [
@@ -6242,35 +6622,46 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "今回の成功は、チーム全員の献身的な努力の賜物にほかならない。",
-        "kana": "こんかいのせいこうは、ちーむぜんいんのけんしんてきなどりょくのたまものにほかならない。",
-        "vi": "Thành công lần này không gì khác ngoài việc chính là kết tinh từ những nỗ lực cống hiến quên mình của toàn thể đội ngũ.",
+        "ja": "この町の静かな景観が守られてきたのは、住民たちの日頃の協力の賜物にほかならない。",
+        "kana": "このまちのしずかなけいかんがまもられてきたのは、じゅうみんたちのひごろのきょうりょくのたまものにほかならない。",
+        "vi": "Cảnh quan yên bình của thị trấn này giữ được tới hôm nay không gì khác chính là kết quả từ sự chung tay thường nhật của người dân.",
         "readings": {
-          "成功": "せいこう",
-          "献身的": "けんしんてき",
-          "努力": "どりょく",
+          "町": "まち",
+          "静かな": "しずかな",
+          "景観": "けいかん",
+          "守られて": "まもられて",
+          "住民": "じゅうみん",
+          "日頃": "ひごろ",
+          "協力": "きょうりょく",
           "賜物": "たまもの"
         }
       },
       {
-        "ja": "彼が厳しい言葉をかけたのは、君の将来を心から心配しているからにほかならない。",
-        "kana": "かれがきびしいことばをかけたのは、きみのしょうらいをこころからしんぱいしているからにほかならない。",
-        "vi": "Anh ấy nặng lời khắt khe với bạn như vậy chính là vì anh ấy lo lắng thật lòng cho tương lai của bạn mà thôi.",
+        "ja": "実験を何度もやり直させたのは、データの正確さを何より重視しているからにほかならない。",
+        "kana": "じっけんをなんどもやりなおさせたのは、でーたのせいかくさをなによりじゅうししているからにほかならない。",
+        "vi": "Sở dĩ thầy bắt làm lại thí nghiệm bao lần chính là vì thầy coi trọng độ chính xác của dữ liệu hơn hết thảy.",
         "readings": {
-          "厳しい": "きびしい",
-          "将来": "しょうらい",
-          "心配": "しんぱい"
+          "実験": "じっけん",
+          "何度": "なんど",
+          "やり直させた": "やりなおさせた",
+          "正確さ": "せいかくさ",
+          "何より": "なにより",
+          "重視": "じゅうし"
         }
       },
       {
-        "ja": "自然の破壊は、巡り巡って人類自身の破滅を招くことにほかならない。",
-        "kana": "しぜんのはかいは、めぐりめぐってじんるいじしんのはめつをまねくことにほかならない。",
-        "vi": "Việc tàn phá thiên nhiên rốt cuộc không gì khác chính là tự rước lấy sự diệt vong cho chính loài người.",
+        "ja": "確認の手間を惜しんで安全基準を緩めることは、事故を招く行為にほかならない。",
+        "kana": "かくにんのてまをおしんであんぜんきじゅんをゆるめることは、じこをまねくこういにほかならない。",
+        "vi": "Ngại khâu kiểm tra rồi nới lỏng chuẩn an toàn thực chất không khác gì hành động tự chuốc lấy tai nạn.",
         "readings": {
-          "自然": "しぜん",
-          "破壊": "はかい",
-          "人類": "じんるい",
-          "破滅": "はめつ"
+          "確認": "かくにん",
+          "手間": "てま",
+          "惜しんで": "おしんで",
+          "安全基準": "あんぜんきじゅん",
+          "緩める": "ゆるめる",
+          "事故": "じこ",
+          "招く": "まねく",
+          "行為": "こうい"
         }
       }
     ],
@@ -6394,10 +6785,10 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     "pattern": "〜ずにはおかない・ないではおかない",
     "title": "Nhất định phải khiến cho / Không thể không làm",
     "level": "N1",
-    "position": 340,
-    "meaning": "【Dạng 1: Quyết tâm hành động】Nhất định sẽ trừng phạt/đòi lại công lý/không bao giờ bỏ qua\n【Dạng 2: Tác động cảm xúc tất yếu】Sức mạnh lay động lòng người đến mức tất yếu khiến bất kỳ ai cũng phải rơi lệ, rung cảm",
+    "position": 440,
+    "meaning": "【Dạng 1: Quyết tâm của người nói】Thề hoặc quả quyết nhất định sẽ làm cho ra lẽ, không chịu để yên cho qua\n【Dạng 2: Tác động mạnh lên người khác】Chứng tỏ sức lay động lớn đến mức chắc chắn làm người chứng kiến phải cảm động hay bật cười",
     "formation": "V thể ない bỏ ない + ずにはおかない (Đặc biệt: する → せずにはおかない)\nV thể ない + ではおかない",
-    "explanation": "Một trong những cấu trúc giàu nội lực nhất của N1: vừa biểu thị ý chí trừng phạt đanh thép, vừa biểu thị sức cảm hóa mãnh liệt của nghệ thuật khiến người thưởng lãm không thể không lay động.",
+    "explanation": "Dùng trong hai tình huống đầy sức nặng: khi bạn hạ quyết tâm cứng rắn bắt đối phương phải trả lời hoặc chịu trách nhiệm bằng được; hoặc khi khen một tác phẩm có sức công phá cảm xúc khiến ai xem cũng phải rung động.",
     "notes": "Chú thích phân biệt:\n- 〜ずにはおかない: Tác động ngoại cảnh bắt buộc KẺ KHÁC PHẢI CHỊU (bộ phim nhất định làm khán giả khóc; ta nhất định bắt ngươi đền tội).\n- 〜ずにはいられない: Bản thân người nói tự mình không thể kìm nén được (tôi không thể không cười).",
     "mistake": "Cảnh báo lỗi: Tuyệt đối phân biệt giữa おかない (tác động lên đối tượng khác) và いられない (bản thân người nói tự bộc phát).",
     "related": [
@@ -6406,36 +6797,45 @@ export const jlptN1Specs: AdditionalGrammarSpecN1[] = [
     ],
     "examples": [
       {
-        "ja": "真相を徹底的に究明し、不正に関わった者を処罰せずにはおかない。",
-        "kana": "しんそうをてっていてきにきゅうめいし、ふせいにかかわったものをしょばつせずにはおかない。",
-        "vi": "Chúng tôi sẽ điều tra triệt để chân tướng, và nhất định sẽ trừng phạt thích đáng những kẻ dính líu đến đường dây phi pháp này.",
+        "ja": "不正会計の経緯を明らかにし、責任の所在を問わずにはおかない。",
+        "kana": "ふせいかいけいのけいいをあきらかにし、せきにんのしょざいをとわずにはおかない。",
+        "vi": "Chúng tôi sẽ làm sáng tỏ đầu đuôi vụ gian lận sổ sách và nhất định truy rõ trách nhiệm đến cùng.",
         "readings": {
-          "真相": "しんそう",
-          "究明": "きゅうめい",
-          "不正": "ふせい",
-          "処罰": "しょばつ"
+          "不正会計": "ふせいかいけい",
+          "経緯": "けいい",
+          "明らか": "あきらか",
+          "責任": "せきにん",
+          "所在": "しょざい",
+          "問わず": "とわず"
         }
       },
       {
-        "ja": "彼女の圧倒的な歌声は、聴く者の心を揺さぶらずにはおかない。",
-        "kana": "かのじょのおっとうてきなうたごえは、きくもののこころをゆさぶらずにはおかない。",
-        "vi": "Giọng hát nội lực phi thường của cô ấy nhất định sẽ làm rung chuyển con tim của bất kỳ ai lắng nghe.",
+        "ja": "その古い書簡に記された家族への思いは、読む者の胸を打たずにはおかない。",
+        "kana": "そのふるいしょかんにしるされたかぞくへのおもいは、よむもののむねをうたずにはおかない。",
+        "vi": "Tình cảm dành cho gia đình viết trong bức thư cổ ấy chắc chắn làm rung động trái tim bất cứ ai đọc qua.",
         "readings": {
-          "圧倒的": "あっとうてき",
-          "歌声": "うたごえ",
-          "心": "こころ",
-          "揺さぶらず": "ゆさぶらず"
+          "古い": "ふるい",
+          "書簡": "しょかん",
+          "記された": "しるされた",
+          "家族": "かぞく",
+          "思い": "おもい",
+          "読む": "よむ",
+          "者": "もの",
+          "胸": "むね",
+          "打たず": "うたず"
         }
       },
       {
-        "ja": "あれだけの被害を出したのだから、責任者には損害を賠償させずにはおかない。",
-        "kana": "あれだけのひがいをだしたのだから、せきにんしゃにはそんがいをばいしょうさせずにはおかない。",
-        "vi": "Gây ra thiệt hại to lớn đến dường ấy, chúng tôi nhất định sẽ bắt kẻ chịu trách nhiệm phải bồi thường thỏa đáng.",
+        "ja": "これだけの迷惑をかけた以上、関係者には納得のいく説明をさせずにはおかない。",
+        "kana": "これだけのめいわくをかけたいじょう、かんけいしゃにはなっとくのいくせつめいをさせずにはおかない。",
+        "vi": "Đã gây phiền phức lớn đến vậy thì nhất định phải buộc phía liên quan giải thích cho thỏa đáng mới thôi.",
         "readings": {
-          "被害": "ひがい",
-          "責任者": "せきにんしゃ",
-          "損害": "そんがい",
-          "賠償": "ばいしょう"
+          "迷惑": "めいわく",
+          "かけた": "かけた",
+          "以上": "いじょう",
+          "関係者": "かんけいしゃ",
+          "納得": "なっとく",
+          "説明": "せつめい"
         }
       }
     ],

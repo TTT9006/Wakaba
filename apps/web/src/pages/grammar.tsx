@@ -195,9 +195,11 @@ export function Grammar() {
                   <span>
                     {l.curriculum?.chapter
                       ? `MINNA · BÀI ${l.curriculum.chapter}`
-                      : l.curriculum
-                        ? 'TRUNG CẤP · BỔ SUNG'
-                        : 'NỀN TẢNG'}
+                      : l.id.startsWith('jlpt-')
+                        ? `JLPT ${l.level} · BỔ SUNG`
+                        : l.curriculum
+                          ? 'TRUNG CẤP · BỔ SUNG'
+                          : 'NỀN TẢNG'}
                   </span>
                   <span>
                     {l.level}
