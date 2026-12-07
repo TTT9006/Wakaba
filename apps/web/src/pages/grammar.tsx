@@ -1,7 +1,7 @@
 import { JapaneseAnnotatedText } from '../components/japanese-annotated-text';
 import { useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
-import { useQuery, useQueryClient } from '@tanstack/react-query';
+import { keepPreviousData, useQuery, useQueryClient } from '@tanstack/react-query';
 import { ArrowLeft, ArrowRight, Bookmark, Check, Search, RotateCcw } from 'lucide-react';
 import { api, post } from '../services/api';
 import { useUI } from '../stores/ui';
@@ -55,6 +55,7 @@ export function Grammar() {
   const roadmap = useQuery({
     queryKey: ['grammar-roadmap', level],
     queryFn: () => api<Roadmap>('/grammar/roadmap?level=' + level),
+    placeholderData: keepPreviousData,
   });
   const filtered =
     query.data?.filter(

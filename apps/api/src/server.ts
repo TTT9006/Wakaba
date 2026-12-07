@@ -34,11 +34,15 @@ for (const signal of ['SIGINT', 'SIGTERM'] as const)
 // 3. Khởi tạo tài khoản và các dữ liệu nặng trong background không gây nghẽn port binding
 void (async () => {
   try {
-    await initSearch();
-    await recoverSearchIndex();
     await syncGrammarContent();
   } catch (err) {
-    console.error('Lỗi khi khởi tạo chỉ mục tìm kiếm / ngữ pháp:', err);
+    console.error('Lỗi khi đồng bộ ngữ pháp:', err);
+  }
+  try {
+    await initSearch();
+    await recoverSearchIndex();
+  } catch (err) {
+    console.error('Lỗi khi khởi tạo chỉ mục tìm kiếm:', err);
   }
 
   // Danh sách tài khoản luôn được đảm bảo khởi tạo khi server khởi động

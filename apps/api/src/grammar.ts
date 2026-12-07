@@ -57,13 +57,14 @@ function summarize(lesson: GrammarWithProgress) {
 
 export async function syncGrammarContent() {
   // Stable IDs preserve bookmarks, completion and review history. No deletes or reset.
+  const existingById = new Map((await db.grammar.findMany()).map((row) => [row.id, row]));
   for (const lesson of lessons) {
     const data = {
       ...lesson,
       content: JSON.stringify(lesson.content),
       exercises: JSON.stringify(lesson.exercises),
     };
-    const existing = await db.grammar.findUnique({ where: { id: lesson.id } });
+    const existing = existingById.get(lesson.id);
     if (!existing) await db.grammar.create({ data });
     else if (
       existing.content !== data.content ||
